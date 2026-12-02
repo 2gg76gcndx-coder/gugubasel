@@ -3464,14 +3464,14 @@ const guideChapters=[...guideRoot.querySelectorAll('.guide-accordion > .guide-ch
 const chapterTitle=chapter=>label(chapter.querySelector(':scope > summary'));
 // Every guide entry inherits its actual chapter, second-level section, and (if
 // present) third-level heading. Rainy Day uses its category as the Type level.
-const guideItems=[...guideRoot.querySelectorAll('.autumn-row, .venue-card')].map(el=>{
+const guideItems=[...guideRoot.querySelectorAll('.autumn-row, .venue-card, .baking-recipe')].map(el=>{
  const chapter=el.closest('.guide-chapter');
  const subchapter=el.closest('details.guide-subchapter, details.family-level2');
  const deepGroup=el.closest('details.autumn-category');
  const typeNode=subchapter||(chapter?.id==='rainy-day-ideas'?deepGroup:null);
  const subtypeNode=deepGroup!==typeNode?deepGroup:null;
  const title=node=>node?label(node.querySelector(':scope > summary')):'';
- return {el,chapter,cat:chapter?chapterTitle(chapter):'',type:title(typeNode),subtype:title(subtypeNode),ageText:(()=>{
+ return {el,chapter,typeNode,subtypeNode,cat:chapter?chapterTitle(chapter):'',type:title(typeNode),subtype:title(subtypeNode),ageText:(()=>{
   const details=[...el.querySelectorAll('.autumn-detail-line,.gugu-ball-detail,.venue-detail,.sports-detail')];
   const labelled=details.filter(n=>n.dataset.detailKind==='age'||/\b(?:age|ages|alter|recommended age|published age rating)\s*:/i.test(n.textContent));
   const contextual=labelled.length?labelled:details.filter(n=>/\b\d{1,2}\s*(?:[–-]\s*\d{1,2}|\+)\s*(?:years?|yrs?|months?|monate?n?|y\b)|\b(?:babies|baby|infants?|toddlers?|children|kids|teenagers?|preschoolers?)\b/i.test(n.textContent)&&!/(?:price|fee|chf|date)\s*:/i.test(n.textContent));
@@ -3507,7 +3507,12 @@ function updateGuides(){
   .forEach(group=>{
    const hasMatch=guideItems.some(x=>group.contains(x.el)&&!x.el.hidden);
    group.hidden=active&&!hasMatch;
-   if(active&&hasMatch)group.open=true;
+   if(active){
+    // Category-only filtering reveals chapter headings without expanding their contents.
+    // Open matching Type sections, and deeper sections only for Subtype or Age.
+    const matching=guideItems.filter(x=>group.contains(x.el)&&!x.el.hidden);
+    group.open=hasMatch&&(gs.value!=='all'||ga.value!=='all'||(gt.value!=='all'&&matching.some(x=>x.typeNode===group||group.contains(x.typeNode))));
+   }
   });
  guideRoot.querySelectorAll('.guide-chapter').forEach(ch=>{
   const hasMatch=guideItems.some(x=>x.chapter===ch&&!x.el.hidden);
