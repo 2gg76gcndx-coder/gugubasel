@@ -2597,25 +2597,33 @@ html body #page-content {
 #guides-panel .venue-thumb-stack::before,#guides-panel .venue-thumb-stack::after,#guides-panel .venue-thumb-stack .stack-face {
   background-size:contain,cover!important;
 }
-#guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-row {
-  display:grid!important;
-  grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  grid-template-rows:auto!important;
-  align-items:stretch!important;
-  height:auto!important;
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-table {
+  row-gap:6px!important;
 }
-#guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-row[hidden] {display:none!important}
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-row {
+  display:grid!important;
+  grid-template-columns:minmax(0,43fr) minmax(0,57fr)!important;
+  grid-template-rows:auto!important;
+  align-items:start!important;
+  column-gap:8px!important;
+  height:auto!important;
+  padding:5px 5px 6px!important;
+}
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-row[hidden] {display:none!important}
 #evergreen-diy-christmas-cards-for-kids :is(.family-level2-title,.autumn-text-column,.autumn-name-cell,.autumn-details-cell) {
   min-width:0;
   overflow-wrap:anywhere;
 }
-#guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-photo-cell {
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-photo-cell {
   display:flex!important;
   flex-direction:column;
   align-items:stretch!important;
-  justify-content:center!important;
+  justify-content:flex-start!important;
   grid-column:1!important;
+  grid-row:1!important;
   min-width:0;
+  min-height:0!important;
+  padding:0!important;
 }
 #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-photo-frame {
   position:relative;
@@ -2643,19 +2651,23 @@ html body #page-content {
 #evergreen-diy-christmas-cards-for-kids .evergreen-picture-fallback {font-size:clamp(1.6rem,5vw,2.4rem)}
 #evergreen-diy-christmas-cards-for-kids .autumn-photo-frame:has(img):not(.is-unavailable) .evergreen-picture-fallback {visibility:hidden}
 #guides-panel #evergreen-diy-christmas-cards-for-kids .is-unavailable img {display:none!important}
-#evergreen-diy-christmas-cards-for-kids .is-unavailable+.evergreen-picture-credit {display:none}
-#guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-text-column {
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-text-column {
   grid-column:2!important;
-  display:block!important;
+  grid-row:1!important;
+  padding:0!important;
 }
-#evergreen-diy-christmas-cards-for-kids .autumn-name-cell {margin:0}
-#evergreen-diy-christmas-cards-for-kids .autumn-detail-line {
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-name-cell {
+  margin:0!important;
+  font-size:1.04rem!important;
+  line-height:1.22!important;
+}
+#page-content #guides-panel #evergreen-diy-christmas-cards-for-kids .autumn-detail-line {
   display:flex!important;
   align-items:flex-start!important;
-  gap:.35rem;
+  gap:.3rem!important;
 }
 #evergreen-diy-christmas-cards-for-kids .autumn-detail-line > div {min-width:0}
-#evergreen-diy-christmas-cards-for-kids .autumn-detail-line ul {margin:.15rem 0;padding-inline-start:1rem}
+#evergreen-diy-christmas-cards-for-kids .autumn-detail-line ul {margin:.1rem 0;padding-inline-start:.85rem}
 #page-content #guides-panel .family-guides :is(.autumn-photo-frame,.sports-provider-image-link,.venue-thumb-stack),
 #page-content #guides-panel #evergreen-sports-movement-wellbeing .autumn-photo-frame,
 #page-content #guides-panel .gugu-ball-guide .sports-provider-image-link,
