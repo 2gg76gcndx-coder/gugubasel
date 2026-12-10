@@ -2695,12 +2695,9 @@ html body #page-content #guides-panel #evergreen-diy-christmas-cards-for-kids su
   overflow-wrap:anywhere;
   text-align:start!important;
 }
-html body #page-content #guides-panel #evergreen-diy-christmas-cards-for-kids summary > .plan-count-pill {
-  position:static!important;
-  inset:auto!important;
-  flex:0 0 auto!important;
-  margin:0!important;
-  transform:none!important;
+/* Keep the shared badge column inside the Seasonal Picks column on desktop. */
+#guides-panel .seasonal-picks-chapter .guide-subchapter > summary > .plan-count-pill {
+  right:max(34px,var(--family-pill-offset,34px))!important;
 }
 html body #page-content #guides-panel #evergreen-diy-christmas-cards-for-kids summary::after {
   flex:0 0 auto!important;
