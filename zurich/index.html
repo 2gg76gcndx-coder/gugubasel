@@ -1061,7 +1061,19 @@ text-underline-offset:4px!important;}
 @media(min-width:1200px){.event-info-link h3{font-size:clamp(12px,.91vw,15px)!important;line-height:1.17!important}.event-info-link .event-meta{font-size:clamp(10px,.74vw,12px)!important;line-height:1.2!important;grid-template-columns:22px minmax(0,1fr)!important;gap:3px!important}.event-info-link .event-meta>span:first-child{font-size:12px!important}}
 </style>
 <style id="gugu-zurich-scrollbar">#page-scroll-track{position:fixed!important;right:0!important;top:0!important;bottom:0!important;width:22px!important;z-index:1000!important;background:linear-gradient(to right,transparent 0 3px,rgba(180,217,237,.48) 3px 100%)!important;touch-action:none!important;user-select:none!important}#page-scroll-thumb{position:absolute!important;left:4px!important;right:auto!important;width:14px!important;min-height:80px!important;border-radius:8px!important;background:#258aca!important;border:2px solid rgba(255,255,255,.82)!important;box-shadow:0 0 0 1px rgba(5,80,126,.24),0 2px 6px rgba(5,80,126,.17)!important;touch-action:none!important;cursor:grab!important}#page-scroll-track:active #page-scroll-thumb{background:#09699f!important;cursor:grabbing!important}
-#saved-events-open{right:max(32px,env(safe-area-inset-right))!important}#back-to-top{right:max(30px,env(safe-area-inset-right))!important}html{overflow-y:scroll;scrollbar-width:none}html::-webkit-scrollbar{display:none}</style></head>
+#saved-events-open{right:max(32px,env(safe-area-inset-right))!important}#back-to-top{right:max(30px,env(safe-area-inset-right))!important}html{overflow-y:scroll;scrollbar-width:none}html::-webkit-scrollbar{display:none}</style><style id="zurich-basel-weather-typography">
+.plans-date-line{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;column-gap:5px;align-items:center;min-height:51px;box-sizing:border-box}
+.plans-date-line > .gugu-day-weather{display:inline-flex!important;align-items:center;justify-content:center;justify-self:center;gap:5px;margin:0;max-width:none;min-width:0;font-family:"Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded","Trebuchet MS",Arial,sans-serif;font-size:17px;font-weight:800;line-height:1;color:#0a4163;letter-spacing:-.02em;text-align:center;background:transparent}
+.gugu-day-weather .weather-condition{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-width:33px}
+.gugu-day-weather .weather-symbol{font-size:24px;line-height:1.03}
+.gugu-day-weather .weather-chance{font-size:13px;font-weight:900;line-height:1.15;color:#0a679a}
+.gugu-day-weather .weather-temperatures{font-size:15px;font-weight:900;white-space:nowrap;color:#0a4163;letter-spacing:-.045em}
+.gugu-day-weather .weather-low,.gugu-day-weather .weather-high{color:#0a4163}
+.plans-date-line > .gugu-day-weather:not([data-weather-ready="true"]){font-size:11px;line-height:1.15;overflow-wrap:anywhere}
+@media(max-width:480px){.plans-date-line > .gugu-day-weather{gap:3px;font-size:15px}.gugu-day-weather .weather-symbol{font-size:21px}.gugu-day-weather .weather-chance{font-size:12px}.gugu-day-weather .weather-temperatures{font-size:14px}.plans-date-line .date-title{font-size:clamp(15px,4.8vw,20.8px)}}
+@media(max-width:340px){.gugu-day-weather .weather-condition{min-width:24px}.gugu-day-weather .weather-temperatures{font-size:12px}.plans-date-line{column-gap:3px;padding-inline:5px}}
+</style>
+</head>
 <body>
 <div class="app" id="page-content">
 <header class="site-header">
