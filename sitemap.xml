@@ -1,18 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gugubasel.ch/</loc></url>
-  <url><loc>https://gugubasel.ch/rainydays/</loc></url>
-  <url><loc>https://gugubasel.ch/brunch/</loc></url>
-  <url><loc>https://gugubasel.ch/cafes/</loc></url>
-  <url><loc>https://gugubasel.ch/birthday-venues/</loc></url>
-  <url><loc>https://gugubasel.ch/herbstmesse-delicacies/</loc></url>
-  <url><loc>https://gugubasel.ch/herbstmesse/</loc></url>
-  <url><loc>https://gugubasel.ch/autumn-day-trips/</loc></url>
-  <url><loc>https://gugubasel.ch/halloween/</loc></url>
-  <url><loc>https://gugubasel.ch/farms/</loc></url>
-  <url><loc>https://gugubasel.ch/eat-drink/</loc></url>
-  <url><loc>https://gugubasel.ch/birthday/</loc></url>
-  <url><loc>https://gugubasel.ch/seasonal-picks/</loc></url>
-  <url><loc>https://gugubasel.ch/places-to-go/</loc></url>
-  <url><loc>https://gugubasel.ch/family-guides/</loc></url>
+  <url>
+    <loc>https://gugubasel.ch/</loc>
+    <lastmod>2026-09-18</lastmod>
+  </url>
 </urlset>
