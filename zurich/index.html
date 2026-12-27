@@ -1,1 +1,876 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#bdeaff">
+<title>GUGU Zürich | Kids Activities, Weekend Plans &amp; Family Guides</title>
+<meta name="description" content="Discover kids’ activities and family weekend plans across the entire canton of Zürich. Find activities by location, age and category.">
+<meta property="og:title" content="GUGU Zürich | Kids Activities, Weekend Plans &amp; Family Guides">
+<meta property="og:description" content="Weekend plans and family activities across Canton Zürich.">
+<meta property="og:url" content="https://gugubasel.ch/zurich/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://gugubasel.ch/zurich/">
+<link rel="icon" href="/favicon.PNG">
+<style id="gugu-zurich-shared-design">
+:root{--ink:#083b59;--blue:#0758a2;--line:#d8ebf4;--light:#dff3fc;--radius:18px}
+*{box-sizing:border-box}html{background:#eaf8ff;scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#eaf8ff;font-family:"Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Trebuchet MS",Arial,sans-serif}
+button,select{font:inherit}button,select,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #0f7bd8;outline-offset:3px}[hidden]{display:none!important}
+.app{max-width:1150px;min-height:100vh;margin:auto;background:linear-gradient(180deg,#d2effd 0%,#f5fbff 45%,#eaf8ff 100%);box-shadow:0 12px 48px #083b5917}
+.site-header{position:relative;overflow:hidden;background:linear-gradient(155deg,#79d9fe 0%,#d5f5ff 55%,#86d6e9 100%);min-height:180px}
+.gugu-responsive-header{display:block;line-height:0}
+.hero-art{display:block;width:100%;height:clamp(192px,55vw,260px);object-fit:cover;object-position:center}
+.hero-fallback{min-height:clamp(192px,55vw,260px);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px 63px;background:radial-gradient(ellipse at 50% 28%,#effcff 0,#a1e5fa 45%,#86d6ea 100%)}
+.hero-fallback .wordmark{font-size:clamp(48px,13vw,80px);line-height:.9;letter-spacing:-.055em;font-weight:1000;color:#08436b;text-shadow:0 3px 0 #fff,2px 0 0 #fff,-2px 0 0 #fff}
+.hero-fallback .city{font-size:clamp(17px,4.5vw,26px);letter-spacing:.25em;font-weight:950;margin:9px -0.25em 8px 0;color:#083b59}
+.hero-fallback .tagline{font-size:clamp(12px,3.1vw,15px);font-weight:800;margin:0}
+.gugu-language-header{position:absolute;top:8px;left:8px;z-index:5;display:flex;flex-direction:column;gap:3px;border-radius:13px;border:1px solid #c7e6f5;padding:4px;background:#fffffff0;box-shadow:0 3px 10px #073b521f}
+.gugu-lang{width:38px;min-height:33px;border-radius:9px;border:1px solid #b8dbe9;background:white;font-size:21px}
+.gugu-lang.active{background:#0d7ddb;border-color:#0d7ddb;color:white}
+#saved-events-open{position:absolute;top:8px;right:13px;z-index:5;border:1px solid #bdddea;border-radius:50%;background:#fff;box-shadow:0 3px 12px #083b5926;width:44px;height:44px;display:grid;place-items:center;font-size:25px}
+#saved-events-count{position:absolute;right:-4px;bottom:-3px;min-width:18px;padding:1px 4px;line-height:18px;border-radius:20px;background:#e42d45;color:white;font:bold 11px/18px Arial}
+#gugu-city-switcher-row{display:flex;align-items:center;justify-content:center;width:100%;min-height:43px;padding:4px 12px;background:#dff3fc}
+#gugu-city-switcher-shell{display:inline-flex;position:relative;align-items:center;width:136px;max-width:100%}
+#gugu-city-switcher{appearance:none;-webkit-appearance:none;display:block;width:100%;min-height:35px;border:1px solid #9bd3e9;border-radius:18px;background:white;color:var(--ink);box-shadow:0 2px 5px #083b5917;padding:5px 28px 5px 29px;text-align:center;text-align-last:center;font-weight:800;font-size:15px;cursor:pointer}
+#gugu-city-switcher-shell svg{position:absolute;pointer-events:none;color:#0b5684;width:15px;height:15px;top:50%;transform:translateY(-50%)}
+.gugu-city-globe{left:10px}.gugu-city-chevron{right:10px}
+.main-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px 10px 0}
+.nav-tile{min-width:0;border:1.5px solid;border-radius:18px;overflow:hidden;box-shadow:inset 0 2px 0 #ffffffa6,0 3px 5px #083b5910;font-weight:900}
+.weekend-combo-tab{color:#fff;border-color:#147abb;background:linear-gradient(180deg,#c2e9ff 0%,#5fbbf8 12%,#0f8ade 50%,#0863ad 100%)}
+.guides-tile{color:#083b59;border-color:#55bfb8;background:linear-gradient(180deg,#f0fffc,#c7f2eb 25%,#85d9d4 80%,#67c5c0)}
+.deals-combo-tab{color:#083b59;border-color:#deaa24;background:linear-gradient(180deg,#fff7be,#ffe36d 25%,#ffd246 65%,#efb91c)}
+.nav-main{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;width:100%;padding:3px 4px;border:0;background:none;color:inherit;font-weight:950;text-align:center;font-size:clamp(11px,3vw,16px);line-height:1.06}
+.nav-main svg{width:17px;height:17px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav-main span{text-wrap:balance}
+.guides-tile .nav-main{height:100%;min-height:76px}
+.nav-split{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ffffff60}
+.nav-split button{padding:7px 1px 8px;border:0;background:none;min-width:0;color:inherit;text-align:center;font-size:clamp(10px,2.75vw,14px);font-weight:850;line-height:1.2}
+.nav-split button+button{border-left:1px solid #ffffff5e}
+.nav-split button[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.nav-tile.is-active{box-shadow:inset 0 2px 1px #ffffffbf,0 2px 6px #083b5929}
+.panels{padding:8px 10px 24px}
+.gugu-filter-wrap{margin:3px 0 12px}
+.gugu-filter-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.gugu-filter-pill{min-width:0;display:flex;align-items:center;gap:4px;position:relative;height:35px;border:1.5px solid #98cfdc;border-radius:24px;background:linear-gradient(#fff,#ebfbff);box-shadow:0 2px 4px #0d63821f;padding-left:8px}
+.gugu-filter-icon{width:20px;height:20px;flex:0 0 20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gugu-filter-pill select{min-width:0;appearance:none;-webkit-appearance:none;width:100%;border:0;outline:none;color:var(--ink);background:transparent;font-weight:850;padding:6px 17px 6px 0;font-size:clamp(11px,3.2vw,15px);text-overflow:ellipsis;cursor:pointer}
+.gugu-filter-pill:after{content:"";position:absolute;right:9px;width:7px;height:7px;transform:rotate(45deg);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);pointer-events:none;margin-top:-4px}
+.filter-reset{margin:6px 0 0 auto;padding:5px 11px;border:1px solid #9fd4e7;border-radius:14px;background:white;color:var(--ink);display:block;font-size:12px;font-weight:800}
+.plans-date-line{display:flex;align-items:center;gap:8px;padding:9px 9px;margin-bottom:11px;border-radius:14px;background:linear-gradient(180deg,#f3fcff,#d8edf7);box-shadow:inset 0 2px 4px #ffffffb0}
+.date-title{color:#0a4163;font-weight:950;letter-spacing:-.04em;font-size:clamp(19px,5.1vw,27px);line-height:1.1;margin:0}
+.date-weather{margin-left:auto;font-size:clamp(10px,2.75vw,13px);font-weight:700;text-align:center;color:#32657d;max-width:88px}
+.plan-count-pill{min-width:43px;border-radius:24px;background:linear-gradient(#fff6a6,#ffdc41 55%,#f3b800);padding:8px 10px;text-align:center;font-size:15px;font-weight:950;box-shadow:0 2px 6px #cf9a3030;color:#574300;margin-left:auto}
+.date-weather+.plan-count-pill{margin-left:0}
+.event-group{margin:0 0 13px}
+.event-group-title{display:flex;align-items:center;gap:8px;position:relative;min-height:37px;padding:6px 12px;margin:0 0 7px;border-radius:17px;font-size:clamp(15px,4.5vw,21px);line-height:1.2;font-weight:950;text-transform:uppercase;letter-spacing:-.02em;color:white;background:linear-gradient(100deg,#126caf 0%,#078bd7 68%,#349cd5 100%);border:1px solid #0a70bd;box-shadow:inset 0 1px 0 #ffffff7d,0 2px 4px #073b521f}
+.event-group-title>span:first-child{flex:none}.heading-accent{position:relative;flex:none;margin-left:auto;width:21px;height:16px}
+.heading-accent:before,.heading-accent:after{position:absolute;content:"";width:6px;height:17px;border-radius:5px;background:#ffe247;transform:rotate(33deg);right:8px;top:-3px}
+.heading-accent:after{height:12px;right:0;top:8px;transform:rotate(60deg)}
+.event-grid{display:grid;gap:5px}
+.event-card{display:grid;grid-template-columns:40% minmax(0,1fr);background:#fff;border:1px solid #cde5f1;border-radius:13px;overflow:hidden;box-shadow:0 1px 5px #073b5210}
+.event-photo-cell{display:flex;align-items:center;justify-content:center;background:#e8f7ff url("/assets/BACKGROUND.PNG") center/cover no-repeat;min-height:132px;text-decoration:none;padding:10px;border-right:1px solid #d6eaf4}
+.event-placeholder{width:min(100%,130px);aspect-ratio:1;display:grid;place-items:center;background:#f9fdffcd;border:3px solid #ffffffc9;border-radius:17px;box-shadow:0 3px 11px #083b5912;color:#0d79b8;font-size:clamp(29px,9vw,55px);text-align:center;line-height:1.05;padding:5px}
+.event-info{position:relative;min-width:0;padding:9px 10px 38px}
+.event-info-link{display:block;text-decoration:none;color:var(--ink)}
+.event-info-link:hover h3{text-decoration:underline;text-underline-offset:2px}
+.event-info-link h3{font-size:clamp(15px,4vw,19px);font-weight:950;line-height:1.12;color:#07539b;overflow-wrap:anywhere;margin:0 0 6px}
+.outbound{color:#176a9d;font-size:1em;display:inline-block}
+.event-meta{display:grid;grid-template-columns:18px minmax(0,1fr);align-items:start;gap:3px;font-size:clamp(12px,3.45vw,15px);font-weight:650;line-height:1.35;margin:6px 0 0;overflow-wrap:anywhere}
+.event-meta>span:first-child{font-size:16px;line-height:1.25}
+.event-desc{font-weight:600}
+.event-pin{position:absolute;right:7px;bottom:4px;min-width:34px;min-height:34px;border:0;background:transparent;font-size:21px;filter:grayscale(1);opacity:.64;border-radius:9px}
+.event-pin[aria-pressed=true]{filter:none;opacity:1;background:#fff1f4}
+.alternate-session{display:block;margin-top:7px;color:#07539b;font-size:13px;font-weight:850}
+.empty-category,.empty-state{background:#ffffffd9;padding:16px;border-radius:12px;border:1px solid var(--line);margin:0;font-size:15px;line-height:1.4;text-align:center}
+.empty-state{padding:25px 16px}
+.empty-state h2{margin:0 0 8px;font-size:20px}.empty-state p{margin:0}
+.footer{display:grid;gap:9px;padding:18px 12px 24px;text-align:center;border-top:1px solid var(--line);font-size:12px;color:#3b6e89}
+.footer nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.footer a{color:#085a98;font-weight:750}.footer p{margin:0}
+dialog{color:var(--ink);width:min(94vw,520px);max-height:85dvh;border:1px solid #cde6f2;border-radius:24px;padding:20px;background:#f4fbff;box-shadow:0 20px 70px #083b5933;overflow:auto}
+dialog::backdrop{background:#062e4c77}
+#saved-events-title{margin:0 34px 16px 0;font-size:21px}
+#saved-events-close{position:absolute;top:9px;right:11px;width:34px;height:34px;border:1px solid #bdddea;border-radius:50%;background:white;color:var(--ink);font-size:24px}
+#saved-events-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.saved-item{background:white;border:1px solid var(--line);border-radius:13px;padding:11px;display:flex;gap:8px;align-items:start}
+.saved-item a{display:block;color:#07539b;font-weight:850;line-height:1.25;text-decoration:none}
+.saved-item small{display:block;margin-top:4px}
+.saved-item button{margin-left:auto;border:0;background:#f4fbff;color:#07539b;border-radius:8px;padding:6px;font-size:12px;white-space:nowrap}
+#back-to-top{position:fixed;z-index:4;right:max(12px,calc((100vw - 1150px)/2 + 12px));bottom:max(14px,env(safe-area-inset-bottom));width:42px;height:42px;border:1px solid #c3e1ee;background:#fff;border-radius:50%;box-shadow:0 3px 12px #083b5926;font:900 21px Arial;color:var(--ink)}
+@media(min-width:768px){.hero-art{height:min(25vh,240px);object-fit:contain;background:#e1f6ff}.hero-fallback{min-height:210px}.main-tabs{gap:12px;padding:7px 24px 0}.nav-tile{border-radius:22px}.nav-main{font-size:20px;min-height:42px}.nav-split button{font-size:15px}.panels{padding:10px 24px 26px}.gugu-filter-row{gap:12px}.gugu-filter-pill{height:40px}.event-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.event-grid>.empty-category{grid-column:1/-1}.event-card{grid-template-columns:35% minmax(0,1fr)}.event-info{padding:12px 13px 40px}.event-meta{font-size:15px}.event-info-link h3{font-size:18px}.event-placeholder{font-size:45px}.event-group-title{font-size:21px;min-height:42px}}
+@media(max-width:359px){.main-tabs{padding-left:6px;padding-right:6px;gap:4px}.panels{padding-left:6px;padding-right:6px}.nav-main{gap:3px}.nav-main svg{width:14px;height:14px}.gugu-filter-row{gap:4px}.gugu-filter-pill{padding-left:5px}.gugu-filter-icon{width:17px;height:17px;flex-basis:17px}.event-card{grid-template-columns:34% minmax(0,1fr)}.event-info{padding-left:7px;padding-right:7px}.date-weather{display:none}}
+</style>
+</head>
+<body>
+<div class="app" id="page-content">
+<header class="site-header">
+ <!-- Add the two custom city header images to /zurich/assets/ when they are ready. -->
+ <picture class="gugu-responsive-header" id="zurich-picture" hidden>
+  <source media="(max-width:767px)" srcset="assets/Header-mobile.PNG">
+  <img id="zurich-header-img" class="hero-art" src="assets/Header-desktop.PNG" alt="GUGU Zürich — All about family | Plan. Save. Explore" fetchpriority="high">
+ </picture>
+ <div class="hero-fallback" id="zurich-header-fallback"><div><div class="wordmark">Gugu<span style="color:#ef4165;font-size:.49em;vertical-align:top;letter-spacing:0;margin-left:2px">♥</span></div><div class="city">ZÜRICH</div><p class="tagline" data-en="All about family | Plan. Save. Explore" data-de="Alles rund um Familie | Planen. Sparen. Entdecken">All about family | Plan. Save. Explore</p></div></div>
+ <div class="gugu-language-header" aria-label="Website language / Sprache">
+  <button class="gugu-lang active" data-site-language="en" aria-label="English" aria-pressed="true">🇺🇸</button><button class="gugu-lang" data-site-language="de" aria-label="Deutsch" aria-pressed="false">🇨🇭</button>
+ </div>
+ <button type="button" id="saved-events-open" aria-haspopup="dialog" aria-controls="saved-events-dialog" aria-expanded="false" aria-label="Open pinned items" title="Pinned items">📌<span id="saved-events-count">0</span></button>
+</header>
+<div id="gugu-city-switcher-row" translate="no">
+ <div id="gugu-city-switcher-shell">
+  <svg class="gugu-city-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+  <select id="gugu-city-switcher" aria-label="GUGU city / GUGU Stadt"><option value="https://gugubasel.ch/">Basel</option><option value="https://gugubasel.ch/zurich/" selected>Zürich</option></select>
+  <svg class="gugu-city-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+ </div>
+</div>
+<nav class="main-tabs" aria-label="GUGU Zürich sections">
+ <div class="nav-tile weekend-combo-tab is-active" id="nav-weekend">
+  <button class="nav-main" type="button" data-view="sat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span data-en="Weekend Plans" data-de="Wochenendpläne">Weekend Plans</span></button>
+  <div class="nav-split"><button data-view="sat" aria-pressed="true" data-en="Saturday" data-de="Samstag">Saturday</button><button data-view="sun" aria-pressed="false" data-en="Sunday" data-de="Sonntag">Sunday</button></div>
+ </div>
+ <div class="nav-tile guides-tile" id="nav-guides"><button class="nav-main" type="button" data-view="guides" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2Zm0 0v15"/></svg><span data-en="Family Guides" data-de="Familienguides">Family Guides</span></button></div>
+ <div class="nav-tile deals-combo-tab" id="nav-offers">
+  <button class="nav-main" type="button" data-view="kids"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 12 9-9h8l1 8-9 10L3 12Z"/><circle cx="16" cy="8" r="1"/></svg><span data-en="Family Offers" data-de="Familienangebote">Family Offers</span></button>
+  <div class="nav-split"><button data-view="kids" aria-pressed="false" data-en="Kids" data-de="Kinder">Kids</button><button data-view="family" aria-pressed="false" data-en="Family" data-de="Familie">Family</button></div>
+ </div>
+</nav>
+<div class="panels">
+ <section class="panel" id="events-panel">
+  <div id="sat-panel">
+   <div class="gugu-filter-wrap" aria-label="Filter weekend activities">
+    <div class="gugu-filter-row">
+     <label class="gugu-filter-pill"><svg class="gugu-filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"/></svg><select aria-label="Type" id="gugu-filter-type"><option value="all" data-en="Type" data-de="Art">Type</option><option value="1" data-en="Hands-on Fun" data-de="Mitmachen &amp; Entdecken">Hands-on Fun</option><option value="2" data-en="Theatre &amp; Festivals" data-de="Theater &amp; Festivals">Theatre &amp; Festivals</option><option value="3" data-en="Sports &amp; Outdoor" data-de="Sport &amp; Outdoor">Sports &amp; Outdoor</option><option value="4" data-en="Art &amp; Creativity" data-de="Kunst &amp; Kreativität">Art &amp; Creativity</option><option value="5" data-en="Music" data-de="Musik">Music</option><option value="6" data-en="Cinema" data-de="Kino">Cinema</option><option value="7" data-en="Stories" data-de="Geschichten">Stories</option><option value="8" data-en="Flohmi" data-de="Flohmarkt">Flohmi</option><option value="9" data-en="Anytime Family Fun" data-de="Familienausflüge jederzeit">Anytime Family Fun</option><option value="10" data-en="Gugu Picks" data-de="Gugu-Tipps">Gugu Picks</option></select></label>
+     <label class="gugu-filter-pill"><svg class="gugu-filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><select aria-label="Location" id="gugu-filter-location"><option value="all" data-en="Location" data-de="Ort">Location</option><option value="Zürich">Zürich</option><option value="Bassersdorf">Bassersdorf</option><option value="Dietikon">Dietikon</option><option value="Dübendorf">Dübendorf</option><option value="Kilchberg">Kilchberg</option><option value="Kloten">Kloten</option><option value="Nänikon">Nänikon</option><option value="Oberglatt">Oberglatt</option><option value="Oberrieden">Oberrieden</option><option value="Opfikon">Opfikon</option><option value="Regensdorf">Regensdorf</option><option value="Richterswil">Richterswil</option><option value="Rümlang">Rümlang</option><option value="Uster">Uster</option><option value="Wald ZH">Wald ZH</option><option value="Winterthur">Winterthur</option><option value="Wädenswil">Wädenswil</option></select></label>
+     <label class="gugu-filter-pill"><svg class="gugu-filter-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2H3ZM17 4a3 3 0 0 1 0 6M17 14c4 0 5 3 5 6h-4"/></svg><select aria-label="Age" id="gugu-filter-age"><option value="all" data-en="Age" data-de="Alter">Age</option><option value="0-2">0–2</option><option value="3-5">3–5</option><option value="6-9">6–9</option><option value="10+">10+</option><option value="unknown" data-en="Age not stated" data-de="Alter nicht angegeben">Age not stated</option></select></label>
+    </div>
+    <button class="filter-reset" id="filter-reset" type="button" hidden data-en="Clear filters" data-de="Filter zurücksetzen">Clear filters</button>
+   </div>
+   <!-- WEEKEND PLANS: SATURDAY START -->
+   <div class="plans-date-line"><h1 class="date-title" data-en="SAT, 09.Jan.2027" data-de="SA, 09. Jan. 2027">SAT, 09.Jan.2027</h1><span class="date-weather" id="weather" aria-live="polite" data-en="Forecast not yet available" data-de="Prognose noch nicht verfügbar">Forecast not yet available</span><span class="plan-count-pill" id="plan-count" aria-live="polite" title="Unique activities">60</span></div>
+   <div id="no-results" class="empty-state" hidden data-en="No activities match these filters." data-de="Keine Aktivitäten entsprechen diesen Filtern.">No activities match these filters.</div>
+<section class="event-group" data-section="1"><h2 class="event-group-title"><span aria-hidden="true">🎨 🛠️</span><span data-en="Hands-on Fun" data-de="Mitmachen &amp; Entdecken">Hands-on Fun</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-01" data-category="1" data-location="Zürich" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://familyworld.ch/angebot/makerspace-season-neokids-zuerich-2027" target="_blank" rel="noopener noreferrer" aria-label="Makerspace Season"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://familyworld.ch/angebot/makerspace-season-neokids-zuerich-2027" target="_blank" rel="noopener noreferrer">
+  <h3>Makerspace Season <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="NEOKIDS, Zürich" data-de="NEOKIDS, Zürich">NEOKIDS, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:00–10:30" data-de="09:00–10:30">09:00–10:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 7+; electronics, tools and invention workshops; 12-session course from 9 Jan–17 Apr; CHF 1,020; registration required." data-de="Ab 7 Jahren; Workshops zu Elektronik, Werkzeugen und Erfindungen; 12 Termine vom 9. Jan.–17. Apr.; CHF 1&#x27;020; Anmeldung erforderlich.">Ages 7+; electronics, tools and invention workshops; 12-session course from 9 Jan–17 Apr; CHF 1,020; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-01" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-02" data-category="1" data-location="Zürich" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://codora.ch/kurse/programmierkurs-basics-fuer-kinder/?occurrence=2027-01-09&amp;time=1799485200" target="_blank" rel="noopener noreferrer" aria-label="Basics – Einsteiger-Programmierkurs für Kinder"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://codora.ch/kurse/programmierkurs-basics-fuer-kinder/?occurrence=2027-01-09&amp;time=1799485200" target="_blank" rel="noopener noreferrer">
+  <h3>Basics – Einsteiger-Programmierkurs für Kinder <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="codora, Zürich" data-de="codora, Zürich">codora, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:00–12:15" data-de="09:00–12:15">09:00–12:15</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Grades 3–6; beginner programming; 5 Saturdays from 9 Jan–6 Feb; CHF 890 standard price; registration required." data-de="3.–6. Klasse; Programmieren für Einsteiger; 5 Samstage vom 9. Jan.–6. Feb.; regulär CHF 890; Anmeldung erforderlich.">Grades 3–6; beginner programming; 5 Saturdays from 9 Jan–6 Feb; CHF 890 standard price; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-02" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-03" data-category="1" data-location="Winterthur" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://sternenzauberei.ch/event/schach-starterkurs-fuer-anfaenger-im-primarschulalter/2027-01-09/" target="_blank" rel="noopener noreferrer" aria-label="Schach-Starterkurs für Anfänger"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://sternenzauberei.ch/event/schach-starterkurs-fuer-anfaenger-im-primarschulalter/2027-01-09/" target="_blank" rel="noopener noreferrer">
+  <h3>Schach-Starterkurs für Anfänger <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Sternen Zauberei, Winterthur" data-de="Sternen Zauberei, Winterthur">Sternen Zauberei, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–10:45" data-de="10:00–10:45">10:00–10:45</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Primary-school children; beginners; CHF 15; individual sessions bookable; maximum 10 children; registration required." data-de="Primarschulkinder; für Anfänger; CHF 15; einzelne Termine buchbar; max. 10 Kinder; Anmeldung erforderlich.">Primary-school children; beginners; CHF 15; individual sessions bookable; maximum 10 children; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-03" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-04" data-category="1" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://www.landesmuseum.ch/familienausstellung" target="_blank" rel="noopener noreferrer" aria-label="Mit fliegendem Teppich durch die Geschichte"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.landesmuseum.ch/familienausstellung" target="_blank" rel="noopener noreferrer">
+  <h3>Mit fliegendem Teppich durch die Geschichte <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Landesmuseum Zürich, Zürich" data-de="Landesmuseum Zürich, Zürich">Landesmuseum Zürich, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–17:00" data-de="10:00–17:00">10:00–17:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 4+; interactive historical adventure with puzzles, costumes, hidden places and drawing; children through age 16 FREE; adults CHF 13." data-de="Ab 4 Jahren; interaktives Geschichtsabenteuer mit Rätseln, Kostümen, Verstecken und Zeichnen; Kinder bis 16 Jahre GRATIS; Erwachsene CHF 13.">Ages 4+; interactive historical adventure with puzzles, costumes, hidden places and drawing; children through age 16 FREE; adults CHF 13.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-04" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-05" data-category="1" data-location="Zürich" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://codora.ch/kurse/lego-roboter-lab-3-10-klasse-schulbegleitend/?occurrence=2027-01-09&amp;time=1799491500" target="_blank" rel="noopener noreferrer" aria-label="LEGO-RoboterLab"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://codora.ch/kurse/lego-roboter-lab-3-10-klasse-schulbegleitend/?occurrence=2027-01-09&amp;time=1799491500" target="_blank" rel="noopener noreferrer">
+  <h3>LEGO-RoboterLab <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="codora, Zürich" data-de="codora, Zürich">codora, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:45–12:15 / 13:15–14:45" data-de="10:45–12:15 / 13:15–14:45">10:45–12:15 / 13:15–14:45</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Grades 3–10; build and programme LEGO robots; CHF 99/session; first trial CHF 49.50 with ROBOSCHNUPPERN; limited trial places; registration required." data-de="3.–10. Klasse; LEGO-Roboter bauen und programmieren; CHF 99/Termin; erstes Schnuppern CHF 49.50 mit ROBOSCHNUPPERN; begrenzte Schnupperplätze; Anmeldung erforderlich.">Grades 3–10; build and programme LEGO robots; CHF 99/session; first trial CHF 49.50 with ROBOSCHNUPPERN; limited trial places; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-05" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-06" data-category="1" data-location="Dübendorf" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://www.startbahn29.ch/p184000983.htm" target="_blank" rel="noopener noreferrer" aria-label="Offenes Labor"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.startbahn29.ch/p184000983.htm" target="_blank" rel="noopener noreferrer">
+  <h3>Offenes Labor <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Startbahn 29, Dübendorf" data-de="Startbahn 29, Dübendorf">Startbahn 29, Dübendorf</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–17:00" data-de="13:00–17:00">13:00–17:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 6–25; science experiments, electronics, 3D printing, microscopes and invention projects; CHF 10/hour; ages 6–7 require adult accompaniment; advance registration required." data-de="6–25 Jahre; Experimente, Elektronik, 3D-Druck, Mikroskope und Erfindungsprojekte; CHF 10/Stunde; 6–7-Jährige mit erwachsener Begleitperson; Voranmeldung erforderlich.">Ages 6–25; science experiments, electronics, 3D printing, microscopes and invention projects; CHF 10/hour; ages 6–7 require adult accompaniment; advance registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-06" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-07" data-category="1" data-location="Zürich" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://eventfrog.ch/de/p/gruppen/kinderfuehrungen-6681846270614597708.html" target="_blank" rel="noopener noreferrer" aria-label="Kinderführung – Discover the Universe"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://eventfrog.ch/de/p/gruppen/kinderfuehrungen-6681846270614597708.html" target="_blank" rel="noopener noreferrer">
+  <h3>Kinderführung – Discover the Universe <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Urania-Sternwarte, Zürich" data-de="Urania-Sternwarte, Zürich">Urania-Sternwarte, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00–15:00 / 15:30–16:30 / 17:00–18:00" data-de="14:00–15:00 / 15:30–16:30 / 17:00–18:00">14:00–15:00 / 15:30–16:30 / 17:00–18:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="School-age children; CHF 5/person; maximum 2 accompanying adults; advance tickets." data-de="Schulkinder; CHF 5/Person; max. 2 erwachsene Begleitpersonen; Tickets im Voraus.">School-age children; CHF 5/person; maximum 2 accompanying adults; advance tickets.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-07" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-08" data-category="1" data-location="Zürich" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://eventfrog.ch/de/p/kinderveranstaltungen/kurs/robotik-und-ki-fuer-kinder-612-jahre-samstagskurs-in-zuer-zuerich-7518373936943372575.html" target="_blank" rel="noopener noreferrer" aria-label="Robotik und KI für Kinder"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://eventfrog.ch/de/p/kinderveranstaltungen/kurs/robotik-und-ki-fuer-kinder-612-jahre-samstagskurs-in-zuer-zuerich-7518373936943372575.html" target="_blank" rel="noopener noreferrer">
+  <h3>Robotik und KI für Kinder <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="AAL Embodied AI Hub, Zürich" data-de="AAL Embodied AI Hub, Zürich">AAL Embodied AI Hub, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:30–16:30" data-de="14:30–16:30">14:30–16:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 6–12; practical robotics and artificial intelligence activities with real robots and smart toys; Saturday course; registration required." data-de="6–12 Jahre; praktische Robotik- und KI-Aktivitäten mit echten Robotern und intelligentem Spielzeug; Samstagskurs; Anmeldung erforderlich.">Ages 6–12; practical robotics and artificial intelligence activities with real robots and smart toys; Saturday course; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-08" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="2"><h2 class="event-group-title"><span aria-hidden="true">🎭</span><span data-en="Theatre &amp; Festivals" data-de="Theater &amp; Festivals">Theatre &amp; Festivals</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-09" data-category="2" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="2">
+ <a class="event-photo-cell" href="https://www.andakids.ch/rigoundrosa" target="_blank" rel="noopener noreferrer" aria-label="Rigo und Rosa – Freunde fürs Leben"><span class="event-placeholder" aria-hidden="true">🎭</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.andakids.ch/rigoundrosa" target="_blank" rel="noopener noreferrer">
+  <h3>Rigo und Rosa – Freunde fürs Leben <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kanzlei Club, Zürich" data-de="Kanzlei Club, Zürich">Kanzlei Club, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="11:00–13:00 / 14:00–16:00" data-de="11:00–13:00 / 14:00–16:00">11:00–13:00 / 14:00–16:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Recommended 4+; Swiss German family theatre; children CHF 38, adults CHF 42 plus booking fees." data-de="Empfohlen ab 4 Jahren; Familientheater auf Schweizerdeutsch; Kinder CHF 38, Erwachsene CHF 42 zzgl. Buchungsgebühren.">Recommended 4+; Swiss German family theatre; children CHF 38, adults CHF 42 plus booking fees.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-09" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-10" data-category="2" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="2">
+ <a class="event-photo-cell" href="https://www.bernhard-theater.ch/spielplan/der-loewe-der-nicht-schreiben-konnte/" target="_blank" rel="noopener noreferrer" aria-label="Der Löwe, der nicht schreiben konnte"><span class="event-placeholder" aria-hidden="true">🎭</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.bernhard-theater.ch/spielplan/der-loewe-der-nicht-schreiben-konnte/" target="_blank" rel="noopener noreferrer">
+  <h3>Der Löwe, der nicht schreiben konnte <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Bernhard Theater, Zürich" data-de="Bernhard Theater, Zürich">Bernhard Theater, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="11:00 (80 min)" data-de="11:00 (80 Min.)">11:00 (80 min)</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 4+; family musical; CHF 49; limited tickets remaining." data-de="Ab 4 Jahren; Familienmusical; CHF 49; nur noch begrenzt Tickets verfügbar.">Ages 4+; family musical; CHF 49; limited tickets remaining.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-10" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-11" data-category="2" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="2">
+ <a class="event-photo-cell" href="https://www.metzenthin.ch/projekt/die-schneekoenigin/" target="_blank" rel="noopener noreferrer" aria-label="Die Schneekönigin – Gruppe B"><span class="event-placeholder" aria-hidden="true">🎭</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.metzenthin.ch/projekt/die-schneekoenigin/" target="_blank" rel="noopener noreferrer">
+  <h3>Die Schneekönigin – Gruppe B <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kindertheater Metzenthin, Aula Rämibühl, Zürich" data-de="Kindertheater Metzenthin, Aula Rämibühl, Zürich">Kindertheater Metzenthin, Aula Rämibühl, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="15:00 (approx. 140 min including interval)" data-de="15:00 (ca. 140 Min. inkl. Pause)">15:00 (approx. 140 min including interval)</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 4+; CHF 20/26/32; individual ticket required." data-de="Ab 4 Jahren; CHF 20/26/32; Einzelticket erforderlich.">Ages 4+; CHF 20/26/32; individual ticket required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-11" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-12" data-category="2" data-location="Zürich" data-ages="all" data-event-category="2">
+ <a class="event-photo-cell" href="https://projektilexperiences.com/zurich/de" target="_blank" rel="noopener noreferrer" aria-label="PROJEKTIL presents: LIFE – Cinematic"><span class="event-placeholder" aria-hidden="true">🎭</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://projektilexperiences.com/zurich/de" target="_blank" rel="noopener noreferrer">
+  <h3>PROJEKTIL presents: LIFE – Cinematic <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Wasserkirche, Zürich" data-de="Wasserkirche, Zürich">Wasserkirche, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 min)" data-de="17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 Min.)">17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 min)</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="All ages; first two screenings especially suitable for families with young children; tickets required." data-de="Für alle Altersgruppen; die ersten zwei Vorstellungen besonders für Familien mit kleinen Kindern geeignet; Tickets erforderlich.">All ages; first two screenings especially suitable for families with young children; tickets required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-12" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="3"><h2 class="event-group-title"><span aria-hidden="true">⚽</span><span data-en="Sports &amp; Outdoor" data-de="Sport &amp; Outdoor">Sports &amp; Outdoor</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-13" data-category="3" data-location="Wald ZH" data-ages="0-2 3-5" data-event-category="3">
+ <a class="event-photo-cell" href="https://www.tvwald.ch/riegen/el-ki-turnen/" target="_blank" rel="noopener noreferrer" aria-label="ElKi Turnen am Samstag"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.tvwald.ch/riegen/el-ki-turnen/" target="_blank" rel="noopener noreferrer">
+  <h3>ElKi Turnen am Samstag <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Turnhalle Neuwies, Wald ZH" data-de="Turnhalle Neuwies, Wald ZH">Turnhalle Neuwies, Wald ZH</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:00–10:00" data-de="09:00–10:00">09:00–10:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages approx. 2.5–5 with an accompanying adult; CHF 5/child; pay on site; no registration." data-de="Ca. 2,5–5 Jahre mit erwachsener Begleitperson; CHF 5/Kind; Zahlung vor Ort; keine Anmeldung.">Ages approx. 2.5–5 with an accompanying adult; CHF 5/child; pay on site; no registration.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-13" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-14" data-category="3" data-location="Kloten" data-ages="0-2" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59849/" target="_blank" rel="noopener noreferrer" aria-label="Babyschwimmen – MINIS Level 5"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59849/" target="_blank" rel="noopener noreferrer">
+  <h3>Babyschwimmen – MINIS Level 5 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stiftung Pigna, Kloten" data-de="Stiftung Pigna, Kloten">Stiftung Pigna, Kloten</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:00–09:30" data-de="09:00–09:30">09:00–09:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 10–12 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 322 including pool admission; registration required." data-de="Ca. 10–12 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 322 inkl. Badeintritt; Anmeldung erforderlich.">Approx. 10–12 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 322 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-14" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-15" data-category="3" data-location="Zürich" data-ages="all" data-event-category="3">
+ <a class="event-photo-cell" href="https://doldereisundbad.ch/eisbahn/" target="_blank" rel="noopener noreferrer" aria-label="Eislaufen"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://doldereisundbad.ch/eisbahn/" target="_blank" rel="noopener noreferrer">
+  <h3>Eislaufen <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Dolder Eisbahn, Zürich" data-de="Dolder Eisbahn, Zürich">Dolder Eisbahn, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:00–22:30" data-de="09:00–22:30">09:00–22:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Children 6–15 CHF 4; ages 16–19 CHF 6; adults CHF 8; family admission including skate rental CHF 50 for 2 adults and up to 3 children under 16." data-de="Kinder 6–15 Jahre CHF 4; 16–19 Jahre CHF 6; Erwachsene CHF 8; Familieneintritt inkl. Schlittschuhmiete CHF 50 für 2 Erwachsene und bis zu 3 Kinder unter 16.">Children 6–15 CHF 4; ages 16–19 CHF 6; adults CHF 8; family admission including skate rental CHF 50 for 2 adults and up to 3 children under 16.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-15" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-16" data-category="3" data-location="Kilchberg" data-ages="0-2 3-5 6-9 10+" data-event-category="3">
+ <a class="event-photo-cell" href="https://monirossi.ch/de/kurse/ss27-samstag-anfaenger-mit-eltern-1000-kilchberg" target="_blank" rel="noopener noreferrer" aria-label="Anfänger mit Eltern – Schwimmkurs"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://monirossi.ch/de/kurse/ss27-samstag-anfaenger-mit-eltern-1000-kilchberg" target="_blank" rel="noopener noreferrer">
+  <h3>Anfänger mit Eltern – Schwimmkurs <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Hallenbad Kilchberg, Kilchberg" data-de="Hallenbad Kilchberg, Kilchberg">Hallenbad Kilchberg, Kilchberg</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–10:30 / 11:00–11:30" data-de="10:00–10:30 / 11:00–11:30">10:00–10:30 / 11:00–11:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 2+ with an accompanying adult in the water; semester course from 9 Jan–3 Jul; CHF 460; registration required." data-de="Ab ca. 2 Jahren mit erwachsener Begleitperson im Wasser; Semesterkurs vom 9. Jan.–3. Juli; CHF 460; Anmeldung erforderlich.">Approx. 2+ with an accompanying adult in the water; semester course from 9 Jan–3 Jul; CHF 460; registration required.</span></p>
+ </a><a class="alternate-session" href="https://monirossi.ch/de/kurse/ss27-samstag-anfaenger-mit-eltern-1100-kilchberg" target="_blank" rel="noopener noreferrer"><span data-en="11:00–11:30 booking ↗" data-de="11:00–11:30 buchen ↗">11:00–11:30 booking ↗</span></a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-16" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-17" data-category="3" data-location="Dietikon" data-ages="0-2 3-5 6-9 10+" data-event-category="3">
+ <a class="event-photo-cell" href="https://www.zuerilaufcup.ch/12-laeufe/dietiker-neujahrslauf" target="_blank" rel="noopener noreferrer" aria-label="Dietiker Neujahrslauf – Kids &amp; Youth Run"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.zuerilaufcup.ch/12-laeufe/dietiker-neujahrslauf" target="_blank" rel="noopener noreferrer">
+  <h3>Dietiker Neujahrslauf – Kids &amp; Youth Run <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stadthalle Dietikon, Dietikon" data-de="Stadthalle Dietikon, Dietikon">Stadthalle Dietikon, Dietikon</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="U10 11:30 / U12 11:40 / U14 11:50 / U16 12:05 / U8 girls 12:25 / U8 boys 12:30" data-de="U10 11:30 / U12 11:40 / U14 11:50 / U16 12:05 / U8 Mädchen 12:25 / U8 Knaben 12:30">U10 11:30 / U12 11:40 / U14 11:50 / U16 12:05 / U8 girls 12:25 / U8 boys 12:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="U8 born 2020–2025, 700 m FREE; U10–U12 1.3 km CHF 10; U14–U16 2.3 km CHF 10; registration required." data-de="U8 Jahrgänge 2020–2025, 700 m GRATIS; U10–U12 1,3 km CHF 10; U14–U16 2,3 km CHF 10; Anmeldung erforderlich.">U8 born 2020–2025, 700 m FREE; U10–U12 1.3 km CHF 10; U14–U16 2.3 km CHF 10; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-17" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-18" data-category="3" data-location="Uster" data-ages="0-2" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59378/" target="_blank" rel="noopener noreferrer" aria-label="Babyschwimmen – MINIS Level 6"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59378/" target="_blank" rel="noopener noreferrer">
+  <h3>Babyschwimmen – MINIS Level 6 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Spital Uster, Uster" data-de="Spital Uster, Uster">Spital Uster, Uster</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="11:30–12:00" data-de="11:30–12:00">11:30–12:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 12–15 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 322 including pool admission; registration required." data-de="Ca. 12–15 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 322 inkl. Badeintritt; Anmeldung erforderlich.">Approx. 12–15 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 322 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-18" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-19" data-category="3" data-location="Kilchberg" data-ages="3-5 6-9 10+" data-event-category="3">
+ <a class="event-photo-cell" href="https://monirossi.ch/de/kurse/ss27-samstag-krebsli-1200-kilchberg" target="_blank" rel="noopener noreferrer" aria-label="Krebsli – Schwimmkurs"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://monirossi.ch/de/kurse/ss27-samstag-krebsli-1200-kilchberg" target="_blank" rel="noopener noreferrer">
+  <h3>Krebsli – Schwimmkurs <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Hallenbad Kilchberg, Kilchberg" data-de="Hallenbad Kilchberg, Kilchberg">Hallenbad Kilchberg, Kilchberg</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="12:00–12:30" data-de="12:00–12:30">12:00–12:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 4+; children comfortable putting their face in water without goggles; semester course from 9 Jan–3 Jul; CHF 460; registration required." data-de="Ab 4 Jahren; Kinder, die ihr Gesicht ohne Schwimmbrille ins Wasser tauchen können; Semesterkurs vom 9. Jan.–3. Juli; CHF 460; Anmeldung erforderlich.">Ages 4+; children comfortable putting their face in water without goggles; semester course from 9 Jan–3 Jul; CHF 460; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-19" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-20" data-category="3" data-location="Uster" data-ages="3-5 6-9 10+" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59332/" target="_blank" rel="noopener noreferrer" aria-label="Kinderschwimmen – MASTERS Level 5"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59332/" target="_blank" rel="noopener noreferrer">
+  <h3>Kinderschwimmen – MASTERS Level 5 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Spital Uster, Uster" data-de="Spital Uster, Uster">Spital Uster, Uster</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="12:15" data-de="12:15">12:15</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="From approx. 3 years 2 months; 8 lessons from 9 Jan–27 Feb; CHF 342 including pool admission; registration required." data-de="Ab ca. 3 Jahren und 2 Monaten; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 342 inkl. Badeintritt; Anmeldung erforderlich.">From approx. 3 years 2 months; 8 lessons from 9 Jan–27 Feb; CHF 342 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-20" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-21" data-category="3" data-location="Kilchberg" data-ages="" data-event-category="3">
+ <a class="event-photo-cell" href="https://monirossi.ch/de/kurse/ss27-samstag-krokodil-1300-kilchberg" target="_blank" rel="noopener noreferrer" aria-label="Krokodil – Schwimmkurs"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://monirossi.ch/de/kurse/ss27-samstag-krokodil-1300-kilchberg" target="_blank" rel="noopener noreferrer">
+  <h3>Krokodil – Schwimmkurs <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Hallenbad Kilchberg, Kilchberg" data-de="Hallenbad Kilchberg, Kilchberg">Hallenbad Kilchberg, Kilchberg</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–13:30" data-de="13:00–13:30">13:00–13:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Tintenfisch swimming badge or equivalent skills required; semester course from 9 Jan–3 Jul; CHF 460; registration required." data-de="Schwimmabzeichen Tintenfisch oder gleichwertige Fähigkeiten erforderlich; Semesterkurs vom 9. Jan.–3. Juli; CHF 460; Anmeldung erforderlich.">Tintenfisch swimming badge or equivalent skills required; semester course from 9 Jan–3 Jul; CHF 460; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-21" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-22" data-category="3" data-location="Uster" data-ages="10+" data-event-category="3">
+ <a class="event-photo-cell" href="https://www.dancefun.ch/tanzkurse/kinder-und-jugendliche/mix-akrobatik-ballett-jazzdance" target="_blank" rel="noopener noreferrer" aria-label="Mix Akrobatik, Ballett &amp; Jazzdance"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.dancefun.ch/tanzkurse/kinder-und-jugendliche/mix-akrobatik-ballett-jazzdance" target="_blank" rel="noopener noreferrer">
+  <h3>Mix Akrobatik, Ballett &amp; Jazzdance <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Dance4Fun, Uster" data-de="Dance4Fun, Uster">Dance4Fun, Uster</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–13:55" data-de="13:00–13:55">13:00–13:55</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 10–14; 10-session course from 9 Jan–3 Apr; CHF 200; registration required." data-de="10–14 Jahre; 10 Termine vom 9. Jan.–3. Apr.; CHF 200; Anmeldung erforderlich.">Ages 10–14; 10-session course from 9 Jan–3 Apr; CHF 200; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-22" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-23" data-category="3" data-location="Nänikon" data-ages="6-9 10+" data-event-category="3">
+ <a class="event-photo-cell" href="https://www.uster-agenda.ch/suche/tuch-workshops-naenikon_ATNMXsU" target="_blank" rel="noopener noreferrer" aria-label="Tuch Workshops – Aerial Silks"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.uster-agenda.ch/suche/tuch-workshops-naenikon_ATNMXsU" target="_blank" rel="noopener noreferrer">
+  <h3>Tuch Workshops – Aerial Silks <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="filacro, Alte Giesserei Keller, Nänikon" data-de="filacro, Alte Giesserei Keller, Nänikon">filacro, Alte Giesserei Keller, Nänikon</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–14:00 / 14:30–16:00" data-de="13:00–14:00 / 14:30–16:00">13:00–14:00 / 14:30–16:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Children 7+ CHF 40; teenagers and adults CHF 75; booking required; confirm age-specific session when booking." data-de="Kinder ab 7 Jahren CHF 40; Jugendliche und Erwachsene CHF 75; Buchung erforderlich; altersgerechten Termin bei der Buchung bestätigen.">Children 7+ CHF 40; teenagers and adults CHF 75; booking required; confirm age-specific session when booking.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-23" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-24" data-category="3" data-location="Winterthur" data-ages="0-2" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59823/" target="_blank" rel="noopener noreferrer" aria-label="Kinderschwimmen – MAXIS Level 1"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59823/" target="_blank" rel="noopener noreferrer">
+  <h3>Kinderschwimmen – MAXIS Level 1 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stiftung Brühlgut, Winterthur" data-de="Stiftung Brühlgut, Winterthur">Stiftung Brühlgut, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:15–13:45" data-de="13:15–13:45">13:15–13:45</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 15–17 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required." data-de="Ca. 15–17 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.">Approx. 15–17 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-24" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-25" data-category="3" data-location="Bassersdorf" data-ages="3-5" data-event-category="3">
+ <a class="event-photo-cell" href="https://www.araber-berber.ch/reitschule1/elki-reiten" target="_blank" rel="noopener noreferrer" aria-label="ElKi-Reiten A"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.araber-berber.ch/reitschule1/elki-reiten" target="_blank" rel="noopener noreferrer">
+  <h3>ElKi-Reiten A <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Lindenhof, Bassersdorf" data-de="Lindenhof, Bassersdorf">Lindenhof, Bassersdorf</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:30–14:45" data-de="13:30–14:45">13:30–14:45</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 3–5 with parent; pony grooming, riding and obstacle activities; existing semester programme; CHF 45/lesson within CHF 450 subscription; registration required." data-de="3–5 Jahre mit Elternteil; Ponys pflegen, reiten und Hindernisse überwinden; laufendes Semesterprogramm; CHF 45/Lektion im CHF 450-Abo; Anmeldung erforderlich.">Ages 3–5 with parent; pony grooming, riding and obstacle activities; existing semester programme; CHF 45/lesson within CHF 450 subscription; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-25" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-26" data-category="3" data-location="Zürich" data-ages="3-5 6-9" data-event-category="3">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/indoor-spielplatz-16380/" target="_blank" rel="noopener noreferrer" aria-label="Indoor-Spielplatz"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/indoor-spielplatz-16380/" target="_blank" rel="noopener noreferrer">
+  <h3>Indoor-Spielplatz <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="KIZ Saatlen, Gemeindesaal, Zürich" data-de="KIZ Saatlen, Gemeindesaal, Zürich">KIZ Saatlen, Gemeindesaal, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00–17:00" data-de="14:00–17:00">14:00–17:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Primarily ages 4–8; trampoline, climbing tower and giant soft-play blocks; accompanying adult required." data-de="Vor allem 4–8 Jahre; Trampolin, Kletterturm und grosse Softbausteine; erwachsene Begleitperson erforderlich.">Primarily ages 4–8; trampoline, climbing tower and giant soft-play blocks; accompanying adult required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-26" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-27" data-category="3" data-location="Winterthur" data-ages="0-2" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59680/" target="_blank" rel="noopener noreferrer" aria-label="Kinderschwimmen – MAXIS Level 6"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59680/" target="_blank" rel="noopener noreferrer">
+  <h3>Kinderschwimmen – MAXIS Level 6 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stiftung Brühlgut, Winterthur" data-de="Stiftung Brühlgut, Winterthur">Stiftung Brühlgut, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00–14:30" data-de="14:00–14:30">14:00–14:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 28–30 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required." data-de="Ca. 28–30 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.">Approx. 28–30 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-27" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-28" data-category="3" data-location="Winterthur" data-ages="0-2" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59259/" target="_blank" rel="noopener noreferrer" aria-label="Kinderschwimmen – MAXIS Level 3"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59259/" target="_blank" rel="noopener noreferrer">
+  <h3>Kinderschwimmen – MAXIS Level 3 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stiftung Brühlgut, Winterthur" data-de="Stiftung Brühlgut, Winterthur">Stiftung Brühlgut, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:45–15:15" data-de="14:45–15:15">14:45–15:15</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 19–24 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required." data-de="Ca. 19–24 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.">Approx. 19–24 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-28" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-29" data-category="3" data-location="Zürich" data-ages="0-2" data-event-category="3">
+ <a class="event-photo-cell" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59697/" target="_blank" rel="noopener noreferrer" aria-label="Babyschwimmen – MINIS Level 2"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59697/" target="_blank" rel="noopener noreferrer">
+  <h3>Babyschwimmen – MINIS Level 2 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Wohnzentrum Frankental, Zürich" data-de="Wohnzentrum Frankental, Zürich">Wohnzentrum Frankental, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="15:15–15:45" data-de="15:15–15:45">15:15–15:45</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 4–6 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required." data-de="Ca. 4–6 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.">Approx. 4–6 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-29" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-30" data-category="3" data-location="Oberrieden" data-ages="" data-event-category="3">
+ <a class="event-photo-cell" href="https://www.oberrieden.ch/events/7258" target="_blank" rel="noopener noreferrer" aria-label="Spielnami"><span class="event-placeholder" aria-hidden="true">⚽</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.oberrieden.ch/events/7258" target="_blank" rel="noopener noreferrer">
+  <h3>Spielnami <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Sporthalle Langweg, Oberrieden" data-de="Sporthalle Langweg, Oberrieden">Sporthalle Langweg, Oberrieden</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="16:00–18:00" data-de="16:00–18:00">16:00–18:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Open children&#x27;s sports and play afternoon; FREE; no registration." data-de="Offener Sport- und Spielnachmittag für Kinder; GRATIS; keine Anmeldung.">Open children&#x27;s sports and play afternoon; FREE; no registration.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-30" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="4"><h2 class="event-group-title"><span aria-hidden="true">🎨</span><span data-en="Art &amp; Creativity" data-de="Kunst &amp; Kreativität">Art &amp; Creativity</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-31" data-category="4" data-location="Regensdorf" data-ages="0-2 3-5 6-9" data-event-category="4">
+ <a class="event-photo-cell" href="https://www.gzroos.ch/angebote/kinder-familien/regelmaessige-angebote/offene-bastelwerkstatt" target="_blank" rel="noopener noreferrer" aria-label="Offene Bastelwerkstatt"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.gzroos.ch/angebote/kinder-familien/regelmaessige-angebote/offene-bastelwerkstatt" target="_blank" rel="noopener noreferrer">
+  <h3>Offene Bastelwerkstatt <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="GZ Roos, Regensdorf" data-de="GZ Roos, Regensdorf">GZ Roos, Regensdorf</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:30–12:00" data-de="09:30–12:00">09:30–12:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 2–6 with an accompanying adult; CHF 10/child including materials; adults FREE; no registration." data-de="2–6 Jahre mit erwachsener Begleitperson; CHF 10/Kind inkl. Material; Erwachsene GRATIS; keine Anmeldung.">Ages 2–6 with an accompanying adult; CHF 10/child including materials; adults FREE; no registration.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-31" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-32" data-category="4" data-location="Zürich" data-ages="" data-event-category="4">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/malen-und-gestalten-kinder-jugendliche-19666/" target="_blank" rel="noopener noreferrer" aria-label="Malen und Gestalten für Kinder und Jugendliche"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/malen-und-gestalten-kinder-jugendliche-19666/" target="_blank" rel="noopener noreferrer">
+  <h3>Malen und Gestalten für Kinder und Jugendliche <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Sonnegg Atelier, Zürich-Höngg" data-de="Sonnegg Atelier, Zürich-Höngg">Sonnegg Atelier, Zürich-Höngg</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:45–11:15 / 11:45–13:15" data-de="09:45–11:15 / 11:45–13:15">09:45–11:15 / 11:45–13:15</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Painting and creative activities for children and teenagers." data-de="Malen und kreatives Gestalten für Kinder und Jugendliche.">Painting and creative activities for children and teenagers.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-32" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-33" data-category="4" data-location="Zürich" data-ages="6-9 10+" data-event-category="4">
+ <a class="event-photo-cell" href="https://paintiteasy.ch/detail/picasso-in-pajamas/" target="_blank" rel="noopener noreferrer" aria-label="Picasso in Pajamas"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://paintiteasy.ch/detail/picasso-in-pajamas/" target="_blank" rel="noopener noreferrer">
+  <h3>Picasso in Pajamas <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Paint It Easy, Bederstrasse 91, Zürich" data-de="Paint It Easy, Bederstrasse 91, Zürich">Paint It Easy, Bederstrasse 91, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:30–12:00; collection until 12:15" data-de="10:30–12:00; Abholung bis 12:15">10:30–12:00; collection until 12:15</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 6–12; German and English; CHF 55/child, CHF 90 with 1 adult, CHF 125 with 2 adults; booking required." data-de="6–12 Jahre; Deutsch und Englisch; CHF 55/Kind, CHF 90 mit 1 Erwachsenen, CHF 125 mit 2 Erwachsenen; Buchung erforderlich.">Ages 6–12; German and English; CHF 55/child, CHF 90 with 1 adult, CHF 125 with 2 adults; booking required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-33" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-34" data-category="4" data-location="Zürich" data-ages="6-9 10+" data-event-category="4">
+ <a class="event-photo-cell" href="https://paintiteasy.ch/en/detail/spinning-kids-1-2/" target="_blank" rel="noopener noreferrer" aria-label="Spinning Kids"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://paintiteasy.ch/en/detail/spinning-kids-1-2/" target="_blank" rel="noopener noreferrer">
+  <h3>Spinning Kids <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Paint It Easy, Zentralstrasse 2, Zürich" data-de="Paint It Easy, Zentralstrasse 2, Zürich">Paint It Easy, Zentralstrasse 2, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="11:00–12:30" data-de="11:00–12:30">11:00–12:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 6+; children&#x27;s pottery wheel workshop; German and English; CHF 80 including materials, glazing and firing; booking required." data-de="Ab 6 Jahren; Töpferkurs an der Drehscheibe für Kinder; Deutsch und Englisch; CHF 80 inkl. Material, Glasieren und Brennen; Buchung erforderlich.">Ages 6+; children&#x27;s pottery wheel workshop; German and English; CHF 80 including materials, glazing and firing; booking required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-34" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-35" data-category="4" data-location="Richterswil" data-ages="3-5 6-9" data-event-category="4">
+ <a class="event-photo-cell" href="https://www.richterswil.ch/anlaesseaktuelles/7836724" target="_blank" rel="noopener noreferrer" aria-label="Familien-Atelier mit 100 Stories"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.richterswil.ch/anlaesseaktuelles/7836724" target="_blank" rel="noopener noreferrer">
+  <h3>Familien-Atelier mit 100 Stories <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="L&#x27;Atelier im Bürgi, Richterswil" data-de="L&#x27;Atelier im Bürgi, Richterswil">L&#x27;Atelier im Bürgi, Richterswil</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–16:00" data-de="13:00–16:00">13:00–16:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 3–8 with an accompanying adult; painting, clay, light play and building; FREE; registration required." data-de="3–8 Jahre mit erwachsener Begleitperson; Malen, Ton, Lichtspiele und Bauen; GRATIS; Anmeldung erforderlich.">Ages 3–8 with an accompanying adult; painting, clay, light play and building; FREE; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-35" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-36" data-category="4" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="4">
+ <a class="event-photo-cell" href="https://kulturzueri.ch/db/veranstaltungen/1082-7303-frostblau_und_schneeweiss/" target="_blank" rel="noopener noreferrer" aria-label="Frostblau und Schneeweiss"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://kulturzueri.ch/db/veranstaltungen/1082-7303-frostblau_und_schneeweiss/" target="_blank" rel="noopener noreferrer">
+  <h3>Frostblau und Schneeweiss <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kunsthaus Zürich, Chipperfield-Bau, Zürich" data-de="Kunsthaus Zürich, Chipperfield-Bau, Zürich">Kunsthaus Zürich, Chipperfield-Bau, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00–16:00" data-de="14:00–16:00">14:00–16:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 5+; winter painting workshop; CHF 20; ticket booking." data-de="Ab 5 Jahren; winterlicher Malworkshop; CHF 20; Ticketbuchung.">Ages 5+; winter painting workshop; CHF 20; ticket booking.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-36" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-37" data-category="4" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="4">
+ <a class="event-photo-cell" href="https://www.kunsthallezurich.ch/de/kalender/10355-ausstellungsrundgang-bei-nacht" target="_blank" rel="noopener noreferrer" aria-label="Ausstellungsrundgang bei Nacht"><span class="event-placeholder" aria-hidden="true">🎨</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.kunsthallezurich.ch/de/kalender/10355-ausstellungsrundgang-bei-nacht" target="_blank" rel="noopener noreferrer">
+  <h3>Ausstellungsrundgang bei Nacht <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kunsthalle Zürich, Zürich" data-de="Kunsthalle Zürich, Zürich">Kunsthalle Zürich, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="23:50–00:30 (+1 day)" data-de="23:50–00:30 (+1 Tag)">23:50–00:30 (+1 day)</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 4+; children FREE; adults CHF 16 including admission; adult accompaniment through age 16; registration required." data-de="Ab 4 Jahren; Kinder GRATIS; Erwachsene CHF 16 inkl. Eintritt; bis 16 Jahre mit erwachsener Begleitperson; Anmeldung erforderlich.">Ages 4+; children FREE; adults CHF 16 including admission; adult accompaniment through age 16; registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-37" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="5"><h2 class="event-group-title"><span aria-hidden="true">🎵</span><span data-en="Music" data-de="Musik">Music</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-38" data-category="5" data-location="Zürich" data-ages="0-2 3-5 6-9" data-event-category="5">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/singe-am-samschtig-21566/" target="_blank" rel="noopener noreferrer" aria-label="Singe am Samschtig"><span class="event-placeholder" aria-hidden="true">🎵</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/singe-am-samschtig-21566/" target="_blank" rel="noopener noreferrer">
+  <h3>Singe am Samschtig <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kirchenzentrum Balgrist, Zürich" data-de="Kirchenzentrum Balgrist, Zürich">Kirchenzentrum Balgrist, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="09:30–10:10 / 10:30–11:10" data-de="09:30–10:10 / 10:30–11:10">09:30–10:10 / 10:30–11:10</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Kindergarten-age children and younger siblings with accompanying adults; CHF 5/child." data-de="Kindergartenkinder und jüngere Geschwister mit erwachsener Begleitperson; CHF 5/Kind.">Kindergarten-age children and younger siblings with accompanying adults; CHF 5/child.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-38" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-39" data-category="5" data-location="Zürich" data-ages="6-9 10+" data-event-category="5">
+ <a class="event-photo-cell" href="https://filmkids.ch/event/zuerich-musical-workshop-2027/" target="_blank" rel="noopener noreferrer" aria-label="Musical Workshop 2027"><span class="event-placeholder" aria-hidden="true">🎵</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://filmkids.ch/event/zuerich-musical-workshop-2027/" target="_blank" rel="noopener noreferrer">
+  <h3>Musical Workshop 2027 <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="filmkids Studio, Zürich" data-de="filmkids Studio, Zürich">filmkids Studio, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–16:00" data-de="10:00–16:00">10:00–16:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 9–14; singing, dancing and film musicals; beginners and advanced participants; two-day workshop including Sunday 10 Jan 11:00–16:00; CHF 200/weekend; 50% KulturLegi discount; registration and media consent required." data-de="9–14 Jahre; Singen, Tanzen und Filmmusicals; für Anfänger und Fortgeschrittene; zweitägiger Workshop inkl. Sonntag, 10. Jan., 11:00–16:00; CHF 200/Wochenende; 50 % KulturLegi-Rabatt; Anmeldung und Medien-Einwilligung erforderlich.">Ages 9–14; singing, dancing and film musicals; beginners and advanced participants; two-day workshop including Sunday 10 Jan 11:00–16:00; CHF 200/weekend; 50% KulturLegi discount; registration and media consent required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-39" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-40" data-category="5" data-location="Dübendorf" data-ages="" data-event-category="5">
+ <a class="event-photo-cell" href="https://www.guidle.com/de/veranstaltungen/klassisch/duebendorf/von-garklein-bis-subkontrabass-blockfloetenkonzert_AgMuaXV" target="_blank" rel="noopener noreferrer" aria-label="Von Garklein bis Subkontrabass – Blockflötenkonzert"><span class="event-placeholder" aria-hidden="true">🎵</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.guidle.com/de/veranstaltungen/klassisch/duebendorf/von-garklein-bis-subkontrabass-blockfloetenkonzert_AgMuaXV" target="_blank" rel="noopener noreferrer">
+  <h3>Von Garklein bis Subkontrabass – Blockflötenkonzert <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Lazariterkirche Gfenn, Dübendorf" data-de="Lazariterkirche Gfenn, Dübendorf">Lazariterkirche Gfenn, Dübendorf</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="17:00–18:10" data-de="17:00–18:10">17:00–18:10</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Family recorder concert; FREE admission; voluntary collection." data-de="Blockflötenkonzert für Familien; Eintritt GRATIS; freiwillige Kollekte.">Family recorder concert; FREE admission; voluntary collection.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-40" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="6"><h2 class="event-group-title"><span aria-hidden="true">🎬</span><span data-en="Cinema" data-de="Kino">Cinema</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-41" data-category="6" data-location="Zürich" data-ages="" data-event-category="6">
+ <a class="event-photo-cell" href="https://outnow.ch/Kinoprogramm/Zuerich/Abaton/2027-01-09/" target="_blank" rel="noopener noreferrer" aria-label="ViQueens – Die Wikingerprinzessin: Volle Fahrt voraus!"><span class="event-placeholder" aria-hidden="true">🎬</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://outnow.ch/Kinoprogramm/Zuerich/Abaton/2027-01-09/" target="_blank" rel="noopener noreferrer">
+  <h3>ViQueens – Die Wikingerprinzessin: Volle Fahrt voraus! <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="blue Cinema Abaton, Screen 4, Zürich" data-de="blue Cinema Abaton, Saal 4, Zürich">blue Cinema Abaton, Screen 4, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00" data-de="14:00">14:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="German; animated family adventure." data-de="Deutsch; animiertes Familienabenteuer.">German; animated family adventure.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-41" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-42" data-category="6" data-location="Winterthur" data-ages="" data-event-category="6">
+ <a class="event-photo-cell" href="https://outnow.ch/Kinoprogramm/Winterthur/Maxx/2027-01-09/" target="_blank" rel="noopener noreferrer" aria-label="ViQueens – Die Wikingerprinzessin: Volle Fahrt voraus!"><span class="event-placeholder" aria-hidden="true">🎬</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://outnow.ch/Kinoprogramm/Winterthur/Maxx/2027-01-09/" target="_blank" rel="noopener noreferrer">
+  <h3>ViQueens – Die Wikingerprinzessin: Volle Fahrt voraus! <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="blue Cinema Maxx, Screen 3, Winterthur" data-de="blue Cinema Maxx, Saal 3, Winterthur">blue Cinema Maxx, Screen 3, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00" data-de="14:00">14:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="German; animated family adventure." data-de="Deutsch; animiertes Familienabenteuer.">German; animated family adventure.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-42" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-43" data-category="6" data-location="Zürich" data-ages="6-9 10+" data-event-category="6">
+ <a class="event-photo-cell" href="https://www.filmpodium.ch/event-details/93656/familienfilm-hugo-cabret" target="_blank" rel="noopener noreferrer" aria-label="Hugo Cabret"><span class="event-placeholder" aria-hidden="true">🎬</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.filmpodium.ch/event-details/93656/familienfilm-hugo-cabret" target="_blank" rel="noopener noreferrer">
+  <h3>Hugo Cabret <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Filmpodium, Zürich" data-de="Filmpodium, Zürich">Filmpodium, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="15:00 (128 min)" data-de="15:00 (128 Min.)">15:00 (128 min)</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="German; admission 6+, recommended 8+; FREE children&#x27;s filmmaking workshop afterwards (approx. 30 min); no workshop registration required." data-de="Deutsch; Zutritt ab 6, empfohlen ab 8 Jahren; anschliessend GRATIS Filmworkshop für Kinder (ca. 30 Min.); keine Anmeldung zum Workshop erforderlich.">German; admission 6+, recommended 8+; FREE children&#x27;s filmmaking workshop afterwards (approx. 30 min); no workshop registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-43" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="7"><h2 class="event-group-title"><span aria-hidden="true">📚</span><span data-en="Stories" data-de="Geschichten">Stories</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-44" data-category="7" data-location="Winterthur" data-ages="0-2 3-5" data-event-category="7">
+ <a class="event-photo-cell" href="https://familyworld.ch/angebot/buecherzwerge-winterthurer-bibliotheken" target="_blank" rel="noopener noreferrer" aria-label="Bücherzwerge"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://familyworld.ch/angebot/buecherzwerge-winterthurer-bibliotheken" target="_blank" rel="noopener noreferrer">
+  <h3>Bücherzwerge <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Bibliothek Wülflingen, Winterthur" data-de="Bibliothek Wülflingen, Winterthur">Bibliothek Wülflingen, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–10:30" data-de="10:00–10:30">10:00–10:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Recommended ages 0–3; early literacy and storytelling." data-de="Empfohlen für 0–3 Jahre; frühe Sprachförderung und Geschichten.">Recommended ages 0–3; early literacy and storytelling.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-44" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-45" data-category="7" data-location="Wädenswil" data-ages="0-2 3-5" data-event-category="7">
+ <a class="event-photo-cell" href="https://www.waedenswil.ch/_docn/7364353/Buchstart_2027.pdf" target="_blank" rel="noopener noreferrer" aria-label="Buchstart – Reim &amp; Spiel"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.waedenswil.ch/_docn/7364353/Buchstart_2027.pdf" target="_blank" rel="noopener noreferrer">
+  <h3>Buchstart – Reim &amp; Spiel <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stadtbibliothek Wädenswil, Wädenswil" data-de="Stadtbibliothek Wädenswil, Wädenswil">Stadtbibliothek Wädenswil, Wädenswil</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–10:30" data-de="10:00–10:30">10:00–10:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 9 months–3 years with an accompanying adult; rhymes, songs and finger games; FREE; registration requested; limited places." data-de="9 Monate–3 Jahre mit erwachsener Begleitperson; Reime, Lieder und Fingerspiele; GRATIS; Anmeldung erwünscht; begrenzte Plätze.">Ages 9 months–3 years with an accompanying adult; rhymes, songs and finger games; FREE; registration requested; limited places.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-45" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-46" data-category="7" data-location="Opfikon" data-ages="0-2 3-5" data-event-category="7">
+ <a class="event-photo-cell" href="https://www.opfikon.ch/_docn/7425175/Kulturkommission_Veranstaltungsagenda_Januar_2027.pdf" target="_blank" rel="noopener noreferrer" aria-label="Buchstart mit Sabine Giannoulas"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.opfikon.ch/_docn/7425175/Kulturkommission_Veranstaltungsagenda_Januar_2027.pdf" target="_blank" rel="noopener noreferrer">
+  <h3>Buchstart mit Sabine Giannoulas <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stadtbibliothek Opfikon, Opfikon" data-de="Stadtbibliothek Opfikon, Opfikon">Stadtbibliothek Opfikon, Opfikon</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–10:30" data-de="10:00–10:30">10:00–10:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 0–4 with parents; FREE; no registration." data-de="0–4 Jahre mit Eltern; GRATIS; keine Anmeldung.">Ages 0–4 with parents; FREE; no registration.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-46" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-47" data-category="7" data-location="Oberglatt" data-ages="3-5 6-9 10+" data-event-category="7">
+ <a class="event-photo-cell" href="https://www.oberglatt.ch/portraet/portraet/aktuelles/agenda.html/87/event/2544/eventdate/4610" target="_blank" rel="noopener noreferrer" aria-label="Gschichtestund"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.oberglatt.ch/portraet/portraet/aktuelles/agenda.html/87/event/2544/eventdate/4610" target="_blank" rel="noopener noreferrer">
+  <h3>Gschichtestund <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Gemeindebibliothek Oberglatt, Oberglatt" data-de="Gemeindebibliothek Oberglatt, Oberglatt">Gemeindebibliothek Oberglatt, Oberglatt</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–11:00" data-de="10:00–11:00">10:00–11:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approx. 4+; two picture-book stories and a snack break." data-de="Ab ca. 4 Jahren; zwei Bilderbuchgeschichten und Znünipause.">Approx. 4+; two picture-book stories and a snack break.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-47" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-48" data-category="7" data-location="Winterthur" data-ages="" data-event-category="7">
+ <a class="event-photo-cell" href="https://familyworld.ch/angebot/stories-for-little-ears-stadtbibliothek-winterthur" target="_blank" rel="noopener noreferrer" aria-label="Stories for Little Ears"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://familyworld.ch/angebot/stories-for-little-ears-stadtbibliothek-winterthur" target="_blank" rel="noopener noreferrer">
+  <h3>Stories for Little Ears <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stadtbibliothek Winterthur, Winterthur" data-de="Stadtbibliothek Winterthur, Winterthur">Stadtbibliothek Winterthur, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–11:00" data-de="10:00–11:00">10:00–11:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="English storytelling for children." data-de="Englische Geschichten für Kinder.">English storytelling for children.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-48" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-49" data-category="7" data-location="Zürich" data-ages="" data-event-category="7">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-3711/" target="_blank" rel="noopener noreferrer" aria-label="Fiire mit de Chliine"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-3711/" target="_blank" rel="noopener noreferrer">
+  <h3>Fiire mit de Chliine <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Johanneskirche, Zürich" data-de="Johanneskirche, Zürich">Johanneskirche, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–11:00" data-de="10:00–11:00">10:00–11:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Children&#x27;s church celebration with storytelling, singing, crafts and prayer." data-de="Kinderkirchenfeier mit Geschichten, Singen, Basteln und Gebet.">Children&#x27;s church celebration with storytelling, singing, crafts and prayer.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-49" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-50" data-category="7" data-location="Zürich" data-ages="0-2 3-5 6-9" data-event-category="7">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-10212/" target="_blank" rel="noopener noreferrer" aria-label="Fiire mit de Chliine"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-10212/" target="_blank" rel="noopener noreferrer">
+  <h3>Fiire mit de Chliine <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kirche Leimbach, Zürich" data-de="Kirche Leimbach, Zürich">Kirche Leimbach, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–11:00" data-de="10:00–11:00">10:00–11:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Up to approximately 6 years with accompanying adults; picture-book stories, songs, prayer and crafts." data-de="Bis ca. 6 Jahre mit erwachsener Begleitperson; Bilderbuchgeschichten, Lieder, Gebet und Basteln.">Up to approximately 6 years with accompanying adults; picture-book stories, songs, prayer and crafts.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-50" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-51" data-category="7" data-location="Zürich" data-ages="0-2 3-5 6-9" data-event-category="7">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-12761/" target="_blank" rel="noopener noreferrer" aria-label="Fiire mit de Chliine"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-12761/" target="_blank" rel="noopener noreferrer">
+  <h3>Fiire mit de Chliine <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Kirche Unterstrass, Zürich" data-de="Kirche Unterstrass, Zürich">Kirche Unterstrass, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–10:30" data-de="10:00–10:30">10:00–10:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Approximately ages 2–7 with family; picture stories, hand puppets, songs and prayer." data-de="Ca. 2–7 Jahre mit Familie; Bildergeschichten, Handpuppen, Lieder und Gebet.">Approximately ages 2–7 with family; picture stories, hand puppets, songs and prayer.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-51" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-52" data-category="7" data-location="Zürich" data-ages="0-2 3-5" data-event-category="7">
+ <a class="event-photo-cell" href="https://www.pbz.ch/app/uploads/2026/08/pbz26_KinderTREFF_online.pdf" target="_blank" rel="noopener noreferrer" aria-label="KinderTREFF – Geschichtenzeit mit Seraina Rohner"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.pbz.ch/app/uploads/2026/08/pbz26_KinderTREFF_online.pdf" target="_blank" rel="noopener noreferrer">
+  <h3>KinderTREFF – Geschichtenzeit mit Seraina Rohner <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="PBZ Affoltern, Zürich" data-de="PBZ Affoltern, Zürich">PBZ Affoltern, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:30" data-de="10:30">10:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 2–3; FREE." data-de="2–3 Jahre; GRATIS.">Ages 2–3; FREE.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-52" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-53" data-category="7" data-location="Zürich" data-ages="0-2 3-5" data-event-category="7">
+ <a class="event-photo-cell" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-fluntern-10468/" target="_blank" rel="noopener noreferrer" aria-label="Fiire mit de Chliine Fluntern"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-fluntern-10468/" target="_blank" rel="noopener noreferrer">
+  <h3>Fiire mit de Chliine Fluntern <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Grosse Kirche Fluntern, Moserzimmer, Zürich" data-de="Grosse Kirche Fluntern, Moserzimmer, Zürich">Grosse Kirche Fluntern, Moserzimmer, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="11:00–12:00" data-de="11:00–12:00">11:00–12:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Young children through the first kindergarten year; biblical storytelling, singing, prayer and crafts." data-de="Kleine Kinder bis zum ersten Kindergartenjahr; biblische Geschichten, Singen, Gebet und Basteln.">Young children through the first kindergarten year; biblical storytelling, singing, prayer and crafts.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-53" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-54" data-category="7" data-location="Uster" data-ages="0-2 3-5 6-9" data-event-category="7">
+ <a class="event-photo-cell" href="https://www.uster.ch/anlaesseaktuelles/7894564" target="_blank" rel="noopener noreferrer" aria-label="Schenk mir eine Geschichte – Portugiesisch"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.uster.ch/anlaesseaktuelles/7894564" target="_blank" rel="noopener noreferrer">
+  <h3>Schenk mir eine Geschichte – Portugiesisch <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stadt- und Regionalbibliothek Uster, Uster" data-de="Stadt- und Regionalbibliothek Uster, Uster">Stadt- und Regionalbibliothek Uster, Uster</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00–15:30" data-de="14:00–15:30">14:00–15:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 2–6 with an accompanying adult; Portuguese stories, songs, games and crafts; FREE; registration requested." data-de="2–6 Jahre mit erwachsener Begleitperson; portugiesische Geschichten, Lieder, Spiele und Basteln; GRATIS; Anmeldung erwünscht.">Ages 2–6 with an accompanying adult; Portuguese stories, songs, games and crafts; FREE; registration requested.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-54" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-55" data-category="7" data-location="Winterthur" data-ages="" data-event-category="7">
+ <a class="event-photo-cell" href="https://familyworld.ch/angebot/lesezeit-kids-stadtbibliothek-winterthur" target="_blank" rel="noopener noreferrer" aria-label="LeseZeit Kids"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://familyworld.ch/angebot/lesezeit-kids-stadtbibliothek-winterthur" target="_blank" rel="noopener noreferrer">
+  <h3>LeseZeit Kids <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Stadtbibliothek Winterthur, Winterthur" data-de="Stadtbibliothek Winterthur, Winterthur">Stadtbibliothek Winterthur, Winterthur</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="14:00–15:00" data-de="14:00–15:00">14:00–15:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Children&#x27;s read-aloud session." data-de="Vorlesestunde für Kinder.">Children&#x27;s read-aloud session.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-55" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-56" data-category="7" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="7">
+ <a class="event-photo-cell" href="https://shop.e-guma.ch/museum-rietberg/de/events/amazonian-story-hour-in-portugese-4249554" target="_blank" rel="noopener noreferrer" aria-label="Amazonische Geschichtenstunde – auf Portugiesisch"><span class="event-placeholder" aria-hidden="true">📚</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://shop.e-guma.ch/museum-rietberg/de/events/amazonian-story-hour-in-portugese-4249554" target="_blank" rel="noopener noreferrer">
+  <h3>Amazonische Geschichtenstunde – auf Portugiesisch <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Museum Rietberg, Smaragd entrance, Zürich" data-de="Museum Rietberg, Eingang Smaragd, Zürich">Museum Rietberg, Smaragd entrance, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="15:30–16:30" data-de="15:30–16:30">15:30–16:30</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Recommended 5+; Portuguese storytelling; children through age 15 CHF 10, adults CHF 20; museum admission included; limited places; minimum 6 participants." data-de="Empfohlen ab 5 Jahren; Geschichten auf Portugiesisch; Kinder bis 15 Jahre CHF 10, Erwachsene CHF 20; Museumseintritt inkl.; begrenzte Plätze; mindestens 6 Teilnehmende.">Recommended 5+; Portuguese storytelling; children through age 15 CHF 10, adults CHF 20; museum admission included; limited places; minimum 6 participants.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-56" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="8"><h2 class="event-group-title"><span aria-hidden="true">🧸</span><span data-en="Flohmi" data-de="Flohmarkt">Flohmi</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><p class="empty-category" data-en="No verified children’s or family-specific flea market found." data-de="Kein verifizierter kinder- oder familienspezifischer Flohmarkt gefunden.">No verified children’s or family-specific flea market found.</p></div></section>
+<section class="event-group" data-section="9"><h2 class="event-group-title"><span aria-hidden="true">🎡</span><span data-en="Anytime Family Fun" data-de="Familienausflüge jederzeit">Anytime Family Fun</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-57" data-category="9" data-location="Zürich" data-ages="" data-event-category="9">
+ <a class="event-photo-cell" href="https://www.nmz.uzh.ch/de/dauerausstellung/dinosaurier/clara.html" target="_blank" rel="noopener noreferrer" aria-label="Mit Clara durchs Museum"><span class="event-placeholder" aria-hidden="true">🎡</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.nmz.uzh.ch/de/dauerausstellung/dinosaurier/clara.html" target="_blank" rel="noopener noreferrer">
+  <h3>Mit Clara durchs Museum <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Naturhistorisches Museum der Universität Zürich, Zürich" data-de="Naturhistorisches Museum der Universität Zürich, Zürich">Naturhistorisches Museum der Universität Zürich, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–17:00" data-de="10:00–17:00">10:00–17:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="FREE admission; interactive children&#x27;s discovery booklet CHF 2; children under 12 require adult accompaniment." data-de="Eintritt GRATIS; interaktives Entdeckerheft für Kinder CHF 2; Kinder unter 12 Jahren mit erwachsener Begleitperson.">FREE admission; interactive children&#x27;s discovery booklet CHF 2; children under 12 require adult accompaniment.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-57" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-58" data-category="9" data-location="Zürich" data-ages="6-9 10+" data-event-category="9">
+ <a class="event-photo-cell" href="https://www.kulturama.ch/besuchen/" target="_blank" rel="noopener noreferrer" aria-label="KULTURAMA Museum des Menschen"><span class="event-placeholder" aria-hidden="true">🎡</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.kulturama.ch/besuchen/" target="_blank" rel="noopener noreferrer">
+  <h3>KULTURAMA Museum des Menschen <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Zürich" data-de="Zürich">Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–18:00" data-de="13:00–18:00">13:00–18:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Recommended from school age with an accompanying adult; children 6–16 CHF 9, adults CHF 14." data-de="Ab Schulalter mit erwachsener Begleitperson empfohlen; Kinder 6–16 Jahre CHF 9, Erwachsene CHF 14.">Recommended from school age with an accompanying adult; children 6–16 CHF 9, adults CHF 14.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-58" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-59" data-category="9" data-location="Rümlang" data-ages="all" data-event-category="9">
+ <a class="event-photo-cell" href="https://fliplab.ch/zurich/oeffnungszeiten/" target="_blank" rel="noopener noreferrer" aria-label="FLIP LAB"><span class="event-placeholder" aria-hidden="true">🎡</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://fliplab.ch/zurich/oeffnungszeiten/" target="_blank" rel="noopener noreferrer">
+  <h3>FLIP LAB <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Rümlang" data-de="Rümlang">Rümlang</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–21:00" data-de="10:00–21:00">10:00–21:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Regular jumping from CHF 29/60 min; KiddyFlip ages 0–6 from 09:00–10:00, CHF 12/30 min or CHF 19/60 min; adult supervision required under 7; KiddyFlip accompanying adult ticket required; online booking available." data-de="Reguläres Springen ab CHF 29/60 Min.; KiddyFlip 0–6 Jahre von 09:00–10:00, CHF 12/30 Min. oder CHF 19/60 Min.; unter 7 Jahren erwachsene Aufsicht erforderlich; KiddyFlip-Begleitticket erforderlich; online buchbar.">Regular jumping from CHF 29/60 min; KiddyFlip ages 0–6 from 09:00–10:00, CHF 12/30 min or CHF 19/60 min; adult supervision required under 7; KiddyFlip accompanying adult ticket required; online booking available.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-59" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-60" data-category="9" data-location="Zürich" data-ages="3-5 6-9 10+" data-event-category="9">
+ <a class="event-photo-cell" href="https://www.fifamuseum.com/en/zurich/learn-with-us/kids-trail" target="_blank" rel="noopener noreferrer" aria-label="FIFA Museum – Kids&#x27; Trail &amp; Mini Kids&#x27; Trail"><span class="event-placeholder" aria-hidden="true">🎡</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.fifamuseum.com/en/zurich/learn-with-us/kids-trail" target="_blank" rel="noopener noreferrer">
+  <h3>FIFA Museum – Kids&#x27; Trail &amp; Mini Kids&#x27; Trail <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Zürich" data-de="Zürich">Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="10:00–18:00" data-de="10:00–18:00">10:00–18:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Mini Kids&#x27; Trail 4+; independent Kids&#x27; Trail 8+; discovery booklets FREE; under 7 FREE; ages 7–15 CHF 15; adults CHF 26; family ticket CHF 69 for 2 adults and 2 children aged 7–15." data-de="Mini Kids&#x27; Trail ab 4 Jahren; selbstständiger Kids&#x27; Trail ab 8 Jahren; Entdeckerhefte GRATIS; unter 7 Jahren GRATIS; 7–15 Jahre CHF 15; Erwachsene CHF 26; Familienticket CHF 69 für 2 Erwachsene und 2 Kinder von 7–15 Jahren.">Mini Kids&#x27; Trail 4+; independent Kids&#x27; Trail 8+; discovery booklets FREE; under 7 FREE; ages 7–15 CHF 15; adults CHF 26; family ticket CHF 69 for 2 adults and 2 children aged 7–15.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-60" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+<section class="event-group" data-section="10"><h2 class="event-group-title"><span aria-hidden="true">⭐</span><span data-en="Gugu Picks" data-de="Gugu-Tipps">Gugu Picks</span><span class="heading-accent" aria-hidden="true"></span></h2><div class="event-grid"><article class="event-card" data-id="zh-20270109-06" data-category="10" data-location="Dübendorf" data-ages="6-9 10+" data-event-category="1">
+ <a class="event-photo-cell" href="https://www.startbahn29.ch/p184000983.htm" target="_blank" rel="noopener noreferrer" aria-label="Offenes Labor"><span class="event-placeholder" aria-hidden="true">🎨 🛠️</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://www.startbahn29.ch/p184000983.htm" target="_blank" rel="noopener noreferrer">
+  <h3>Offenes Labor <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Startbahn 29, Dübendorf" data-de="Startbahn 29, Dübendorf">Startbahn 29, Dübendorf</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="13:00–17:00" data-de="13:00–17:00">13:00–17:00</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="Ages 6–25; science experiments, electronics, 3D printing, microscopes and invention projects; CHF 10/hour; ages 6–7 require adult accompaniment; advance registration required." data-de="6–25 Jahre; Experimente, Elektronik, 3D-Druck, Mikroskope und Erfindungsprojekte; CHF 10/Stunde; 6–7-Jährige mit erwachsener Begleitperson; Voranmeldung erforderlich.">Ages 6–25; science experiments, electronics, 3D printing, microscopes and invention projects; CHF 10/hour; ages 6–7 require adult accompaniment; advance registration required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-06" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article>
+<article class="event-card" data-id="zh-20270109-12" data-category="10" data-location="Zürich" data-ages="all" data-event-category="2">
+ <a class="event-photo-cell" href="https://projektilexperiences.com/zurich/de" target="_blank" rel="noopener noreferrer" aria-label="PROJEKTIL presents: LIFE – Cinematic"><span class="event-placeholder" aria-hidden="true">🎭</span></a>
+ <div class="event-info"><a class="event-info-link" href="https://projektilexperiences.com/zurich/de" target="_blank" rel="noopener noreferrer">
+  <h3>PROJEKTIL presents: LIFE – Cinematic <span class="outbound" aria-hidden="true">↗</span></h3>
+  <p class="event-meta"><span aria-hidden="true">📍</span><span data-en="Wasserkirche, Zürich" data-de="Wasserkirche, Zürich">Wasserkirche, Zürich</span></p>
+  <p class="event-meta"><span aria-hidden="true">🕒</span><span data-en="17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 min)" data-de="17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 Min.)">17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 min)</span></p>
+  <p class="event-meta event-desc"><span aria-hidden="true">📝</span><span data-en="All ages; first two screenings especially suitable for families with young children; tickets required." data-de="Für alle Altersgruppen; die ersten zwei Vorstellungen besonders für Familien mit kleinen Kindern geeignet; Tickets erforderlich.">All ages; first two screenings especially suitable for families with young children; tickets required.</span></p>
+ </a>
+ <button class="event-pin" type="button" data-pin="zh-20270109-12" aria-pressed="false" aria-label="Pin event" title="Pin event">📌</button></div>
+</article></div></section>
+   <!-- WEEKEND PLANS: SATURDAY END -->
+  </div>
+  <div id="sun-panel" hidden><div class="empty-state"><h2 data-en="Sunday Plans" data-de="Sonntagspläne">Sunday Plans</h2><p data-en="Zürich Sunday activities will be added here." data-de="Aktivitäten für Sonntag in Zürich werden hier ergänzt.">Zürich Sunday activities will be added here.</p></div></div>
+ </section>
+ <section class="panel" id="guides-panel" hidden><div class="empty-state"><h2 data-en="Family Guides" data-de="Familienguides">Family Guides</h2><p data-en="Zürich family guides are coming soon." data-de="Familienguides für Zürich folgen in Kürze.">Zürich family guides are coming soon.</p></div></section>
+ <section class="panel" id="deals-panel" hidden><div id="kids-offers" class="empty-state"><h2 data-en="Kids Offers" data-de="Angebote für Kinder">Kids Offers</h2><p data-en="Zürich kids offers will be added here." data-de="Angebote für Kinder in Zürich werden hier ergänzt.">Zürich kids offers will be added here.</p></div><div id="family-offers" class="empty-state" hidden><h2 data-en="Family Offers" data-de="Familienangebote">Family Offers</h2><p data-en="Zürich family offers will be added here." data-de="Familienangebote für Zürich werden hier ergänzt.">Zürich family offers will be added here.</p></div></section>
+</div>
+<footer class="footer">
+ <p data-en="GUGU Zürich · Entire canton of Zürich" data-de="GUGU Zürich · Gesamter Kanton Zürich">GUGU Zürich · Entire canton of Zürich</p>
+ <nav><a href="https://gugubasel.ch/" data-en="GUGU Basel" data-de="GUGU Basel">GUGU Basel</a><a href="mailto:info@gugubasel.ch" data-en="Contact" data-de="Kontakt">Contact</a><a href="https://gugubasel.ch/#about" data-en="About GUGU" data-de="Über GUGU">About GUGU</a><a href="https://gugubasel.ch/#terms" data-en="Terms" data-de="Nutzungsbedingungen">Terms</a></nav>
+ <p data-en="Check current details and availability with the organiser before visiting." data-de="Bitte vor dem Besuch aktuelle Angaben und Verfügbarkeit beim Veranstalter prüfen.">Check current details and availability with the organiser before visiting.</p>
+</footer>
+</div>
+<button id="back-to-top" aria-label="Back to top" hidden>↑</button>
+<dialog id="saved-events-dialog" aria-labelledby="saved-events-title"><button id="saved-events-close" type="button" aria-label="Close pinned items">×</button><h2 id="saved-events-title" data-en="📌 Pinned items" data-de="📌 Merkzettel">📌 Pinned items</h2><p id="saved-events-empty" data-en="Tap a grey pin on an activity to save it here." data-de="Tippe auf eine graue Pinnadel, um eine Aktivität hier zu speichern.">Tap a grey pin on an activity to save it here.</p><ul id="saved-events-list"></ul></dialog>
+<script type="application/json" id="gugu-zurich-events">[{"id": "zh-20270109-01", "category": 1, "title": "Makerspace Season", "venue": "NEOKIDS, Zürich", "venue_de": "NEOKIDS, Zürich", "location": "Zürich", "time": "09:00–10:30", "time_de": "09:00–10:30", "ages": ["6-9", "10+"], "en": "Ages 7+; electronics, tools and invention workshops; 12-session course from 9 Jan–17 Apr; CHF 1,020; registration required.", "de": "Ab 7 Jahren; Workshops zu Elektronik, Werkzeugen und Erfindungen; 12 Termine vom 9. Jan.–17. Apr.; CHF 1'020; Anmeldung erforderlich.", "urls": ["https://familyworld.ch/angebot/makerspace-season-neokids-zuerich-2027"]}, {"id": "zh-20270109-02", "category": 1, "title": "Basics – Einsteiger-Programmierkurs für Kinder", "venue": "codora, Zürich", "venue_de": "codora, Zürich", "location": "Zürich", "time": "09:00–12:15", "time_de": "09:00–12:15", "ages": ["6-9", "10+"], "en": "Grades 3–6; beginner programming; 5 Saturdays from 9 Jan–6 Feb; CHF 890 standard price; registration required.", "de": "3.–6. Klasse; Programmieren für Einsteiger; 5 Samstage vom 9. Jan.–6. Feb.; regulär CHF 890; Anmeldung erforderlich.", "urls": ["https://codora.ch/kurse/programmierkurs-basics-fuer-kinder/?occurrence=2027-01-09&time=1799485200"]}, {"id": "zh-20270109-03", "category": 1, "title": "Schach-Starterkurs für Anfänger", "venue": "Sternen Zauberei, Winterthur", "venue_de": "Sternen Zauberei, Winterthur", "location": "Winterthur", "time": "10:00–10:45", "time_de": "10:00–10:45", "ages": ["6-9", "10+"], "en": "Primary-school children; beginners; CHF 15; individual sessions bookable; maximum 10 children; registration required.", "de": "Primarschulkinder; für Anfänger; CHF 15; einzelne Termine buchbar; max. 10 Kinder; Anmeldung erforderlich.", "urls": ["https://sternenzauberei.ch/event/schach-starterkurs-fuer-anfaenger-im-primarschulalter/2027-01-09/"]}, {"id": "zh-20270109-04", "category": 1, "title": "Mit fliegendem Teppich durch die Geschichte", "venue": "Landesmuseum Zürich, Zürich", "venue_de": "Landesmuseum Zürich, Zürich", "location": "Zürich", "time": "10:00–17:00", "time_de": "10:00–17:00", "ages": ["3-5", "6-9", "10+"], "en": "Ages 4+; interactive historical adventure with puzzles, costumes, hidden places and drawing; children through age 16 FREE; adults CHF 13.", "de": "Ab 4 Jahren; interaktives Geschichtsabenteuer mit Rätseln, Kostümen, Verstecken und Zeichnen; Kinder bis 16 Jahre GRATIS; Erwachsene CHF 13.", "urls": ["https://www.landesmuseum.ch/familienausstellung"]}, {"id": "zh-20270109-05", "category": 1, "title": "LEGO-RoboterLab", "venue": "codora, Zürich", "venue_de": "codora, Zürich", "location": "Zürich", "time": "10:45–12:15 / 13:15–14:45", "time_de": "10:45–12:15 / 13:15–14:45", "ages": ["6-9", "10+"], "en": "Grades 3–10; build and programme LEGO robots; CHF 99/session; first trial CHF 49.50 with ROBOSCHNUPPERN; limited trial places; registration required.", "de": "3.–10. Klasse; LEGO-Roboter bauen und programmieren; CHF 99/Termin; erstes Schnuppern CHF 49.50 mit ROBOSCHNUPPERN; begrenzte Schnupperplätze; Anmeldung erforderlich.", "urls": ["https://codora.ch/kurse/lego-roboter-lab-3-10-klasse-schulbegleitend/?occurrence=2027-01-09&time=1799491500"]}, {"id": "zh-20270109-06", "category": 1, "title": "Offenes Labor", "venue": "Startbahn 29, Dübendorf", "venue_de": "Startbahn 29, Dübendorf", "location": "Dübendorf", "time": "13:00–17:00", "time_de": "13:00–17:00", "ages": ["6-9", "10+"], "en": "Ages 6–25; science experiments, electronics, 3D printing, microscopes and invention projects; CHF 10/hour; ages 6–7 require adult accompaniment; advance registration required.", "de": "6–25 Jahre; Experimente, Elektronik, 3D-Druck, Mikroskope und Erfindungsprojekte; CHF 10/Stunde; 6–7-Jährige mit erwachsener Begleitperson; Voranmeldung erforderlich.", "urls": ["https://www.startbahn29.ch/p184000983.htm"]}, {"id": "zh-20270109-07", "category": 1, "title": "Kinderführung – Discover the Universe", "venue": "Urania-Sternwarte, Zürich", "venue_de": "Urania-Sternwarte, Zürich", "location": "Zürich", "time": "14:00–15:00 / 15:30–16:30 / 17:00–18:00", "time_de": "14:00–15:00 / 15:30–16:30 / 17:00–18:00", "ages": ["6-9", "10+"], "en": "School-age children; CHF 5/person; maximum 2 accompanying adults; advance tickets.", "de": "Schulkinder; CHF 5/Person; max. 2 erwachsene Begleitpersonen; Tickets im Voraus.", "urls": ["https://eventfrog.ch/de/p/gruppen/kinderfuehrungen-6681846270614597708.html"]}, {"id": "zh-20270109-08", "category": 1, "title": "Robotik und KI für Kinder", "venue": "AAL Embodied AI Hub, Zürich", "venue_de": "AAL Embodied AI Hub, Zürich", "location": "Zürich", "time": "14:30–16:30", "time_de": "14:30–16:30", "ages": ["6-9", "10+"], "en": "Ages 6–12; practical robotics and artificial intelligence activities with real robots and smart toys; Saturday course; registration required.", "de": "6–12 Jahre; praktische Robotik- und KI-Aktivitäten mit echten Robotern und intelligentem Spielzeug; Samstagskurs; Anmeldung erforderlich.", "urls": ["https://eventfrog.ch/de/p/kinderveranstaltungen/kurs/robotik-und-ki-fuer-kinder-612-jahre-samstagskurs-in-zuer-zuerich-7518373936943372575.html"]}, {"id": "zh-20270109-09", "category": 2, "title": "Rigo und Rosa – Freunde fürs Leben", "venue": "Kanzlei Club, Zürich", "venue_de": "Kanzlei Club, Zürich", "location": "Zürich", "time": "11:00–13:00 / 14:00–16:00", "time_de": "11:00–13:00 / 14:00–16:00", "ages": ["3-5", "6-9", "10+"], "en": "Recommended 4+; Swiss German family theatre; children CHF 38, adults CHF 42 plus booking fees.", "de": "Empfohlen ab 4 Jahren; Familientheater auf Schweizerdeutsch; Kinder CHF 38, Erwachsene CHF 42 zzgl. Buchungsgebühren.", "urls": ["https://www.andakids.ch/rigoundrosa"]}, {"id": "zh-20270109-10", "category": 2, "title": "Der Löwe, der nicht schreiben konnte", "venue": "Bernhard Theater, Zürich", "venue_de": "Bernhard Theater, Zürich", "location": "Zürich", "time": "11:00 (80 min)", "time_de": "11:00 (80 Min.)", "ages": ["3-5", "6-9", "10+"], "en": "Ages 4+; family musical; CHF 49; limited tickets remaining.", "de": "Ab 4 Jahren; Familienmusical; CHF 49; nur noch begrenzt Tickets verfügbar.", "urls": ["https://www.bernhard-theater.ch/spielplan/der-loewe-der-nicht-schreiben-konnte/"]}, {"id": "zh-20270109-11", "category": 2, "title": "Die Schneekönigin – Gruppe B", "venue": "Kindertheater Metzenthin, Aula Rämibühl, Zürich", "venue_de": "Kindertheater Metzenthin, Aula Rämibühl, Zürich", "location": "Zürich", "time": "15:00 (approx. 140 min including interval)", "time_de": "15:00 (ca. 140 Min. inkl. Pause)", "ages": ["3-5", "6-9", "10+"], "en": "Ages 4+; CHF 20/26/32; individual ticket required.", "de": "Ab 4 Jahren; CHF 20/26/32; Einzelticket erforderlich.", "urls": ["https://www.metzenthin.ch/projekt/die-schneekoenigin/"]}, {"id": "zh-20270109-12", "category": 2, "title": "PROJEKTIL presents: LIFE – Cinematic", "venue": "Wasserkirche, Zürich", "venue_de": "Wasserkirche, Zürich", "location": "Zürich", "time": "17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 min)", "time_de": "17:45 / 18:30 / 19:15 / 20:00 / 20:45 / 21:30 / 22:15 (30 Min.)", "ages": ["all"], "en": "All ages; first two screenings especially suitable for families with young children; tickets required.", "de": "Für alle Altersgruppen; die ersten zwei Vorstellungen besonders für Familien mit kleinen Kindern geeignet; Tickets erforderlich.", "urls": ["https://projektilexperiences.com/zurich/de"]}, {"id": "zh-20270109-13", "category": 3, "title": "ElKi Turnen am Samstag", "venue": "Turnhalle Neuwies, Wald ZH", "venue_de": "Turnhalle Neuwies, Wald ZH", "location": "Wald ZH", "time": "09:00–10:00", "time_de": "09:00–10:00", "ages": ["0-2", "3-5"], "en": "Ages approx. 2.5–5 with an accompanying adult; CHF 5/child; pay on site; no registration.", "de": "Ca. 2,5–5 Jahre mit erwachsener Begleitperson; CHF 5/Kind; Zahlung vor Ort; keine Anmeldung.", "urls": ["https://www.tvwald.ch/riegen/el-ki-turnen/"]}, {"id": "zh-20270109-14", "category": 3, "title": "Babyschwimmen – MINIS Level 5", "venue": "Stiftung Pigna, Kloten", "venue_de": "Stiftung Pigna, Kloten", "location": "Kloten", "time": "09:00–09:30", "time_de": "09:00–09:30", "ages": ["0-2"], "en": "Approx. 10–12 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 322 including pool admission; registration required.", "de": "Ca. 10–12 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 322 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59849/"]}, {"id": "zh-20270109-15", "category": 3, "title": "Eislaufen", "venue": "Dolder Eisbahn, Zürich", "venue_de": "Dolder Eisbahn, Zürich", "location": "Zürich", "time": "09:00–22:30", "time_de": "09:00–22:30", "ages": ["all"], "en": "Children 6–15 CHF 4; ages 16–19 CHF 6; adults CHF 8; family admission including skate rental CHF 50 for 2 adults and up to 3 children under 16.", "de": "Kinder 6–15 Jahre CHF 4; 16–19 Jahre CHF 6; Erwachsene CHF 8; Familieneintritt inkl. Schlittschuhmiete CHF 50 für 2 Erwachsene und bis zu 3 Kinder unter 16.", "urls": ["https://doldereisundbad.ch/eisbahn/"]}, {"id": "zh-20270109-16", "category": 3, "title": "Anfänger mit Eltern – Schwimmkurs", "venue": "Hallenbad Kilchberg, Kilchberg", "venue_de": "Hallenbad Kilchberg, Kilchberg", "location": "Kilchberg", "time": "10:00–10:30 / 11:00–11:30", "time_de": "10:00–10:30 / 11:00–11:30", "ages": ["0-2", "3-5", "6-9", "10+"], "en": "Approx. 2+ with an accompanying adult in the water; semester course from 9 Jan–3 Jul; CHF 460; registration required.", "de": "Ab ca. 2 Jahren mit erwachsener Begleitperson im Wasser; Semesterkurs vom 9. Jan.–3. Juli; CHF 460; Anmeldung erforderlich.", "urls": ["https://monirossi.ch/de/kurse/ss27-samstag-anfaenger-mit-eltern-1000-kilchberg", "https://monirossi.ch/de/kurse/ss27-samstag-anfaenger-mit-eltern-1100-kilchberg"]}, {"id": "zh-20270109-17", "category": 3, "title": "Dietiker Neujahrslauf – Kids & Youth Run", "venue": "Stadthalle Dietikon, Dietikon", "venue_de": "Stadthalle Dietikon, Dietikon", "location": "Dietikon", "time": "U10 11:30 / U12 11:40 / U14 11:50 / U16 12:05 / U8 girls 12:25 / U8 boys 12:30", "time_de": "U10 11:30 / U12 11:40 / U14 11:50 / U16 12:05 / U8 Mädchen 12:25 / U8 Knaben 12:30", "ages": ["0-2", "3-5", "6-9", "10+"], "en": "U8 born 2020–2025, 700 m FREE; U10–U12 1.3 km CHF 10; U14–U16 2.3 km CHF 10; registration required.", "de": "U8 Jahrgänge 2020–2025, 700 m GRATIS; U10–U12 1,3 km CHF 10; U14–U16 2,3 km CHF 10; Anmeldung erforderlich.", "urls": ["https://www.zuerilaufcup.ch/12-laeufe/dietiker-neujahrslauf"]}, {"id": "zh-20270109-18", "category": 3, "title": "Babyschwimmen – MINIS Level 6", "venue": "Spital Uster, Uster", "venue_de": "Spital Uster, Uster", "location": "Uster", "time": "11:30–12:00", "time_de": "11:30–12:00", "ages": ["0-2"], "en": "Approx. 12–15 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 322 including pool admission; registration required.", "de": "Ca. 12–15 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 322 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59378/"]}, {"id": "zh-20270109-19", "category": 3, "title": "Krebsli – Schwimmkurs", "venue": "Hallenbad Kilchberg, Kilchberg", "venue_de": "Hallenbad Kilchberg, Kilchberg", "location": "Kilchberg", "time": "12:00–12:30", "time_de": "12:00–12:30", "ages": ["3-5", "6-9", "10+"], "en": "Ages 4+; children comfortable putting their face in water without goggles; semester course from 9 Jan–3 Jul; CHF 460; registration required.", "de": "Ab 4 Jahren; Kinder, die ihr Gesicht ohne Schwimmbrille ins Wasser tauchen können; Semesterkurs vom 9. Jan.–3. Juli; CHF 460; Anmeldung erforderlich.", "urls": ["https://monirossi.ch/de/kurse/ss27-samstag-krebsli-1200-kilchberg"]}, {"id": "zh-20270109-20", "category": 3, "title": "Kinderschwimmen – MASTERS Level 5", "venue": "Spital Uster, Uster", "venue_de": "Spital Uster, Uster", "location": "Uster", "time": "12:15", "time_de": "12:15", "ages": ["3-5", "6-9", "10+"], "en": "From approx. 3 years 2 months; 8 lessons from 9 Jan–27 Feb; CHF 342 including pool admission; registration required.", "de": "Ab ca. 3 Jahren und 2 Monaten; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 342 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59332/"]}, {"id": "zh-20270109-21", "category": 3, "title": "Krokodil – Schwimmkurs", "venue": "Hallenbad Kilchberg, Kilchberg", "venue_de": "Hallenbad Kilchberg, Kilchberg", "location": "Kilchberg", "time": "13:00–13:30", "time_de": "13:00–13:30", "ages": [], "en": "Tintenfisch swimming badge or equivalent skills required; semester course from 9 Jan–3 Jul; CHF 460; registration required.", "de": "Schwimmabzeichen Tintenfisch oder gleichwertige Fähigkeiten erforderlich; Semesterkurs vom 9. Jan.–3. Juli; CHF 460; Anmeldung erforderlich.", "urls": ["https://monirossi.ch/de/kurse/ss27-samstag-krokodil-1300-kilchberg"]}, {"id": "zh-20270109-22", "category": 3, "title": "Mix Akrobatik, Ballett & Jazzdance", "venue": "Dance4Fun, Uster", "venue_de": "Dance4Fun, Uster", "location": "Uster", "time": "13:00–13:55", "time_de": "13:00–13:55", "ages": ["10+"], "en": "Ages 10–14; 10-session course from 9 Jan–3 Apr; CHF 200; registration required.", "de": "10–14 Jahre; 10 Termine vom 9. Jan.–3. Apr.; CHF 200; Anmeldung erforderlich.", "urls": ["https://www.dancefun.ch/tanzkurse/kinder-und-jugendliche/mix-akrobatik-ballett-jazzdance"]}, {"id": "zh-20270109-23", "category": 3, "title": "Tuch Workshops – Aerial Silks", "venue": "filacro, Alte Giesserei Keller, Nänikon", "venue_de": "filacro, Alte Giesserei Keller, Nänikon", "location": "Nänikon", "time": "13:00–14:00 / 14:30–16:00", "time_de": "13:00–14:00 / 14:30–16:00", "ages": ["6-9", "10+"], "en": "Children 7+ CHF 40; teenagers and adults CHF 75; booking required; confirm age-specific session when booking.", "de": "Kinder ab 7 Jahren CHF 40; Jugendliche und Erwachsene CHF 75; Buchung erforderlich; altersgerechten Termin bei der Buchung bestätigen.", "urls": ["https://www.uster-agenda.ch/suche/tuch-workshops-naenikon_ATNMXsU"]}, {"id": "zh-20270109-24", "category": 3, "title": "Kinderschwimmen – MAXIS Level 1", "venue": "Stiftung Brühlgut, Winterthur", "venue_de": "Stiftung Brühlgut, Winterthur", "location": "Winterthur", "time": "13:15–13:45", "time_de": "13:15–13:45", "ages": ["0-2"], "en": "Approx. 15–17 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.", "de": "Ca. 15–17 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59823/"]}, {"id": "zh-20270109-25", "category": 3, "title": "ElKi-Reiten A", "venue": "Lindenhof, Bassersdorf", "venue_de": "Lindenhof, Bassersdorf", "location": "Bassersdorf", "time": "13:30–14:45", "time_de": "13:30–14:45", "ages": ["3-5"], "en": "Ages 3–5 with parent; pony grooming, riding and obstacle activities; existing semester programme; CHF 45/lesson within CHF 450 subscription; registration required.", "de": "3–5 Jahre mit Elternteil; Ponys pflegen, reiten und Hindernisse überwinden; laufendes Semesterprogramm; CHF 45/Lektion im CHF 450-Abo; Anmeldung erforderlich.", "urls": ["https://www.araber-berber.ch/reitschule1/elki-reiten"]}, {"id": "zh-20270109-26", "category": 3, "title": "Indoor-Spielplatz", "venue": "KIZ Saatlen, Gemeindesaal, Zürich", "venue_de": "KIZ Saatlen, Gemeindesaal, Zürich", "location": "Zürich", "time": "14:00–17:00", "time_de": "14:00–17:00", "ages": ["3-5", "6-9"], "en": "Primarily ages 4–8; trampoline, climbing tower and giant soft-play blocks; accompanying adult required.", "de": "Vor allem 4–8 Jahre; Trampolin, Kletterturm und grosse Softbausteine; erwachsene Begleitperson erforderlich.", "urls": ["https://reformiert-zuerich.ch/event/indoor-spielplatz-16380/"]}, {"id": "zh-20270109-27", "category": 3, "title": "Kinderschwimmen – MAXIS Level 6", "venue": "Stiftung Brühlgut, Winterthur", "venue_de": "Stiftung Brühlgut, Winterthur", "location": "Winterthur", "time": "14:00–14:30", "time_de": "14:00–14:30", "ages": ["0-2"], "en": "Approx. 28–30 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.", "de": "Ca. 28–30 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59680/"]}, {"id": "zh-20270109-28", "category": 3, "title": "Kinderschwimmen – MAXIS Level 3", "venue": "Stiftung Brühlgut, Winterthur", "venue_de": "Stiftung Brühlgut, Winterthur", "location": "Winterthur", "time": "14:45–15:15", "time_de": "14:45–15:15", "ages": ["0-2"], "en": "Approx. 19–24 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.", "de": "Ca. 19–24 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59259/"]}, {"id": "zh-20270109-29", "category": 3, "title": "Babyschwimmen – MINIS Level 2", "venue": "Wohnzentrum Frankental, Zürich", "venue_de": "Wohnzentrum Frankental, Zürich", "location": "Zürich", "time": "15:15–15:45", "time_de": "15:15–15:45", "ages": ["0-2"], "en": "Approx. 4–6 months with parent; 8 lessons from 9 Jan–27 Feb; CHF 332 including pool admission; registration required.", "de": "Ca. 4–6 Monate mit Elternteil; 8 Lektionen vom 9. Jan.–27. Feb.; CHF 332 inkl. Badeintritt; Anmeldung erforderlich.", "urls": ["https://firstflow.wassererleben.ch/de/anmeldung/courseUid/59697/"]}, {"id": "zh-20270109-30", "category": 3, "title": "Spielnami", "venue": "Sporthalle Langweg, Oberrieden", "venue_de": "Sporthalle Langweg, Oberrieden", "location": "Oberrieden", "time": "16:00–18:00", "time_de": "16:00–18:00", "ages": [], "en": "Open children's sports and play afternoon; FREE; no registration.", "de": "Offener Sport- und Spielnachmittag für Kinder; GRATIS; keine Anmeldung.", "urls": ["https://www.oberrieden.ch/events/7258"]}, {"id": "zh-20270109-31", "category": 4, "title": "Offene Bastelwerkstatt", "venue": "GZ Roos, Regensdorf", "venue_de": "GZ Roos, Regensdorf", "location": "Regensdorf", "time": "09:30–12:00", "time_de": "09:30–12:00", "ages": ["0-2", "3-5", "6-9"], "en": "Ages 2–6 with an accompanying adult; CHF 10/child including materials; adults FREE; no registration.", "de": "2–6 Jahre mit erwachsener Begleitperson; CHF 10/Kind inkl. Material; Erwachsene GRATIS; keine Anmeldung.", "urls": ["https://www.gzroos.ch/angebote/kinder-familien/regelmaessige-angebote/offene-bastelwerkstatt"]}, {"id": "zh-20270109-32", "category": 4, "title": "Malen und Gestalten für Kinder und Jugendliche", "venue": "Sonnegg Atelier, Zürich-Höngg", "venue_de": "Sonnegg Atelier, Zürich-Höngg", "location": "Zürich", "time": "09:45–11:15 / 11:45–13:15", "time_de": "09:45–11:15 / 11:45–13:15", "ages": [], "en": "Painting and creative activities for children and teenagers.", "de": "Malen und kreatives Gestalten für Kinder und Jugendliche.", "urls": ["https://reformiert-zuerich.ch/event/malen-und-gestalten-kinder-jugendliche-19666/"]}, {"id": "zh-20270109-33", "category": 4, "title": "Picasso in Pajamas", "venue": "Paint It Easy, Bederstrasse 91, Zürich", "venue_de": "Paint It Easy, Bederstrasse 91, Zürich", "location": "Zürich", "time": "10:30–12:00; collection until 12:15", "time_de": "10:30–12:00; Abholung bis 12:15", "ages": ["6-9", "10+"], "en": "Ages 6–12; German and English; CHF 55/child, CHF 90 with 1 adult, CHF 125 with 2 adults; booking required.", "de": "6–12 Jahre; Deutsch und Englisch; CHF 55/Kind, CHF 90 mit 1 Erwachsenen, CHF 125 mit 2 Erwachsenen; Buchung erforderlich.", "urls": ["https://paintiteasy.ch/detail/picasso-in-pajamas/"]}, {"id": "zh-20270109-34", "category": 4, "title": "Spinning Kids", "venue": "Paint It Easy, Zentralstrasse 2, Zürich", "venue_de": "Paint It Easy, Zentralstrasse 2, Zürich", "location": "Zürich", "time": "11:00–12:30", "time_de": "11:00–12:30", "ages": ["6-9", "10+"], "en": "Ages 6+; children's pottery wheel workshop; German and English; CHF 80 including materials, glazing and firing; booking required.", "de": "Ab 6 Jahren; Töpferkurs an der Drehscheibe für Kinder; Deutsch und Englisch; CHF 80 inkl. Material, Glasieren und Brennen; Buchung erforderlich.", "urls": ["https://paintiteasy.ch/en/detail/spinning-kids-1-2/"]}, {"id": "zh-20270109-35", "category": 4, "title": "Familien-Atelier mit 100 Stories", "venue": "L'Atelier im Bürgi, Richterswil", "venue_de": "L'Atelier im Bürgi, Richterswil", "location": "Richterswil", "time": "13:00–16:00", "time_de": "13:00–16:00", "ages": ["3-5", "6-9"], "en": "Ages 3–8 with an accompanying adult; painting, clay, light play and building; FREE; registration required.", "de": "3–8 Jahre mit erwachsener Begleitperson; Malen, Ton, Lichtspiele und Bauen; GRATIS; Anmeldung erforderlich.", "urls": ["https://www.richterswil.ch/anlaesseaktuelles/7836724"]}, {"id": "zh-20270109-36", "category": 4, "title": "Frostblau und Schneeweiss", "venue": "Kunsthaus Zürich, Chipperfield-Bau, Zürich", "venue_de": "Kunsthaus Zürich, Chipperfield-Bau, Zürich", "location": "Zürich", "time": "14:00–16:00", "time_de": "14:00–16:00", "ages": ["3-5", "6-9", "10+"], "en": "Ages 5+; winter painting workshop; CHF 20; ticket booking.", "de": "Ab 5 Jahren; winterlicher Malworkshop; CHF 20; Ticketbuchung.", "urls": ["https://kulturzueri.ch/db/veranstaltungen/1082-7303-frostblau_und_schneeweiss/"]}, {"id": "zh-20270109-37", "category": 4, "title": "Ausstellungsrundgang bei Nacht", "venue": "Kunsthalle Zürich, Zürich", "venue_de": "Kunsthalle Zürich, Zürich", "location": "Zürich", "time": "23:50–00:30 (+1 day)", "time_de": "23:50–00:30 (+1 Tag)", "ages": ["3-5", "6-9", "10+"], "en": "Ages 4+; children FREE; adults CHF 16 including admission; adult accompaniment through age 16; registration required.", "de": "Ab 4 Jahren; Kinder GRATIS; Erwachsene CHF 16 inkl. Eintritt; bis 16 Jahre mit erwachsener Begleitperson; Anmeldung erforderlich.", "urls": ["https://www.kunsthallezurich.ch/de/kalender/10355-ausstellungsrundgang-bei-nacht"]}, {"id": "zh-20270109-38", "category": 5, "title": "Singe am Samschtig", "venue": "Kirchenzentrum Balgrist, Zürich", "venue_de": "Kirchenzentrum Balgrist, Zürich", "location": "Zürich", "time": "09:30–10:10 / 10:30–11:10", "time_de": "09:30–10:10 / 10:30–11:10", "ages": ["0-2", "3-5", "6-9"], "en": "Kindergarten-age children and younger siblings with accompanying adults; CHF 5/child.", "de": "Kindergartenkinder und jüngere Geschwister mit erwachsener Begleitperson; CHF 5/Kind.", "urls": ["https://reformiert-zuerich.ch/event/singe-am-samschtig-21566/"]}, {"id": "zh-20270109-39", "category": 5, "title": "Musical Workshop 2027", "venue": "filmkids Studio, Zürich", "venue_de": "filmkids Studio, Zürich", "location": "Zürich", "time": "10:00–16:00", "time_de": "10:00–16:00", "ages": ["6-9", "10+"], "en": "Ages 9–14; singing, dancing and film musicals; beginners and advanced participants; two-day workshop including Sunday 10 Jan 11:00–16:00; CHF 200/weekend; 50% KulturLegi discount; registration and media consent required.", "de": "9–14 Jahre; Singen, Tanzen und Filmmusicals; für Anfänger und Fortgeschrittene; zweitägiger Workshop inkl. Sonntag, 10. Jan., 11:00–16:00; CHF 200/Wochenende; 50 % KulturLegi-Rabatt; Anmeldung und Medien-Einwilligung erforderlich.", "urls": ["https://filmkids.ch/event/zuerich-musical-workshop-2027/"]}, {"id": "zh-20270109-40", "category": 5, "title": "Von Garklein bis Subkontrabass – Blockflötenkonzert", "venue": "Lazariterkirche Gfenn, Dübendorf", "venue_de": "Lazariterkirche Gfenn, Dübendorf", "location": "Dübendorf", "time": "17:00–18:10", "time_de": "17:00–18:10", "ages": [], "en": "Family recorder concert; FREE admission; voluntary collection.", "de": "Blockflötenkonzert für Familien; Eintritt GRATIS; freiwillige Kollekte.", "urls": ["https://www.guidle.com/de/veranstaltungen/klassisch/duebendorf/von-garklein-bis-subkontrabass-blockfloetenkonzert_AgMuaXV"]}, {"id": "zh-20270109-41", "category": 6, "title": "ViQueens – Die Wikingerprinzessin: Volle Fahrt voraus!", "venue": "blue Cinema Abaton, Screen 4, Zürich", "venue_de": "blue Cinema Abaton, Saal 4, Zürich", "location": "Zürich", "time": "14:00", "time_de": "14:00", "ages": [], "en": "German; animated family adventure.", "de": "Deutsch; animiertes Familienabenteuer.", "urls": ["https://outnow.ch/Kinoprogramm/Zuerich/Abaton/2027-01-09/"]}, {"id": "zh-20270109-42", "category": 6, "title": "ViQueens – Die Wikingerprinzessin: Volle Fahrt voraus!", "venue": "blue Cinema Maxx, Screen 3, Winterthur", "venue_de": "blue Cinema Maxx, Saal 3, Winterthur", "location": "Winterthur", "time": "14:00", "time_de": "14:00", "ages": [], "en": "German; animated family adventure.", "de": "Deutsch; animiertes Familienabenteuer.", "urls": ["https://outnow.ch/Kinoprogramm/Winterthur/Maxx/2027-01-09/"]}, {"id": "zh-20270109-43", "category": 6, "title": "Hugo Cabret", "venue": "Filmpodium, Zürich", "venue_de": "Filmpodium, Zürich", "location": "Zürich", "time": "15:00 (128 min)", "time_de": "15:00 (128 Min.)", "ages": ["6-9", "10+"], "en": "German; admission 6+, recommended 8+; FREE children's filmmaking workshop afterwards (approx. 30 min); no workshop registration required.", "de": "Deutsch; Zutritt ab 6, empfohlen ab 8 Jahren; anschliessend GRATIS Filmworkshop für Kinder (ca. 30 Min.); keine Anmeldung zum Workshop erforderlich.", "urls": ["https://www.filmpodium.ch/event-details/93656/familienfilm-hugo-cabret"]}, {"id": "zh-20270109-44", "category": 7, "title": "Bücherzwerge", "venue": "Bibliothek Wülflingen, Winterthur", "venue_de": "Bibliothek Wülflingen, Winterthur", "location": "Winterthur", "time": "10:00–10:30", "time_de": "10:00–10:30", "ages": ["0-2", "3-5"], "en": "Recommended ages 0–3; early literacy and storytelling.", "de": "Empfohlen für 0–3 Jahre; frühe Sprachförderung und Geschichten.", "urls": ["https://familyworld.ch/angebot/buecherzwerge-winterthurer-bibliotheken"]}, {"id": "zh-20270109-45", "category": 7, "title": "Buchstart – Reim & Spiel", "venue": "Stadtbibliothek Wädenswil, Wädenswil", "venue_de": "Stadtbibliothek Wädenswil, Wädenswil", "location": "Wädenswil", "time": "10:00–10:30", "time_de": "10:00–10:30", "ages": ["0-2", "3-5"], "en": "Ages 9 months–3 years with an accompanying adult; rhymes, songs and finger games; FREE; registration requested; limited places.", "de": "9 Monate–3 Jahre mit erwachsener Begleitperson; Reime, Lieder und Fingerspiele; GRATIS; Anmeldung erwünscht; begrenzte Plätze.", "urls": ["https://www.waedenswil.ch/_docn/7364353/Buchstart_2027.pdf"]}, {"id": "zh-20270109-46", "category": 7, "title": "Buchstart mit Sabine Giannoulas", "venue": "Stadtbibliothek Opfikon, Opfikon", "venue_de": "Stadtbibliothek Opfikon, Opfikon", "location": "Opfikon", "time": "10:00–10:30", "time_de": "10:00–10:30", "ages": ["0-2", "3-5"], "en": "Ages 0–4 with parents; FREE; no registration.", "de": "0–4 Jahre mit Eltern; GRATIS; keine Anmeldung.", "urls": ["https://www.opfikon.ch/_docn/7425175/Kulturkommission_Veranstaltungsagenda_Januar_2027.pdf"]}, {"id": "zh-20270109-47", "category": 7, "title": "Gschichtestund", "venue": "Gemeindebibliothek Oberglatt, Oberglatt", "venue_de": "Gemeindebibliothek Oberglatt, Oberglatt", "location": "Oberglatt", "time": "10:00–11:00", "time_de": "10:00–11:00", "ages": ["3-5", "6-9", "10+"], "en": "Approx. 4+; two picture-book stories and a snack break.", "de": "Ab ca. 4 Jahren; zwei Bilderbuchgeschichten und Znünipause.", "urls": ["https://www.oberglatt.ch/portraet/portraet/aktuelles/agenda.html/87/event/2544/eventdate/4610"]}, {"id": "zh-20270109-48", "category": 7, "title": "Stories for Little Ears", "venue": "Stadtbibliothek Winterthur, Winterthur", "venue_de": "Stadtbibliothek Winterthur, Winterthur", "location": "Winterthur", "time": "10:00–11:00", "time_de": "10:00–11:00", "ages": [], "en": "English storytelling for children.", "de": "Englische Geschichten für Kinder.", "urls": ["https://familyworld.ch/angebot/stories-for-little-ears-stadtbibliothek-winterthur"]}, {"id": "zh-20270109-49", "category": 7, "title": "Fiire mit de Chliine", "venue": "Johanneskirche, Zürich", "venue_de": "Johanneskirche, Zürich", "location": "Zürich", "time": "10:00–11:00", "time_de": "10:00–11:00", "ages": [], "en": "Children's church celebration with storytelling, singing, crafts and prayer.", "de": "Kinderkirchenfeier mit Geschichten, Singen, Basteln und Gebet.", "urls": ["https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-3711/"]}, {"id": "zh-20270109-50", "category": 7, "title": "Fiire mit de Chliine", "venue": "Kirche Leimbach, Zürich", "venue_de": "Kirche Leimbach, Zürich", "location": "Zürich", "time": "10:00–11:00", "time_de": "10:00–11:00", "ages": ["0-2", "3-5", "6-9"], "en": "Up to approximately 6 years with accompanying adults; picture-book stories, songs, prayer and crafts.", "de": "Bis ca. 6 Jahre mit erwachsener Begleitperson; Bilderbuchgeschichten, Lieder, Gebet und Basteln.", "urls": ["https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-10212/"]}, {"id": "zh-20270109-51", "category": 7, "title": "Fiire mit de Chliine", "venue": "Kirche Unterstrass, Zürich", "venue_de": "Kirche Unterstrass, Zürich", "location": "Zürich", "time": "10:00–10:30", "time_de": "10:00–10:30", "ages": ["0-2", "3-5", "6-9"], "en": "Approximately ages 2–7 with family; picture stories, hand puppets, songs and prayer.", "de": "Ca. 2–7 Jahre mit Familie; Bildergeschichten, Handpuppen, Lieder und Gebet.", "urls": ["https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-12761/"]}, {"id": "zh-20270109-52", "category": 7, "title": "KinderTREFF – Geschichtenzeit mit Seraina Rohner", "venue": "PBZ Affoltern, Zürich", "venue_de": "PBZ Affoltern, Zürich", "location": "Zürich", "time": "10:30", "time_de": "10:30", "ages": ["0-2", "3-5"], "en": "Ages 2–3; FREE.", "de": "2–3 Jahre; GRATIS.", "urls": ["https://www.pbz.ch/app/uploads/2026/08/pbz26_KinderTREFF_online.pdf"]}, {"id": "zh-20270109-53", "category": 7, "title": "Fiire mit de Chliine Fluntern", "venue": "Grosse Kirche Fluntern, Moserzimmer, Zürich", "venue_de": "Grosse Kirche Fluntern, Moserzimmer, Zürich", "location": "Zürich", "time": "11:00–12:00", "time_de": "11:00–12:00", "ages": ["0-2", "3-5"], "en": "Young children through the first kindergarten year; biblical storytelling, singing, prayer and crafts.", "de": "Kleine Kinder bis zum ersten Kindergartenjahr; biblische Geschichten, Singen, Gebet und Basteln.", "urls": ["https://reformiert-zuerich.ch/event/fiire-mit-de-chliine-fluntern-10468/"]}, {"id": "zh-20270109-54", "category": 7, "title": "Schenk mir eine Geschichte – Portugiesisch", "venue": "Stadt- und Regionalbibliothek Uster, Uster", "venue_de": "Stadt- und Regionalbibliothek Uster, Uster", "location": "Uster", "time": "14:00–15:30", "time_de": "14:00–15:30", "ages": ["0-2", "3-5", "6-9"], "en": "Ages 2–6 with an accompanying adult; Portuguese stories, songs, games and crafts; FREE; registration requested.", "de": "2–6 Jahre mit erwachsener Begleitperson; portugiesische Geschichten, Lieder, Spiele und Basteln; GRATIS; Anmeldung erwünscht.", "urls": ["https://www.uster.ch/anlaesseaktuelles/7894564"]}, {"id": "zh-20270109-55", "category": 7, "title": "LeseZeit Kids", "venue": "Stadtbibliothek Winterthur, Winterthur", "venue_de": "Stadtbibliothek Winterthur, Winterthur", "location": "Winterthur", "time": "14:00–15:00", "time_de": "14:00–15:00", "ages": [], "en": "Children's read-aloud session.", "de": "Vorlesestunde für Kinder.", "urls": ["https://familyworld.ch/angebot/lesezeit-kids-stadtbibliothek-winterthur"]}, {"id": "zh-20270109-56", "category": 7, "title": "Amazonische Geschichtenstunde – auf Portugiesisch", "venue": "Museum Rietberg, Smaragd entrance, Zürich", "venue_de": "Museum Rietberg, Eingang Smaragd, Zürich", "location": "Zürich", "time": "15:30–16:30", "time_de": "15:30–16:30", "ages": ["3-5", "6-9", "10+"], "en": "Recommended 5+; Portuguese storytelling; children through age 15 CHF 10, adults CHF 20; museum admission included; limited places; minimum 6 participants.", "de": "Empfohlen ab 5 Jahren; Geschichten auf Portugiesisch; Kinder bis 15 Jahre CHF 10, Erwachsene CHF 20; Museumseintritt inkl.; begrenzte Plätze; mindestens 6 Teilnehmende.", "urls": ["https://shop.e-guma.ch/museum-rietberg/de/events/amazonian-story-hour-in-portugese-4249554"]}, {"id": "zh-20270109-57", "category": 9, "title": "Mit Clara durchs Museum", "venue": "Naturhistorisches Museum der Universität Zürich, Zürich", "venue_de": "Naturhistorisches Museum der Universität Zürich, Zürich", "location": "Zürich", "time": "10:00–17:00", "time_de": "10:00–17:00", "ages": [], "en": "FREE admission; interactive children's discovery booklet CHF 2; children under 12 require adult accompaniment.", "de": "Eintritt GRATIS; interaktives Entdeckerheft für Kinder CHF 2; Kinder unter 12 Jahren mit erwachsener Begleitperson.", "urls": ["https://www.nmz.uzh.ch/de/dauerausstellung/dinosaurier/clara.html"]}, {"id": "zh-20270109-58", "category": 9, "title": "KULTURAMA Museum des Menschen", "venue": "Zürich", "venue_de": "Zürich", "location": "Zürich", "time": "13:00–18:00", "time_de": "13:00–18:00", "ages": ["6-9", "10+"], "en": "Recommended from school age with an accompanying adult; children 6–16 CHF 9, adults CHF 14.", "de": "Ab Schulalter mit erwachsener Begleitperson empfohlen; Kinder 6–16 Jahre CHF 9, Erwachsene CHF 14.", "urls": ["https://www.kulturama.ch/besuchen/"]}, {"id": "zh-20270109-59", "category": 9, "title": "FLIP LAB", "venue": "Rümlang", "venue_de": "Rümlang", "location": "Rümlang", "time": "10:00–21:00", "time_de": "10:00–21:00", "ages": ["all"], "en": "Regular jumping from CHF 29/60 min; KiddyFlip ages 0–6 from 09:00–10:00, CHF 12/30 min or CHF 19/60 min; adult supervision required under 7; KiddyFlip accompanying adult ticket required; online booking available.", "de": "Reguläres Springen ab CHF 29/60 Min.; KiddyFlip 0–6 Jahre von 09:00–10:00, CHF 12/30 Min. oder CHF 19/60 Min.; unter 7 Jahren erwachsene Aufsicht erforderlich; KiddyFlip-Begleitticket erforderlich; online buchbar.", "urls": ["https://fliplab.ch/zurich/oeffnungszeiten/"]}, {"id": "zh-20270109-60", "category": 9, "title": "FIFA Museum – Kids' Trail & Mini Kids' Trail", "venue": "Zürich", "venue_de": "Zürich", "location": "Zürich", "time": "10:00–18:00", "time_de": "10:00–18:00", "ages": ["3-5", "6-9", "10+"], "en": "Mini Kids' Trail 4+; independent Kids' Trail 8+; discovery booklets FREE; under 7 FREE; ages 7–15 CHF 15; adults CHF 26; family ticket CHF 69 for 2 adults and 2 children aged 7–15.", "de": "Mini Kids' Trail ab 4 Jahren; selbstständiger Kids' Trail ab 8 Jahren; Entdeckerhefte GRATIS; unter 7 Jahren GRATIS; 7–15 Jahre CHF 15; Erwachsene CHF 26; Familienticket CHF 69 für 2 Erwachsene und 2 Kinder von 7–15 Jahren.", "urls": ["https://www.fifamuseum.com/en/zurich/learn-with-us/kids-trail"]}]</script>
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('gugu-zurich-events').textContent);
+const records=new Map(data.map(item=>[item.id,item]));
+let lang='en', view='sat', saved=[];
+const langKey='gugu-site-language', pinKey='gugu-zurich-saved-events-v1';
+try{lang=localStorage.getItem(langKey)==='de'?'de':'en';saved=JSON.parse(localStorage.getItem(pinKey)||'[]');if(!Array.isArray(saved))saved=[];saved=saved.filter(x=>x&&typeof x.id==='string'&&typeof x.title==='string'&&typeof x.urls?.[0]==='string'&&x.urls[0].startsWith('https://'));}catch(e){saved=[]}
+const tx=(en,de)=>lang==='de'?de:en;
+const image=$('zurich-header-img');
+const showHeader=()=>{if(image.naturalWidth>0){$('zurich-picture').hidden=false;$('zurich-header-fallback').hidden=true;}};
+image.addEventListener('load',showHeader);
+image.addEventListener('error',()=>{$('zurich-picture').hidden=true;$('zurich-header-fallback').hidden=false;});
+if(image.complete)showHeader();
+$('gugu-city-switcher').addEventListener('change',e=>{if(e.target.value==='https://gugubasel.ch/')location.assign(e.target.value)});
+window.addEventListener('pageshow',()=>{$('gugu-city-switcher').value='https://gugubasel.ch/zurich/'});
+function setView(next){
+ view=next;
+ $('events-panel').hidden=!['sat','sun'].includes(next);
+ $('sat-panel').hidden=next!=='sat';$('sun-panel').hidden=next!=='sun';
+ $('guides-panel').hidden=next!=='guides';$('deals-panel').hidden=!['kids','family'].includes(next);
+ $('kids-offers').hidden=next!=='kids';$('family-offers').hidden=next!=='family';
+ document.querySelectorAll('[data-view][aria-pressed]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.view===view)));
+ $('nav-weekend').classList.toggle('is-active',['sat','sun'].includes(next));$('nav-guides').classList.toggle('is-active',next==='guides');$('nav-offers').classList.toggle('is-active',['kids','family'].includes(next));
+}
+document.querySelectorAll('[data-view]').forEach(el=>el.addEventListener('click',()=>setView(el.dataset.view)));
+function setLanguage(next){
+ lang=next;document.documentElement.lang=lang;
+ try{localStorage.setItem(langKey,lang)}catch(e){}
+ document.querySelectorAll('[data-en][data-de]').forEach(el=>{el.textContent=el.dataset[lang]});
+ document.querySelectorAll('[data-site-language]').forEach(el=>{let selected=el.dataset.siteLanguage===lang;el.classList.toggle('active',selected);el.setAttribute('aria-pressed',String(selected))});
+ $('gugu-filter-type').setAttribute('aria-label',tx('Type','Art'));$('gugu-filter-location').setAttribute('aria-label',tx('Location','Ort'));$('gugu-filter-age').setAttribute('aria-label',tx('Age','Alter'));
+ $('saved-events-open').setAttribute('aria-label',tx('Open pinned items','Merkzettel öffnen'));$('saved-events-close').setAttribute('aria-label',tx('Close pinned items','Merkzettel schliessen'));$('back-to-top').setAttribute('aria-label',tx('Back to top','Nach oben'));
+ renderPins();
+}
+document.querySelectorAll('[data-site-language]').forEach(el=>el.addEventListener('click',()=>setLanguage(el.dataset.siteLanguage)));
+const filters=['gugu-filter-type','gugu-filter-location','gugu-filter-age'];
+function filterEvents(){
+ const [type,loc,age]=filters.map(id=>$(id).value);
+ const active=[type,loc,age].some(v=>v!=='all'); const found=new Set();
+ document.querySelectorAll('.event-group').forEach(group=>{
+  let section=group.dataset.section,shown=0;
+  group.querySelectorAll('.event-card').forEach(card=>{
+   const rowAges=card.dataset.ages.split(' ').filter(Boolean);
+   const categoryMatch=type==='all'||type===section;
+   const ageMatch=age==='all'||(age==='unknown'?rowAges.length===0:rowAges.includes('all')||rowAges.includes(age));
+   const matches=categoryMatch&&(loc==='all'||loc===card.dataset.location)&&ageMatch;
+   card.hidden=!matches;
+   if(matches){shown++;found.add(card.dataset.id);}
+  });
+  group.hidden=section==='8'?(type!=='all'&&type!=='8'||loc!=='all'||age!=='all'):shown===0;
+ });
+ $('plan-count').textContent=String(found.size);$('filter-reset').hidden=!active;
+ $('no-results').hidden=found.size>0||(type==='8'&&loc==='all'&&age==='all');
+}
+filters.forEach(id=>$(id).addEventListener('change',filterEvents));
+$('filter-reset').addEventListener('click',()=>{filters.forEach(id=>$(id).value='all');filterEvents()});
+function storePins(){try{localStorage.setItem(pinKey,JSON.stringify(saved))}catch(e){}}
+function renderPins(){
+ $('saved-events-count').textContent=saved.length;
+ document.querySelectorAll('[data-pin]').forEach(button=>{let pinned=saved.some(item=>item.id===button.dataset.pin);button.setAttribute('aria-pressed',String(pinned));button.setAttribute('aria-label',pinned?tx('Remove pin','Pinnadel entfernen'):tx('Pin event','Aktivität merken'));button.title=button.getAttribute('aria-label')});
+ $('saved-events-empty').hidden=!!saved.length;
+ const list=$('saved-events-list');list.replaceChildren();
+ saved.forEach(item=>{
+  const li=document.createElement('li');li.className='saved-item';
+  const content=document.createElement('div');const link=document.createElement('a');link.href=item.urls[0];link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.title+' ↗';
+  const meta=document.createElement('small');meta.textContent='09.01.2027 · '+(lang==='de'?(item.venue_de||item.venue):(item.venue||''))+' · '+(lang==='de'?(item.time_de||item.time):(item.time||''));
+  content.append(link,meta);
+  const remove=document.createElement('button');remove.type='button';remove.textContent=tx('Remove','Entfernen');remove.addEventListener('click',()=>{saved=saved.filter(s=>s.id!==item.id);storePins();renderPins()});
+  li.append(content,remove);list.append(li);
+ });
+}
+document.addEventListener('click',event=>{
+ const button=event.target.closest('[data-pin]');if(!button)return;
+ const id=button.dataset.pin;
+ if(saved.some(item=>item.id===id))saved=saved.filter(item=>item.id!==id);
+ else if(records.has(id))saved.push(records.get(id));
+ storePins();renderPins();
+});
+const dialog=$('saved-events-dialog'),launcher=$('saved-events-open');
+launcher.addEventListener('click',()=>{renderPins();dialog.showModal();launcher.setAttribute('aria-expanded','true')});
+$('saved-events-close').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('close',()=>{launcher.setAttribute('aria-expanded','false');launcher.focus()});
+window.addEventListener('scroll',()=>{$('back-to-top').hidden=scrollY<350},{passive:true});
+$('back-to-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+setLanguage(lang);setView('sat');filterEvents();
+})();
+</script>
+</body>
+</html>
