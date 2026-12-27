@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 
-<html lang=en><head><script id="gugu-gtm-consent-loader">
+<html lang=en><head><script id="gugu-shared-offers-detect">
+(function(){var p=new URLSearchParams(location.search);if(p.get('guguEmbed')==='offers'){document.documentElement.classList.add('gugu-offers-embed');document.documentElement.dataset.guguOffers=p.get('category')==='family'?'family':'kids';if(['en','de'].includes(p.get('lang'))){try{localStorage.setItem('gugu-site-language',p.get('lang'))}catch(e){}}}})();
+</script><script id="gugu-gtm-consent-loader">
 /* GUGU analytics: initialize Google Tag Manager only after consent. */
 window.dataLayer=window.dataLayer||[];
 function gtag(){window.dataLayer.push(arguments);}
@@ -2814,51 +2816,19 @@ html body #page-content #sun-panel .event-row:has(.event-extra-link) .event-phot
 }
 </style>
 <style id="gugu-city-switcher-style">
-/* City navigation has its own in-flow row; it never overlays the artwork,
-   language buttons or floating saved-items launcher. */
-#gugu-city-switcher-row{
-  display:flex!important;justify-content:center!important;align-items:center!important;
-  box-sizing:border-box!important;width:100%!important;min-height:43px!important;
-  margin:0!important;padding:4px 12px!important;background:#dff3fc!important;
-}
-#gugu-city-switcher-shell{
-  display:inline-flex;position:relative;align-items:center;width:136px;max-width:100%;
-}
-#gugu-city-switcher{
-  display:block!important;appearance:none!important;-webkit-appearance:none!important;
-  width:100%!important;min-height:35px!important;box-sizing:border-box!important;
-  border:1px solid #9bd3e9!important;border-radius:18px!important;
-  background:#fff!important;color:#083b59!important;box-shadow:0 2px 5px rgba(8,59,89,.09);
-  padding:5px 28px 5px 29px!important;margin:0!important;cursor:pointer;
-  font:800 15px/1.15 "Arial Rounded MT Bold","Avenir Next Rounded",-apple-system,BlinkMacSystemFont,Arial,sans-serif!important;
-  text-align:center!important;text-align-last:center!important;
-}
-#gugu-city-switcher:focus-visible{outline:2px solid #087bc1;outline-offset:2px}
-#gugu-city-switcher-shell svg{position:absolute;pointer-events:none;color:#0b5684;width:15px;height:15px;top:50%;transform:translateY(-50%)}
-#gugu-city-switcher-shell .gugu-city-globe{left:10px}
-#gugu-city-switcher-shell .gugu-city-chevron{right:10px}
+/* A distinct in-flow city row: no overlap with the header's language or pin controls. */
+#gugu-city-switcher-row{display:flex!important;justify-content:center!important;align-items:center!important;gap:8px!important;box-sizing:border-box!important;width:100%!important;min-height:45px!important;margin:0!important;padding:5px 9px!important;background:#dff3fc!important;}
+#gugu-city-switcher-row>.gugu-city-button{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;box-sizing:border-box!important;width:132px!important;max-width:calc(50% - 4px)!important;min-width:0!important;min-height:35px!important;margin:0!important;padding:5px 7px!important;background:linear-gradient(#fff,#f2fbff)!important;border:1px solid #9bd3e9!important;border-radius:18px!important;color:#083b59!important;font:800 14px/1.1 "Arial Rounded MT Bold","Avenir Next Rounded",-apple-system,BlinkMacSystemFont,Arial,sans-serif!important;text-decoration:none!important;box-shadow:0 2px 5px #083b5917!important;white-space:nowrap!important;}
+#gugu-city-switcher-row>.gugu-city-button[aria-current=page]{background:linear-gradient(#effcff,#cbeeff)!important;border:1.5px solid #087ac2!important;box-shadow:inset 0 1px 1px #ffffffc0,0 2px 5px #083b5924!important;}
+#gugu-city-switcher-row>.gugu-city-button:focus-visible{outline:2px solid #087bc1!important;outline-offset:2px!important;}
+#gugu-city-switcher-row .gugu-canton-flags{display:inline-flex!important;align-items:center!important;gap:3px!important;flex:none!important;}
+#gugu-city-switcher-row .gugu-canton-flag{display:block!important;box-sizing:border-box!important;width:19px!important;height:19px!important;min-width:19px!important;object-fit:contain!important;background:white!important;border:1px solid #c4d9e4!important;border-radius:4px!important;}
+@media(max-width:320px){#gugu-city-switcher-row>.gugu-city-button{gap:4px!important;font-size:13px!important;width:124px!important;padding:5px!important}#gugu-city-switcher-row .gugu-canton-flag{width:17px!important;height:17px!important;min-width:17px!important}}
 </style>
-</head><body><div class=app id=page-content><div style=position:relative><picture class=gugu-responsive-header><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/2gg76gcndx-coder/gugubasel/main/assets/Header-mobile.PNG" /><img alt="GUGU Basel — All about family | Plan. Save. Explore" class=hero-art data-image-name=Header-desktop.PNG decoding=async fetchpriority=high src="https://raw.githubusercontent.com/2gg76gcndx-coder/gugubasel/main/assets/Header-desktop.PNG" /></picture><input class=menu-toggle id=menu-toggle type=checkbox /><label aria-label="Open navigation" class=menu-button for=menu-toggle></label><div aria-label="Website language" class="gugu-language-controls gugu-language-header notranslate" translate=no><button aria-label=English aria-pressed=true class="gugu-lang active" data-site-language=en type=button>🇺🇸</button><button aria-label=Deutsch aria-pressed=false class=gugu-lang data-site-language=de type=button>🇨🇭</button></div><button aria-controls=saved-events-dialog aria-expanded=false aria-haspopup=dialog aria-label="Open pinned items" class=notranslate id=saved-events-open translate=no type=button>📌<span id=saved-events-count>0</span></button><div class=nav-pop><label for=tab-events>Activities</label><label for=tab-guides>Family Guides</label><label for=tab-deals>Offers</label><a href="#about" onclick="document.getElementById('about').open=true;document.getElementById('menu-toggle').checked=false;">About</a></div></div><div id="gugu-city-switcher-row" class="notranslate" translate="no">
-  <div id="gugu-city-switcher-shell">
-    <svg class="gugu-city-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
-    <select id="gugu-city-switcher" aria-label="GUGU city / GUGU Stadt">
-      <option value="https://gugubasel.ch/" selected>Basel</option>
-      <option value="https://gugubasel.ch/zurich/">Zürich</option>
-    </select>
-    <svg class="gugu-city-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-  </div>
-</div>
-<script id="gugu-city-switcher-script">
-(function(){
-  var selector=document.getElementById('gugu-city-switcher');
-  if(!selector)return;
-  selector.addEventListener('change',function(){
-    var destination=selector.value;
-    if(destination==='https://gugubasel.ch/zurich/' || destination==='https://gugubasel.ch/') location.assign(destination);
-  });
-  window.addEventListener('pageshow',function(){selector.value='https://gugubasel.ch/';});
-})();
-</script><input checked=checked class=radio id=tab-events name=main type=radio /><input class=radio id=tab-weekend-sat name=main type=radio /><input class=radio id=tab-weekend-sun name=main type=radio /><input class=radio id=tab-deals name=main type=radio /><input class=radio id=tab-deals-kids name=main type=radio /><input class=radio id=tab-deals-family name=main type=radio /><input class=radio id=tab-guides name=main type=radio /><div class=panels><section class=panel id=events-panel><nav aria-label="Gugu Basel sections" class=main-tabs><div class=weekend-combo-tab><label class=weekend-main-hit for=tab-events><span aria-hidden=true class=tab-icon><svg viewbox="0 0 24 24"><use href="#gv0"></use></svg></span><span class=tab-text><span>Weekend</span><span>Plans</span></span></label><div aria-label="Choose a weekend day" class=weekend-day-split role=group><label aria-label="Show Saturday weekend plans" class=weekend-day-choice data-weekend-day=sat for=tab-weekend-sat>Saturday</label><label aria-label="Show Sunday weekend plans" class=weekend-day-choice data-weekend-day=sun for=tab-weekend-sun>Sunday</label></div></div><label class=tall-main-tab for=tab-guides><span aria-hidden=true class=tab-icon><svg viewbox="0 0 24 24"><use href="#gv1"></use></svg></span><span class=tab-text>Family Guides</span></label><div class=deals-combo-tab><label class=deals-main-hit for=tab-deals><span aria-hidden=true class=tab-icon><svg viewbox="0 0 24 24"><use href="#gv2"></use></svg></span><span class=tab-text><span>Family</span><span>Offers</span></span></label><div aria-label="Choose a deals category" class=deals-subtab-split role=group><label aria-label="Open Kids deals" class=deals-subtab-choice for=tab-deals-kids>Kids</label><label aria-label="Open Family deals" class=deals-subtab-choice for=tab-deals-family>Family</label></div></div></nav><div aria-label="Filter weekend activities" class=gugu-filter-wrap><div class=gugu-filter-row><label class="gugu-filter-pill gugu-filter-type"><span class=gugu-filter-icon><svg aria-hidden=true viewbox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"></path></svg></span><select aria-label=Type id=gugu-filter-type><option value=all>Type</option></select></label><label class=gugu-filter-pill><span class=gugu-filter-icon><svg aria-hidden=true viewbox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"></path><circle cx=12 cy=10 r=2.5></circle></svg></span><select aria-label=Location id=gugu-filter-location><option value=all>Location</option></select></label><label class=gugu-filter-pill><span class=gugu-filter-icon><svg aria-hidden=true viewbox="0 0 24 24"><circle cx=9 cy=7 r=3></circle><path d="M3 20v-2a6 6 0 0 1 12 0v2H3ZM17 4a3 3 0 0 1 0 6M17 13a5 5 0 0 1 4 5v2h-4"></path></svg></span><select aria-label=Age id=gugu-filter-age><option value=all>Age</option><option value=0-2>0–2</option><option value=3-5>3–5</option><option value=6-9>6–9</option><option value="10+">10+</option></select></label></div><button aria-hidden=true class=gugu-filter-clear hidden="" style="display:none!important" tabindex=-1 type=button></button></div><input checked=checked class=radio id=day-sat name=day type=radio /><input class=radio id=day-sun name=day type=radio /><script>
+</head><body><div class=app id=page-content><div style=position:relative><picture class=gugu-responsive-header><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/2gg76gcndx-coder/gugubasel/main/assets/Header-mobile.PNG" /><img alt="GUGU Basel — All about family | Plan. Save. Explore" class=hero-art data-image-name=Header-desktop.PNG decoding=async fetchpriority=high src="https://raw.githubusercontent.com/2gg76gcndx-coder/gugubasel/main/assets/Header-desktop.PNG" /></picture><input class=menu-toggle id=menu-toggle type=checkbox /><label aria-label="Open navigation" class=menu-button for=menu-toggle></label><div aria-label="Website language" class="gugu-language-controls gugu-language-header notranslate" translate=no><button aria-label=English aria-pressed=true class="gugu-lang active" data-site-language=en type=button>🇺🇸</button><button aria-label=Deutsch aria-pressed=false class=gugu-lang data-site-language=de type=button>🇨🇭</button></div><button aria-controls=saved-events-dialog aria-expanded=false aria-haspopup=dialog aria-label="Open pinned items" class=notranslate id=saved-events-open translate=no type=button>📌<span id=saved-events-count>0</span></button><div class=nav-pop><label for=tab-events>Activities</label><label for=tab-guides>Family Guides</label><label for=tab-deals>Offers</label><a href="#about" onclick="document.getElementById('about').open=true;document.getElementById('menu-toggle').checked=false;">About</a></div></div><nav id="gugu-city-switcher-row" class="notranslate" aria-label="Choose city / Stadt wählen" translate="no">
+ <a class="gugu-city-button" href="https://gugubasel.ch/" aria-current="page" aria-label="Basel – Basel-Stadt and Basel-Landschaft"><span class="gugu-canton-flags"><img class="gugu-canton-flag" src="https://upload.wikimedia.org/wikipedia/commons/3/30/CHE_Basel-Stadt_Flag.svg" alt="BS" width="20" height="20" decoding="async" draggable="false"><img class="gugu-canton-flag" src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Flag_of_Canton_of_Basel-Landschaft.svg" alt="BL" width="20" height="20" decoding="async" draggable="false"></span><span>Basel</span></a>
+ <a class="gugu-city-button" href="https://gugubasel.ch/zurich/" aria-label="Zurich – Canton Zürich"><span class="gugu-canton-flags"><img class="gugu-canton-flag" src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Canton_of_Z%C3%BCrich.svg" alt="ZH" width="20" height="20" decoding="async" draggable="false"></span><span>Zurich</span></a>
+</nav><input checked=checked class=radio id=tab-events name=main type=radio /><input class=radio id=tab-weekend-sat name=main type=radio /><input class=radio id=tab-weekend-sun name=main type=radio /><input class=radio id=tab-deals name=main type=radio /><input class=radio id=tab-deals-kids name=main type=radio /><input class=radio id=tab-deals-family name=main type=radio /><input class=radio id=tab-guides name=main type=radio /><div class=panels><section class=panel id=events-panel><nav aria-label="Gugu Basel sections" class=main-tabs><div class=weekend-combo-tab><label class=weekend-main-hit for=tab-events><span aria-hidden=true class=tab-icon><svg viewbox="0 0 24 24"><use href="#gv0"></use></svg></span><span class=tab-text><span>Weekend</span><span>Plans</span></span></label><div aria-label="Choose a weekend day" class=weekend-day-split role=group><label aria-label="Show Saturday weekend plans" class=weekend-day-choice data-weekend-day=sat for=tab-weekend-sat>Saturday</label><label aria-label="Show Sunday weekend plans" class=weekend-day-choice data-weekend-day=sun for=tab-weekend-sun>Sunday</label></div></div><label class=tall-main-tab for=tab-guides><span aria-hidden=true class=tab-icon><svg viewbox="0 0 24 24"><use href="#gv1"></use></svg></span><span class=tab-text>Family Guides</span></label><div class=deals-combo-tab><label class=deals-main-hit for=tab-deals><span aria-hidden=true class=tab-icon><svg viewbox="0 0 24 24"><use href="#gv2"></use></svg></span><span class=tab-text><span>Family</span><span>Offers</span></span></label><div aria-label="Choose a deals category" class=deals-subtab-split role=group><label aria-label="Open Kids deals" class=deals-subtab-choice for=tab-deals-kids>Kids</label><label aria-label="Open Family deals" class=deals-subtab-choice for=tab-deals-family>Family</label></div></div></nav><div aria-label="Filter weekend activities" class=gugu-filter-wrap><div class=gugu-filter-row><label class="gugu-filter-pill gugu-filter-type"><span class=gugu-filter-icon><svg aria-hidden=true viewbox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5"></path></svg></span><select aria-label=Type id=gugu-filter-type><option value=all>Type</option></select></label><label class=gugu-filter-pill><span class=gugu-filter-icon><svg aria-hidden=true viewbox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"></path><circle cx=12 cy=10 r=2.5></circle></svg></span><select aria-label=Location id=gugu-filter-location><option value=all>Location</option></select></label><label class=gugu-filter-pill><span class=gugu-filter-icon><svg aria-hidden=true viewbox="0 0 24 24"><circle cx=9 cy=7 r=3></circle><path d="M3 20v-2a6 6 0 0 1 12 0v2H3ZM17 4a3 3 0 0 1 0 6M17 13a5 5 0 0 1 4 5v2h-4"></path></svg></span><select aria-label=Age id=gugu-filter-age><option value=all>Age</option><option value=0-2>0–2</option><option value=3-5>3–5</option><option value=6-9>6–9</option><option value="10+">10+</option></select></label></div><button aria-hidden=true class=gugu-filter-clear hidden="" style="display:none!important" tabindex=-1 type=button></button></div><input checked=checked class=radio id=day-sat name=day type=radio /><input class=radio id=day-sun name=day type=radio /><script>
 window.guguDefaultSunday=function(){return new Intl.DateTimeFormat('en-GB',{weekday:'long',timeZone:'Europe/Zurich'}).format(new Date())==='Sunday';};
 (function(){
   var sat=document.getElementById('day-sat');
@@ -3246,6 +3216,7 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 </style><section aria-label="Cookie consent" hidden="" id=gugu-consent lang=en role=region><p class=consent-message><span data-de="Dürfen wir Analyse-Cookies verwenden, um die Nutzung der Website besser zu verstehen und GUGU zu verbessern?">Allow analytics cookies to help us understand site usage and improve GUGU?</span></p><div class=consent-actions><button id=gugu-consent-reject type=button><span data-de=Ablehnen>Disagree</span></button><button id=gugu-consent-accept type=button><span data-de=Zustimmen>Agree</span></button></div><button hidden="" id=gugu-consent-close type=button><span data-de=Schliessen>Close</span></button></section><script id="gugu-consent-script">
 (function(w,d){
 'use strict';
+if(d.documentElement.classList.contains('gugu-offers-embed'))return;
 var key='gugu-analytics-consent-v1',maxAge=180*86400000,loaded=false,choice=null;
 var banner=d.getElementById('gugu-consent'),close=d.getElementById('gugu-consent-close'),returnFocus=null;
 function cookie(name){var prefix=name+'=';var parts=d.cookie.split(';');for(var i=0;i<parts.length;i++){var c=parts[i].trim();if(c.indexOf(prefix)===0)return decodeURIComponent(c.slice(prefix.length));}return null;}
@@ -3820,5 +3791,40 @@ offerCategories();updateGuides();updateOffers();
  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  guide.addEventListener('error',event=>{if(event.target.matches('img'))event.target.remove();},true);
  apply();
+})();
+</script><style id="gugu-shared-offers-embed-style">
+/* Shared offers is rendered from this canonical Basel document only. */
+html.gugu-offers-embed,html.gugu-offers-embed body{margin:0!important;padding:0!important;min-height:0!important;background:transparent!important;overflow:hidden!important}
+html.gugu-offers-embed body .app#page-content{width:100%!important;max-width:none!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+html.gugu-offers-embed #page-content>div:first-child,html.gugu-offers-embed #gugu-city-switcher-row,html.gugu-offers-embed #page-content>.site-footer,html.gugu-offers-embed #page-content>.panels>.panel:not(#deals-panel),html.gugu-offers-embed #deals-panel>nav.main-tabs,html.gugu-offers-embed #page-content #page-scroll-track,html.gugu-offers-embed #back-to-top,html.gugu-offers-embed #gugu-consent,html.gugu-offers-embed #saved-events-open,html.gugu-offers-embed #deals-panel>.family-offers-footer-art{display:none!important}
+html.gugu-offers-embed body #page-content .panels{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;padding:0!important;margin:0!important;background:none!important}
+html.gugu-offers-embed body #page-content .panels>#deals-panel{display:block!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;background:none!important}
+html.gugu-offers-embed[data-gugu-offers=kids] #page-content .panels>#deals-panel>#kids-deals-content,html.gugu-offers-embed[data-gugu-offers=family] #page-content .panels>#deals-panel>#family-deals-content{display:block!important}
+html.gugu-offers-embed[data-gugu-offers=family] #page-content .panels>#deals-panel>#kids-deals-content,html.gugu-offers-embed[data-gugu-offers=kids] #page-content .panels>#deals-panel>#family-deals-content{display:none!important}
+</style><script id="gugu-shared-offers-embed-script">
+(function(){
+ if(!document.documentElement.classList.contains('gugu-offers-embed'))return;
+ function init(){
+  const category=document.documentElement.dataset.guguOffers;
+  const radio=document.getElementById(category==='family'?'tab-deals-family':'tab-deals-kids');
+  if(radio){radio.checked=true;radio.dispatchEvent(new Event('change',{bubbles:true}));}
+  const panel=document.getElementById('deals-panel');
+  if(!panel)return;
+  // Preserve every offer link and original pin/filter handler. Outbound links
+  // open normally rather than replacing the embedded listing.
+  panel.querySelectorAll('a[href]').forEach(a=>{try{const u=new URL(a.getAttribute('href'),location.href);if(u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}}catch(e){}});
+  function sendSize(){
+   if(window.parent===window)return;
+   const height=Math.max(140,Math.ceil(panel.getBoundingClientRect().height+4));
+   window.parent.postMessage({type:'gugu-offers-size',category:category,lang:document.documentElement.lang==='de'?'de':'en',height:height},location.origin);
+  }
+  if('ResizeObserver'in window)new ResizeObserver(sendSize).observe(panel);
+  window.addEventListener('resize',sendSize);
+  window.addEventListener('load',sendSize);
+  panel.addEventListener('load',sendSize,true);
+  window.addEventListener('message',event=>{if(event.origin===location.origin&&event.source===window.parent&&event.data?.type==='gugu-offers-measure')sendSize()});
+  sendSize();requestAnimationFrame(sendSize);setTimeout(sendSize,500);setTimeout(sendSize,1800);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
 </script></body></html>
