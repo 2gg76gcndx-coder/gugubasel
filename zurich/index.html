@@ -14,8 +14,15 @@
 <link rel="icon" href="/favicon.PNG">
 <style id="gugu-zurich-shared-design">
 :root{--ink:#083b59;--blue:#0758a2;--line:#d8ebf4;--light:#dff3fc;--radius:18px}
-*{box-sizing:border-box}html{background:#eaf8ff;scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#eaf8ff;font-family:"Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Trebuchet MS",Arial,sans-serif}
-button,select{font:inherit}button,select,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #0f7bd8;outline-offset:3px}[hidden]{display:none!important}
+*{box-sizing:border-box}
+html{background:#eaf8ff;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#eaf8ff;font-family:"Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Trebuchet MS",Arial,sans-serif}
+button,select{font:inherit}
+button,select,a{-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+a{color:inherit}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #0f7bd8;outline-offset:3px}
+[hidden]{display:none!important}
 .app{max-width:1150px;min-height:100vh;margin:auto;background:linear-gradient(180deg,#d2effd 0%,#f5fbff 45%,#eaf8ff 100%);box-shadow:0 12px 48px #083b5917}
 .site-header{position:relative;overflow:hidden;background:linear-gradient(155deg,#79d9fe 0%,#d5f5ff 55%,#86d6e9 100%);min-height:180px}
 .gugu-responsive-header{display:block;line-height:0}
@@ -29,25 +36,6 @@ button,select{font:inherit}button,select,a{-webkit-tap-highlight-color:transpare
 .gugu-lang.active{background:#0d7ddb;border-color:#0d7ddb;color:white}
 #saved-events-open{position:absolute;top:8px;right:13px;z-index:5;border:1px solid #bdddea;border-radius:50%;background:#fff;box-shadow:0 3px 12px #083b5926;width:44px;height:44px;display:grid;place-items:center;font-size:25px}
 #saved-events-count{position:absolute;right:-4px;bottom:-3px;min-width:18px;padding:1px 4px;line-height:18px;border-radius:20px;background:#e42d45;color:white;font:bold 11px/18px Arial}
-#gugu-city-switcher-row{display:flex;align-items:center;justify-content:center;width:100%;min-height:43px;padding:4px 12px;background:#dff3fc}
-#gugu-city-switcher-shell{display:inline-flex;position:relative;align-items:center;width:136px;max-width:100%}
-#gugu-city-switcher{appearance:none;-webkit-appearance:none;display:block;width:100%;min-height:35px;border:1px solid #9bd3e9;border-radius:18px;background:white;color:var(--ink);box-shadow:0 2px 5px #083b5917;padding:5px 28px 5px 29px;text-align:center;text-align-last:center;font-weight:800;font-size:15px;cursor:pointer}
-#gugu-city-switcher-shell svg{position:absolute;pointer-events:none;color:#0b5684;width:15px;height:15px;top:50%;transform:translateY(-50%)}
-.gugu-city-globe{left:10px}.gugu-city-chevron{right:10px}
-.main-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px 10px 0}
-.nav-tile{min-width:0;border:1.5px solid;border-radius:18px;overflow:hidden;box-shadow:inset 0 2px 0 #ffffffa6,0 3px 5px #083b5910;font-weight:900}
-.weekend-combo-tab{color:#fff;border-color:#147abb;background:linear-gradient(180deg,#c2e9ff 0%,#5fbbf8 12%,#0f8ade 50%,#0863ad 100%)}
-.guides-tile{color:#083b59;border-color:#55bfb8;background:linear-gradient(180deg,#f0fffc,#c7f2eb 25%,#85d9d4 80%,#67c5c0)}
-.deals-combo-tab{color:#083b59;border-color:#deaa24;background:linear-gradient(180deg,#fff7be,#ffe36d 25%,#ffd246 65%,#efb91c)}
-.nav-main{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px;width:100%;padding:3px 4px;border:0;background:none;color:inherit;font-weight:950;text-align:center;font-size:clamp(11px,3vw,16px);line-height:1.06}
-.nav-main svg{width:17px;height:17px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.nav-main span{text-wrap:balance}
-.guides-tile .nav-main{height:100%;min-height:76px}
-.nav-split{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ffffff60}
-.nav-split button{padding:7px 1px 8px;border:0;background:none;min-width:0;color:inherit;text-align:center;font-size:clamp(10px,2.75vw,14px);font-weight:850;line-height:1.2}
-.nav-split button+button{border-left:1px solid #ffffff5e}
-.nav-split button[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-.nav-tile.is-active{box-shadow:inset 0 2px 1px #ffffffbf,0 2px 6px #083b5929}
 .panels{padding:8px 10px 24px}
 .gugu-filter-wrap{margin:3px 0 12px}
 .gugu-filter-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
@@ -63,7 +51,8 @@ button,select{font:inherit}button,select,a{-webkit-tap-highlight-color:transpare
 .date-weather+.plan-count-pill{margin-left:0}
 .event-group{margin:0 0 13px}
 .event-group-title{display:flex;align-items:center;gap:8px;position:relative;min-height:37px;padding:6px 12px;margin:0 0 7px;border-radius:17px;font-size:clamp(15px,4.5vw,21px);line-height:1.2;font-weight:950;text-transform:uppercase;letter-spacing:-.02em;color:white;background:linear-gradient(100deg,#126caf 0%,#078bd7 68%,#349cd5 100%);border:1px solid #0a70bd;box-shadow:inset 0 1px 0 #ffffff7d,0 2px 4px #073b521f}
-.event-group-title>span:first-child{flex:none}.heading-accent{position:relative;flex:none;margin-left:auto;width:21px;height:16px}
+.event-group-title>span:first-child{flex:none}
+.heading-accent{position:relative;flex:none;margin-left:auto;width:21px;height:16px}
 .heading-accent:before,.heading-accent:after{position:absolute;content:"";width:6px;height:17px;border-radius:5px;background:#ffe247;transform:rotate(33deg);right:8px;top:-3px}
 .heading-accent:after{height:12px;right:0;top:8px;transform:rotate(60deg)}
 .event-grid{display:grid;gap:5px}
@@ -83,9 +72,12 @@ button,select{font:inherit}button,select,a{-webkit-tap-highlight-color:transpare
 .alternate-session{display:block;margin-top:7px;color:#07539b;font-size:13px;font-weight:850}
 .empty-category,.empty-state{background:#ffffffd9;padding:16px;border-radius:12px;border:1px solid var(--line);margin:0;font-size:15px;line-height:1.4;text-align:center}
 .empty-state{padding:25px 16px}
-.empty-state h2{margin:0 0 8px;font-size:20px}.empty-state p{margin:0}
+.empty-state h2{margin:0 0 8px;font-size:20px}
+.empty-state p{margin:0}
 .footer{display:grid;gap:9px;padding:18px 12px 24px;text-align:center;border-top:1px solid var(--line);font-size:12px;color:#3b6e89}
-.footer nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.footer a{color:#085a98;font-weight:750}.footer p{margin:0}
+.footer nav{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.footer a{color:#085a98;font-weight:750}
+.footer p{margin:0}
 dialog{color:var(--ink);width:min(94vw,520px);max-height:85dvh;border:1px solid #cde6f2;border-radius:24px;padding:20px;background:#f4fbff;box-shadow:0 20px 70px #083b5933;overflow:auto}
 dialog::backdrop{background:#062e4c77}
 #saved-events-title{margin:0 34px 16px 0;font-size:21px}
@@ -96,17 +88,975 @@ dialog::backdrop{background:#062e4c77}
 .saved-item small{display:block;margin-top:4px}
 .saved-item button{margin-left:auto;border:0;background:#f4fbff;color:#07539b;border-radius:8px;padding:6px;font-size:12px;white-space:nowrap}
 #back-to-top{position:fixed;z-index:4;right:max(12px,calc((100vw - 1150px)/2 + 12px));bottom:max(14px,env(safe-area-inset-bottom));width:42px;height:42px;border:1px solid #c3e1ee;background:#fff;border-radius:50%;box-shadow:0 3px 12px #083b5926;font:900 21px Arial;color:var(--ink)}
-@media(min-width:768px){.hero-art{height:min(25vh,240px);object-fit:contain;background:#e1f6ff}.hero-fallback{min-height:210px}.main-tabs{gap:12px;padding:7px 24px 0}.nav-tile{border-radius:22px}.nav-main{font-size:20px;min-height:42px}.nav-split button{font-size:15px}.panels{padding:10px 24px 26px}.gugu-filter-row{gap:12px}.gugu-filter-pill{height:40px}.event-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.event-grid>.empty-category{grid-column:1/-1}.event-card{grid-template-columns:35% minmax(0,1fr)}.event-info{padding:12px 13px 40px}.event-meta{font-size:15px}.event-info-link h3{font-size:18px}.event-placeholder{font-size:45px}.event-group-title{font-size:21px;min-height:42px}}
-@media(max-width:359px){.main-tabs{padding-left:6px;padding-right:6px;gap:4px}.panels{padding-left:6px;padding-right:6px}.nav-main{gap:3px}.nav-main svg{width:14px;height:14px}.gugu-filter-row{gap:4px}.gugu-filter-pill{padding-left:5px}.gugu-filter-icon{width:17px;height:17px;flex-basis:17px}.event-card{grid-template-columns:34% minmax(0,1fr)}.event-info{padding-left:7px;padding-right:7px}.date-weather{display:none}}
+@media(min-width:768px){.hero-art{height:min(25vh,240px);object-fit:contain;background:#e1f6ff}
+.hero-fallback{min-height:210px}
+.panels{padding:10px 24px 26px}
+.gugu-filter-row{gap:12px}
+.gugu-filter-pill{height:40px}
+.event-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.event-grid>.empty-category{grid-column:1/-1}
+.event-card{grid-template-columns:35% minmax(0,1fr)}
+.event-info{padding:12px 13px 40px}
+.event-meta{font-size:15px}
+.event-info-link h3{font-size:18px}
+.event-placeholder{font-size:45px}
+.event-group-title{font-size:21px;min-height:42px}}
+@media(max-width:359px){.panels{padding-left:6px;padding-right:6px}
+.gugu-filter-row{gap:4px}
+.gugu-filter-pill{padding-left:5px}
+.gugu-filter-icon{width:17px;height:17px;flex-basis:17px}
+.event-card{grid-template-columns:34% minmax(0,1fr)}
+.event-info{padding-left:7px;padding-right:7px}
+.date-weather{display:none}}
 </style>
-</head>
+<style id="gugu-basel-nav-layout">
+:root{--gf1:"Arial Rounded MT Bold","Arial Rounded MT","Avenir Next Rounded","SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Trebuchet MS",Arial,sans-serif;--gf8:"Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded",Arial,sans-serif}
+.app#page-content{width:min(100%,430px)!important;max-width:430px!important;margin:0 auto!important;overflow:hidden}
+.app#page-content .panels{padding:0!important;width:100%!important;margin:0 auto!important}
+.app#page-content .panels>.panel{padding:0 10px 14px!important}
+.radio.gugu-main-radio{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;overflow:hidden}
+@media(max-width:390px){.app#page-content .panels>.panel{padding-left:8px!important;padding-right:8px!important}}
+@media(min-width:768px){.app#page-content{width:100%!important;max-width:none!important;overflow:clip!important;box-shadow:none!important}.app#page-content .panels{width:min(100%,1480px)!important;margin-inline:auto!important}.app#page-content .panels>.panel{padding:0 clamp(18px,3vw,44px) 32px!important}}
+@media(min-width:1200px){.app#page-content .panels{width:100%!important;max-width:none!important;margin-inline:0!important}.app#page-content .panels>.panel{width:100%!important;box-sizing:border-box!important;padding-left:60px!important;padding-right:60px!important}}
+</style><style id="gugu-basel-exact-nav-css">
+.main-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.main-tabs label{display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;border:1px solid var(--line);cursor:pointer;box-shadow:0 6px 16px rgba(7,59,82,.05)}
+#tab-events:checked~.panels>#events-panel .main-tabs label[for=tab-events]{background:linear-gradient(135deg,#0e80df,#0b73c9);color:#fff}
+#tab-deals:checked~.panels>#deals-panel .main-tabs label[for=tab-deals]{background:linear-gradient(135deg,#0a456d,#083b5e);color:#fff}
+@media(max-width:390px){
+.main-tabs label{font-size:15px;min-height:52px}
+}
+@media(max-width:430px){
+.main-tabs label{min-height:42px!important}
+}
+.main-tabs{margin:7px 0 8px!important}
+@media(max-width:390px){
+.main-tabs label{font-size:14px!important;min-height:38px!important}
+}
+.main-tabs label{min-width:0!important;min-height:56px!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;padding:8px 10px!important;border-radius:16px!important;border:2px solid transparent!important;box-shadow:0 7px 16px rgba(7,59,82,.1)!important;font-size:14px!important;font-weight:900!important;line-height:1.02!important;text-align:left!important}
+.main-tabs label .tab-icon{width:24px;height:24px;flex:0 0 24px;display:block}
+.main-tabs label .tab-text{display:block}
+.main-tabs label .tab-icon svg{width:24px;height:24px;display:block;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.main-tabs label[for=tab-events]{background:linear-gradient(180deg,#2190ff 0,#0f74da 100%)!important;color:#fff!important;border-color:#0c6cca!important}
+.main-tabs label[for=tab-deals]{background:linear-gradient(180deg,#ffd94f 0,#f4c619 100%)!important;color:#083b59!important;border-color:#e7b815!important}
+.main-tabs label[for=tab-guides]{background:linear-gradient(180deg,#c8fbf4 0,#a8efe6 100%)!important;color:#083b59!important;border-color:#48c4bb!important}
+#tab-deals:checked~.panels .main-tabs label[for=tab-deals],
+#tab-events:checked~.panels .main-tabs label[for=tab-events],
+#tab-guides:checked~.panels .main-tabs label[for=tab-guides]{box-shadow:0 9px 20px rgba(7,59,82,.16)!important;transform:translateY(-1px)}
+@media(max-width:390px){
+.main-tabs label{font-size:13px!important;padding-left:6px!important;padding-right:6px!important;gap:7px!important}
+.main-tabs label .tab-icon,
+.main-tabs label .tab-icon svg{width:22px;height:22px}
+}
+
+
+.main-tabs label{font-size:16px!important}
+@media(max-width:390px){
+.main-tabs label{font-size:15px!important}
+}
+.main-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important;gap:6px!important;margin:7px 0 3px!important}
+.main-tabs>.weekend-combo-tab{min-width:0;display:grid;grid-template-rows:minmax(0,1fr) 24px;background:linear-gradient(180deg,#2190ff 0,#0f74da 100%);border:2px solid #0c6cca;border-radius:16px;overflow:hidden;box-shadow:0 7px 16px rgba(7,59,82,.1);grid-template-rows:minmax(0,1fr) 44px!important;grid-template-rows:minmax(0,1fr) 39px!important;grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important}
+#tab-events:checked~.panels .main-tabs>.weekend-combo-tab{box-shadow:0 9px 20px rgba(7,59,82,.16)}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit{display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;min-height:0!important;height:100%!important;gap:4px!important;margin:0!important;background:0 0!important;color:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;font-weight:900!important;cursor:pointer}
+.main-tabs .weekend-day-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0}
+.main-tabs .weekend-day-choice{border:0;border-radius:0;min-width:0;padding:0 2px;margin:0;font:900 10.5px/1.1 "Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded","Trebuchet MS",Arial,sans-serif;letter-spacing:-.018em;color:#fff;background:rgba(255,255,255,.14);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.main-tabs .weekend-day-choice+.weekend-day-choice{border-left:1px solid rgba(255,255,255,.44)}
+.main-tabs .weekend-day-choice.is-selected{background:#075ba9;box-shadow:inset 0 2px 0 #d8f3ff}
+.main-tabs .tall-main-tab:focus-visible,
+.main-tabs .weekend-day-choice:focus-visible,
+.main-tabs .weekend-main-hit:focus-visible{outline:#083b59 solid 3px!important;outline-offset:-3px}
+.main-tabs>label.tall-main-tab{display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important}
+@media(max-width:390px){
+.main-tabs>.weekend-combo-tab,
+.main-tabs>label.tall-main-tab{height:62px!important;min-height:62px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit,
+.main-tabs>label.tall-main-tab{font-size:14px!important;gap:5px!important}
+.main-tabs .weekend-day-choice{font-size:11.5px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon,
+.main-tabs>label.tall-main-tab .tab-icon{width:21px!important;height:21px!important;flex-basis:21px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon svg,
+.main-tabs>label.tall-main-tab .tab-icon svg{width:21px!important;height:21px!important}
+}
+@media(max-width:340px){
+.main-tabs .weekend-day-choice{font-size:10.5px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit,
+.main-tabs>label.tall-main-tab{font-size:13px!important;gap:3px!important}
+}
+.main-tabs .weekend-day-split>button.weekend-day-choice{display:flex!important;align-items:center!important;justify-content:center!important;min-height:0!important;height:24px!important;width:100%!important;margin:0!important;padding:0 1px!important;border:0!important;border-radius:0!important;transform:none!important;font-size:10.5px!important;font-weight:900!important;line-height:1!important;white-space:nowrap;color:#fff!important;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.main-tabs .weekend-day-split>button.weekend-day-choice+button.weekend-day-choice{border-left:1px solid rgba(255,255,255,.44)!important}
+.main-tabs .weekend-day-split>button.weekend-day-choice.is-selected{box-shadow:inset 0 2px 0 #d8f3ff!important;text-decoration-thickness:1.5px!important;text-underline-offset:2px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon,
+.main-tabs>label.tall-main-tab .tab-icon{width:18px!important;height:18px!important;flex:0 0 18px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon svg,
+.main-tabs>label.tall-main-tab .tab-icon svg{width:18px!important;height:18px!important}
+@media(max-width:390px){
+.main-tabs .weekend-combo-tab>label.weekend-main-hit,
+.main-tabs>label.tall-main-tab{font-size:12px!important;gap:3px!important}
+.main-tabs .weekend-day-split>button.weekend-day-choice{font-size:10px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon,
+.main-tabs>label.tall-main-tab .tab-icon{width:16px!important;height:16px!important;flex:0 0 16px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon svg,
+.main-tabs>label.tall-main-tab .tab-icon svg{width:16px!important;height:16px!important}
+}
+@media(max-width:340px){
+.main-tabs .weekend-day-split>button.weekend-day-choice{font-size:9px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit,
+.main-tabs>label.tall-main-tab{font-size:11px!important}
+}
+.main-tabs .weekend-day-split>button.weekend-day-choice,
+.main-tabs .weekend-day-split>button.weekend-day-choice.is-selected{background:rgba(255,255,255,.14)!important}
+.main-tabs .weekend-day-split>button.weekend-day-choice:not(.is-selected){text-decoration:none!important}
+@media(max-width:390px){
+.main-tabs .weekend-combo-tab>label.weekend-main-hit,
+.main-tabs>label.tall-main-tab{font-size:15px!important}
+}
+.main-tabs .weekend-day-choice.is-selected,
+.main-tabs .weekend-day-split>button.weekend-day-choice,
+.main-tabs .weekend-day-split>button.weekend-day-choice.is-selected{text-decoration:none!important;text-decoration-line:none!important;text-decoration-thickness:auto!important;box-shadow:none!important}
+@media(max-width:340px){
+.main-tabs .weekend-combo-tab>label.weekend-main-hit,
+.main-tabs>label.tall-main-tab{font-size:13.75px!important}
+}
+.main-tabs .weekend-day-split>button.weekend-day-choice{-webkit-appearance:none!important;appearance:none!important;font-family:"Arial Rounded MT Bold","Avenir Next Rounded","Trebuchet MS",Arial,sans-serif!important;-webkit-tap-highlight-color:transparent}
+#tab-weekend-sat:checked~.panels .main-tabs>.weekend-combo-tab,
+#tab-weekend-sun:checked~.panels .main-tabs>.weekend-combo-tab{box-shadow:0 9px 20px rgba(7,59,82,.16)!important}
+.main-tabs .weekend-day-split>label.weekend-day-choice{-webkit-appearance:none!important;appearance:none!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;min-width:0!important;margin:0!important;border:0!important;border-radius:0!important;background:rgba(255,255,255,.14)!important;color:#fff!important;font-family:var(--gf8)!important;font-size:11.5px!important;font-weight:900!important;line-height:1!important;text-decoration:none!important;box-shadow:none!important;cursor:pointer!important;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;height:100%!important;min-height:0!important;padding:0 1px!important}
+.main-tabs .weekend-day-split>label.weekend-day-choice+label.weekend-day-choice{border-left:1px solid rgba(255,255,255,.44)!important}
+#tab-weekend-sat:checked~.panels .weekend-day-choice[for=tab-weekend-sat],
+#tab-weekend-sun:checked~.panels .weekend-day-choice[for=tab-weekend-sun]{background:rgba(255,255,255,.23)!important}
+.main-tabs .weekend-day-split>label.weekend-day-choice:focus-visible{outline:white solid 2px!important;outline-offset:-2px!important}
+@media(max-width:390px){
+.main-tabs>.weekend-combo-tab,
+.main-tabs>label.tall-main-tab{height:90px!important;min-height:90px!important}
+.main-tabs .weekend-day-split>label.weekend-day-choice{font-size:11px!important}
+}
+.main-tabs>.weekend-combo-tab,
+.main-tabs>label.tall-main-tab{box-sizing:border-box!important;height:58.5px!important;min-height:58.5px!important;max-height:58.5px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon,
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon svg{flex-basis:11px!important;width:18px!important;height:18px!important}
+.main-tabs>label.tall-main-tab{gap:4px!important;padding:2px 3px!important}
+@media(max-width:390px){
+.main-tabs>.weekend-combo-tab,
+.main-tabs>label.tall-main-tab{height:58.5px!important;min-height:58.5px!important;max-height:58.5px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit{font-size:10px!important;gap:2px!important}
+.main-tabs>label.tall-main-tab{font-size:11px!important;gap:3px!important}
+}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit{font-size:15.5px!important;line-height:.7!important;white-space:normal!important;gap:3px!important;padding:0 1px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-text{display:inline-block!important;flex:0 1 auto!important;min-width:0!important;text-align:center!important}
+.main-tabs .weekend-day-split{border-top:1px solid rgba(255,255,255,.44)!important;min-height:0!important;height:100%!important}
+.main-tabs>label.tall-main-tab{font-size:17px!important;line-height:1.05!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon{flex:0 0 18px!important}
+@media(max-width:390px){
+.main-tabs .weekend-combo-tab>label.weekend-main-hit{font-size:15px!important;line-height:.7!important}
+.main-tabs>label.tall-main-tab{font-size:16px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon,
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon svg{width:16px!important;height:16px!important}
+.main-tabs .weekend-combo-tab>label.weekend-main-hit .tab-icon{flex:0 0 16px!important}
+}
+.main-tabs>.deals-combo-tab{display:grid!important;grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important;height:58.5px!important;min-height:58.5px!important;max-height:58.5px!important;box-sizing:border-box!important;min-width:0!important;border-radius:16px!important;box-shadow:0 7px 16px rgba(7,59,82,.1)!important;overflow:hidden!important}
+#tab-deals-family:checked~.panels .main-tabs>.deals-combo-tab,
+#tab-deals-kids:checked~.panels .main-tabs>.deals-combo-tab,
+#tab-deals:checked~.panels .main-tabs>.deals-combo-tab{box-shadow:0 9px 20px rgba(7,59,82,.18)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 9px 20px rgba(126,87,0,.2)!important}
+.main-tabs .deals-combo-tab>label.deals-main-hit{display:flex!important;align-items:center!important;justify-content:center!important;gap:3px!important;width:100%!important;height:100%!important;margin:0!important;padding:0 1px!important;min-height:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;font:900 15.5px/.95 "Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded",Arial,sans-serif!important;cursor:pointer!important;touch-action:manipulation!important;-webkit-tap-highlight-color:transparent;color:#093b5c!important;background:0 0!important}
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-text{display:inline-block!important;min-width:0;text-align:center}
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-icon,
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-icon svg{width:18px!important;height:18px!important;flex:0 0 18px!important}
+.main-tabs .deals-subtab-split>label.deals-subtab-choice{display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0 1px!important;border:0!important;border-radius:0!important;box-shadow:none!important;font:900 11.5px/1 "Arial Rounded MT Bold","Avenir Next Rounded","SF Pro Rounded",Arial,sans-serif!important;cursor:pointer!important;touch-action:manipulation!important;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;background:0 0!important;color:#093b5c!important}
+.main-tabs .deals-subtab-split>label+label{border-left:1px solid rgba(255,255,255,.44)!important}
+#tab-deals-family:checked~.panels .deals-subtab-choice[for=tab-deals-family],
+#tab-deals-kids:checked~.panels .deals-subtab-choice[for=tab-deals-kids],
+#tab-deals:checked~.panels .deals-subtab-choice[for=tab-deals-kids]{text-decoration:underline!important;text-decoration-thickness:1.5px!important;text-underline-offset:2px!important;background:rgba(255,255,255,.28)!important;color:#093b5c!important;text-decoration-color:#093b5c!important}
+.main-tabs .deals-main-hit:focus-visible,
+.main-tabs .deals-subtab-choice:focus-visible{outline:#093b5c solid 2px!important;outline-offset:-2px!important}
+@media(max-width:390px){
+.main-tabs .deals-combo-tab>label.deals-main-hit{font-size:15px!important}
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-icon,
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-icon svg{width:16px!important;height:16px!important;flex-basis:16px!important}
+.main-tabs .deals-subtab-split>label.deals-subtab-choice{font-size:11px!important}
+}
+.main-tabs>.deals-combo-tab{background:linear-gradient(180deg,#ffda52 0,#f4c521 100%)!important;border:2px solid #e7b20b!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 7px 16px rgba(126,87,0,.13)!important}
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-icon,
+.main-tabs .deals-combo-tab>label.deals-main-hit .tab-text{color:#093b5c!important}
+.main-tabs .deals-subtab-split{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;min-width:0!important;min-height:0!important;height:100%!important;background:linear-gradient(180deg,#ffd748 0,#f5c727 100%)!important;border-top:1px solid rgba(154,109,0,.38)!important}
+.main-tabs .deals-subtab-split>label.deals-subtab-choice+label.deals-subtab-choice{border-left:1px solid rgba(154,109,0,.38)!important}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 768px){
+.app#page-content .main-tabs{max-width:1100px!important;
+margin:18px auto 24px!important;
+gap:16px!important;}
+.app#page-content .main-tabs label{min-height:62px!important; font-size:17px!important;}
+}
+@media screen and (min-width:768px){
+#page-content .main-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+align-items:stretch!important;gap:clamp(10px,1.3vw,20px)!important;
+width:min(100% - 36px,1200px)!important;max-width:1200px!important;
+margin:20px auto 22px!important;overflow:visible!important;}
+#page-content .main-tabs > *{min-width:0!important;height:auto!important;min-height:104px!important;max-height:none!important;overflow:visible!important;position:relative!important;}
+#page-content .main-tabs .weekend-combo-tab,
+#page-content .main-tabs .deals-combo-tab{display:flex!important;flex-direction:column!important;justify-content:stretch!important;}
+#page-content .main-tabs .weekend-main-hit,
+#page-content .main-tabs .deals-main-hit,
+#page-content .main-tabs .tall-main-tab{display:flex!important;flex:1 1 auto!important;width:100%!important;height:auto!important;
+min-height:61px!important;max-height:none!important;align-items:center!important;
+justify-content:center!important;gap:10px!important;padding:12px 14px!important;
+line-height:1.2!important;text-align:center!important;white-space:normal!important;
+overflow:visible!important;box-sizing:border-box!important;}
+#page-content .main-tabs .tall-main-tab{min-height:104px!important;align-self:stretch!important;}
+#page-content .main-tabs .tab-text{display:block!important;min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:normal!important;line-height:1.2!important;font-size:clamp(16px,1.35vw,20px)!important;}
+#page-content .main-tabs .tab-text br{display:none!important;}
+#page-content .main-tabs .tab-icon{flex:0 0 24px!important;}
+#page-content .main-tabs .weekend-day-split,
+#page-content .main-tabs .deals-subtab-split{display:grid!important;grid-template-columns:1fr 1fr!important;gap:1px!important;width:100%!important;height:auto!important;min-height:40px!important;max-height:none!important;overflow:visible!important;position:relative!important;}
+#page-content .main-tabs .weekend-day-choice,
+#page-content .main-tabs .deals-subtab-choice{display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;min-height:39px!important;height:auto!important;padding:7px 8px!important;font-size:clamp(12px,1.1vw,15px)!important;line-height:1.2!important;white-space:normal!important;}
+}
+@media screen and (min-width:768px){
+#page-content .main-tabs{width:min(calc(100% - 36px),1200px)!important;
+margin:10px auto 12px!important;
+gap:16px!important;
+align-items:stretch!important;}
+#page-content .main-tabs > *{height:76px!important;min-height:76px!important;max-height:76px!important;
+overflow:hidden!important;border-radius:15px!important;}
+#page-content .main-tabs .weekend-combo-tab,
+#page-content .main-tabs .deals-combo-tab{height:76px!important;min-height:76px!important;max-height:76px!important;}
+#page-content .main-tabs .weekend-main-hit,
+#page-content .main-tabs .deals-main-hit{flex:0 0 44px!important;height:44px!important;min-height:44px!important;max-height:44px!important;
+padding:6px 10px!important;line-height:1.1!important;}
+#page-content .main-tabs .tall-main-tab{height:76px!important;min-height:76px!important;max-height:76px!important;
+padding:8px 12px!important;}
+#page-content .main-tabs .tab-text{font-size:clamp(19px,1.65vw,24px)!important;line-height:1.12!important;
+font-weight:900!important;letter-spacing:0!important;}
+#page-content .main-tabs .weekend-day-split,
+#page-content .main-tabs .deals-subtab-split{flex:0 0 32px!important;height:32px!important;min-height:32px!important;max-height:32px!important;}
+#page-content .main-tabs .weekend-day-choice,
+#page-content .main-tabs .deals-subtab-choice{height:32px!important;min-height:32px!important;max-height:32px!important;
+padding:4px 6px!important;font-size:clamp(14px,1.16vw,17px)!important;
+font-weight:900!important;line-height:1.1!important;}
+}
+@media screen and (min-width:768px){
+#page-content .main-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+width:min(calc(100% - 36px),1200px)!important;max-width:1200px!important;
+gap:16px!important;align-items:stretch!important;
+margin:16px auto 22px!important;}
+#page-content .main-tabs > .weekend-combo-tab,
+#page-content .main-tabs > .deals-combo-tab,
+#page-content .main-tabs > .tall-main-tab{box-sizing:border-box!important;width:100%!important;
+height:106px!important;min-height:106px!important;max-height:106px!important;
+border-radius:22px!important;overflow:hidden!important;
+margin:0!important;}
+#page-content .main-tabs > .weekend-combo-tab,
+#page-content .main-tabs > .deals-combo-tab{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;}
+#page-content .main-tabs .weekend-main-hit,
+#page-content .main-tabs .deals-main-hit{flex:0 0 65px!important;height:65px!important;min-height:65px!important;max-height:65px!important;
+box-sizing:border-box!important;display:flex!important;align-items:center!important;
+justify-content:center!important;gap:11px!important;padding:8px 12px!important;
+width:100%!important;border-radius:0!important;}
+#page-content .main-tabs .weekend-day-split,
+#page-content .main-tabs .deals-subtab-split{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+flex:0 0 39px!important;width:100%!important;
+height:39px!important;min-height:39px!important;max-height:39px!important;
+gap:0!important;overflow:visible!important;
+border-top:2px solid rgba(6,70,110,.18)!important;}
+#page-content .main-tabs .weekend-day-choice,
+#page-content .main-tabs .deals-subtab-choice{box-sizing:border-box!important;display:flex!important;
+align-items:center!important;justify-content:center!important;
+height:37px!important;min-height:37px!important;max-height:37px!important;
+font-size:17px!important;font-weight:900!important;line-height:1!important;
+padding:4px 6px!important;white-space:nowrap!important;
+border-radius:0!important;}
+#page-content .main-tabs .tall-main-tab{display:flex!important;align-items:center!important;justify-content:center!important;
+padding:8px 14px!important;}
+#page-content .main-tabs .tab-text{font-size:clamp(21px,1.7vw,26px)!important;
+font-weight:900!important;line-height:1.1!important;
+white-space:normal!important;text-align:center!important;}
+#page-content .main-tabs .tab-icon,
+#page-content .main-tabs .tab-icon svg{width:25px!important;height:25px!important;flex-basis:25px!important;}
+}
+@media screen and (min-width:768px) and (max-width:930px){
+#page-content .main-tabs{gap:10px!important;}
+#page-content .main-tabs .tab-text{font-size:19px!important;}
+#page-content .main-tabs .weekend-day-choice,
+#page-content .main-tabs .deals-subtab-choice{font-size:14px!important;}
+}
+.main-tabs label[for="tab-guides"]{text-align:center!important; justify-content:center!important;}
+.main-tabs label[for="tab-guides"] .tab-text{text-align:center!important;}
+
+
+
+
+
+
+
+
+
+@media (min-width: 769px){
+.main-tabs .weekend-day-split,
+.main-tabs .deals-subtab-split{align-items: stretch !important;}
+.main-tabs .weekend-day-split > .weekend-day-choice,
+.main-tabs .deals-subtab-split > .deals-subtab-choice{display: flex !important;
+align-items: center !important;
+justify-content: center !important;
+align-self: stretch !important;
+box-sizing: border-box !important;
+height: 100% !important;
+min-height: 0 !important;
+padding-top: 0 !important;
+padding-bottom: 0 !important;
+line-height: 1 !important;}
+}
+@media screen and (min-width: 769px){
+#page-content #events-panel .main-tabs > .weekend-combo-tab,
+#page-content #events-panel .main-tabs > .deals-combo-tab{display:grid!important;
+grid-template-rows: 62px 42px!important;
+height:106px!important; min-height:106px!important; max-height:106px!important;
+align-content:start!important;
+overflow:hidden!important;}
+#page-content #events-panel .main-tabs label.weekend-main-hit,
+#page-content #events-panel .main-tabs label.deals-main-hit{grid-row:1!important;
+height:62px!important;min-height:62px!important;max-height:62px!important;
+flex:none!important;margin:0!important;}
+#page-content #events-panel .main-tabs .weekend-day-split,
+#page-content #events-panel .main-tabs .deals-subtab-split{grid-row:2!important;
+display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+height:42px!important;min-height:42px!important;max-height:42px!important;
+flex:none!important;margin:0!important;overflow:hidden!important;
+align-items:stretch!important;}
+#page-content #events-panel .main-tabs label.weekend-day-choice,
+#page-content #events-panel .main-tabs label.deals-subtab-choice{display:flex!important;align-items:center!important;justify-content:center!important;
+box-sizing:border-box!important;
+height:40px!important;min-height:40px!important;max-height:40px!important;
+padding:0 6px!important;margin:0!important;
+line-height:1.2!important;transform:none!important;
+position:static!important;vertical-align:middle!important;}
+}
+@media screen and (min-width:769px){
+html body #page-content #events-panel .main-tabs > .weekend-combo-tab,
+html body #page-content #events-panel .main-tabs > .deals-combo-tab{display:grid!important;grid-template-rows:52px 24px!important;
+height:76px!important;min-height:76px!important;max-height:76px!important;
+align-content:start!important;overflow:hidden!important;}
+html body #page-content #events-panel .main-tabs label.weekend-main-hit,
+html body #page-content #events-panel .main-tabs label.deals-main-hit{grid-row:1!important;height:52px!important;min-height:52px!important;
+max-height:52px!important;margin:0!important;padding-top:0!important;padding-bottom:0!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+html body #page-content #events-panel .main-tabs .weekend-day-split,
+html body #page-content #events-panel .main-tabs .deals-subtab-split{grid-row:2!important;display:grid!important;
+grid-template-columns:repeat(2,minmax(0,1fr))!important;
+height:24px!important;min-height:24px!important;max-height:24px!important;
+margin:0!important;padding:0!important;overflow:hidden!important;}
+html body #page-content #events-panel .main-tabs label.weekend-day-choice,
+html body #page-content #events-panel .main-tabs label.deals-subtab-choice{display:flex!important;align-items:center!important;justify-content:center!important;
+height:24px!important;min-height:24px!important;max-height:24px!important;
+padding:0 6px!important;margin:0!important;box-sizing:border-box!important;
+line-height:1!important;transform:none!important;position:static!important;}
+html body #page-content #events-panel .main-tabs > .tall-main-tab{height:76px!important;min-height:76px!important;max-height:76px!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+}
+
+
+@media (min-width: 768px){
+html body #page-content nav.main-tabs{display:grid!important;
+grid-template-columns:repeat(3,minmax(0,1fr))!important;
+width:min(calc(100% - 40px),900px)!important;
+max-width:900px!important;
+margin-left:auto!important;
+margin-right:auto!important;
+column-gap:14px!important;}
+}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{width:100%!important;
+min-width:0!important;
+box-sizing:border-box!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit,
+html body #page-content nav.main-tabs .tall-main-tab{justify-content:center!important;
+align-items:center!important;
+text-align:center!important;}
+html body #page-content nav.main-tabs .tab-text{text-align:center!important;}
+@media (max-width:767px){
+html body #page-content nav.main-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;
+width:calc(100% - 16px)!important;
+max-width:100%!important;
+margin-left:auto!important;
+margin-right:auto!important;
+gap:8px!important;}
+}
+@media (min-width:769px){
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{padding-left:0!important;padding-right:0!important;}
+html body #page-content .panel nav.main-tabs > .weekend-combo-tab > .weekend-day-split,
+html body #page-content .panel nav.main-tabs > .deals-combo-tab > .deals-subtab-split{width:100%!important;max-width:none!important;min-width:0!important;
+margin-left:0!important;margin-right:0!important;
+padding-left:0!important;padding-right:0!important;
+justify-self:stretch!important;align-self:stretch!important;
+border-top:2px solid rgba(6,70,110,.28)!important;
+box-sizing:border-box!important;}
+}
+
+
+
+
+.main-tabs label[for=tab-events]{background:linear-gradient(180deg,rgba(255,255,255,.60) 0%,rgba(255,255,255,.22) 43%,rgba(255,255,255,0) 44%,rgba(255,255,255,.12) 100%),linear-gradient(145deg,#51adff 0%,#2190ff 40%,#0f74da 100%)!important}
+.main-tabs label[for=tab-guides]{background:linear-gradient(180deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.28) 43%,rgba(255,255,255,0) 44%,rgba(255,255,255,.10) 100%),linear-gradient(145deg,#e1fffa 0%,#c8fbf4 40%,#a8efe6 100%)!important}
+.main-tabs label[for=tab-deals]{background:linear-gradient(180deg,rgba(255,255,255,.70) 0%,rgba(255,255,255,.20) 43%,rgba(255,255,255,0) 44%,rgba(255,255,255,.10) 100%),linear-gradient(145deg,#fff2a3 0%,#ffd94f 42%,#f4c619 100%)!important}
+.weekend-main-hit,
+.deals-main-hit,
+.tall-main-tab{position:relative!important;isolation:isolate!important;overflow:hidden!important;}
+.weekend-main-hit{background:linear-gradient(180deg,#e5f7ff 0%,#88caff 14%,#218dff 43%,#0873d5 51%,#0055b6 100%)!important;}
+.deals-main-hit{background:linear-gradient(180deg,#fffef0 0%,#fff5a8 15%,#ffdd45 43%,#f9c715 52%,#e5a600 100%)!important;}
+.tall-main-tab{background:linear-gradient(180deg,#f4fffd 0%,#d0fff5 16%,#9beee3 43%,#7bded2 52%,#40bcb1 100%)!important;}
+.weekend-main-hit::before,
+.deals-main-hit::before,
+.tall-main-tab::before{content:""!important;position:absolute!important;z-index:0!important;pointer-events:none!important;
+top:1px!important;left:2px!important;right:2px!important;height:47%!important;
+border-radius:inherit!important;
+background:linear-gradient(180deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.52) 35%,rgba(255,255,255,.15) 78%,rgba(255,255,255,0) 100%)!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.95)!important;}
+.weekend-main-hit,
+.deals-main-hit,
+.tall-main-tab{box-shadow:inset 0 2px 1px rgba(255,255,255,.92),inset 0 -3px 5px rgba(0,49,87,.18),0 4px 9px rgba(8,59,89,.13)!important;}
+.weekend-main-hit > *,
+.deals-main-hit > *,
+.tall-main-tab > *{position:relative!important;z-index:1!important;}
+.main-tabs label[for="tab-guides"]{background:linear-gradient(180deg,#e0fffa 0%,#c5f8f0 16%,#9be9dd 43%,#82dfd2 52%,#60c9bd 100%)!important;
+border-color:#48bcb1!important;}
+#page-content .main-tabs .weekend-combo-tab > label.weekend-main-hit,
+#page-content .main-tabs .deals-combo-tab > label.deals-main-hit{box-sizing:border-box!important;
+padding:7px 9px!important;
+gap:4px!important;
+line-height:1.08!important;}
+#page-content .main-tabs .weekend-combo-tab > label.weekend-main-hit .tab-text,
+#page-content .main-tabs .deals-combo-tab > label.deals-main-hit .tab-text{min-width:0!important;
+max-width:100%!important;
+line-height:1.08!important;
+overflow-wrap:normal!important;
+text-align:center!important;}
+html body #page-content nav.main-tabs .weekend-combo-tab > label.weekend-main-hit,
+html body #page-content nav.main-tabs .deals-combo-tab > label.deals-main-hit{padding: 7px 12px !important;
+gap: 3px !important;
+box-sizing: border-box !important;
+overflow: hidden !important;}
+html body #page-content nav.main-tabs .weekend-combo-tab > label.weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-combo-tab > label.deals-main-hit .tab-text{display: flex !important;
+flex-direction: column !important;
+align-items: center !important;
+justify-content: center !important;
+min-width: 0 !important;
+max-width: calc(100% - 17px) !important;
+padding: 2px 0 !important;
+margin: 0 !important;
+font-size: clamp(12px, 3.2vw, 15px) !important;
+line-height: 1.16 !important;
+white-space: nowrap !important;
+text-align: center !important;}
+html body #page-content nav.main-tabs .weekend-combo-tab > label.weekend-main-hit .tab-text > span,
+html body #page-content nav.main-tabs .deals-combo-tab > label.deals-main-hit .tab-text > span{display:block !important;
+width:100% !important;
+white-space:nowrap !important;}
+@media(max-width:390px){
+html body #page-content nav.main-tabs .weekend-combo-tab > label.weekend-main-hit,
+html body #page-content nav.main-tabs .deals-combo-tab > label.deals-main-hit{padding-left:9px!important;padding-right:9px!important;}
+html body #page-content nav.main-tabs .weekend-combo-tab > label.weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-combo-tab > label.deals-main-hit .tab-text{font-size:12px!important;}
+}
+html body #page-content nav.main-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;align-items:stretch!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab{height:116px!important;min-height:116px!important;max-height:116px!important;align-self:stretch!important;box-sizing:border-box!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{display:flex!important;flex-direction:column!important;justify-content:stretch!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit{flex:1 1 auto!important;min-height:0!important;height:auto!important;max-height:none!important;padding:10px 5px 8px!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:3px!important;box-sizing:border-box!important;}
+html body #page-content nav.main-tabs > .tall-main-tab{display:flex!important;align-items:center!important;justify-content:center!important;padding:10px 5px!important;gap:3px!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text,
+html body #page-content nav.main-tabs > .tall-main-tab .tab-text{font-size:20px!important;line-height:1.08!important;font-weight:900!important;letter-spacing:-.025em!important;max-width:none!important;width:auto!important;min-width:0!important;margin:0!important;padding:0!important;white-space:normal!important;overflow-wrap:normal!important;text-align:center!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text > span,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text > span{display:block!important;white-space:nowrap!important;}
+html body #page-content nav.main-tabs .tab-icon{width:17px!important;height:17px!important;flex:0 0 17px!important;}
+html body #page-content nav.main-tabs .tab-icon svg{width:17px!important;height:17px!important;}
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{flex:0 0 34px!important;height:34px!important;min-height:34px!important;max-height:34px!important;}
+html body #page-content nav.main-tabs{align-items:stretch!important;gap:7px!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab{height:88px!important;min-height:88px!important;max-height:88px!important;
+box-sizing:border-box!important;align-self:stretch!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit{position:relative!important;flex:1 1 auto!important;min-height:0!important;
+padding:7px 5px 5px!important;gap:0!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+html body #page-content nav.main-tabs > .tall-main-tab{position:relative!important;padding:8px 5px!important;gap:0!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text,
+html body #page-content nav.main-tabs > .tall-main-tab .tab-text{font-size:20px!important;line-height:1.06!important;font-weight:900!important;
+letter-spacing:-.025em!important;max-width:100%!important;width:auto!important;
+min-width:0!important;margin:0!important;padding:0!important;
+text-align:center!important;white-space:normal!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text > span,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text > span{display:block!important;white-space:nowrap!important;}
+html body #page-content nav.main-tabs .tab-icon{position:absolute!important;top:5px!important;left:5px!important;
+width:15px!important;height:15px!important;flex:none!important;}
+html body #page-content nav.main-tabs .tab-icon svg{width:15px!important;height:15px!important;}
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{flex:0 0 29px!important;height:29px!important;min-height:29px!important;max-height:29px!important;}
+html body #page-content nav.main-tabs{align-items:stretch!important;gap:7px!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab{height:78px!important;min-height:78px!important;max-height:78px!important;align-self:stretch!important;box-sizing:border-box!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit{height:auto!important;min-height:0!important;flex:1 1 auto!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:4px!important;padding:4px 5px!important;box-sizing:border-box!important;}
+html body #page-content nav.main-tabs > .tall-main-tab{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:4px!important;padding:5px!important;box-sizing:border-box!important;}
+html body #page-content nav.main-tabs .tab-icon{position:static!important;inset:auto!important;transform:none!important;display:block!important;width:15px!important;height:15px!important;min-width:15px!important;flex:0 0 15px!important;margin:0!important;}
+html body #page-content nav.main-tabs .tab-icon svg{width:15px!important;height:15px!important;display:block!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text,
+html body #page-content nav.main-tabs > .tall-main-tab .tab-text{font-size:20px!important;line-height:1.06!important;font-weight:900!important;letter-spacing:-.025em!important;min-width:0!important;max-width:none!important;margin:0!important;padding:0!important;text-align:center!important;}
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{flex:0 0 27px!important;height:27px!important;min-height:27px!important;max-height:27px!important;}
+html body #page-content nav.main-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab{height:64px!important;min-height:64px!important;max-height:64px!important;box-sizing:border-box!important;min-width:0!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit,
+html body #page-content nav.main-tabs > .tall-main-tab{box-sizing:border-box!important;min-width:0!important;gap:2px!important;padding:3px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text,
+html body #page-content nav.main-tabs > .tall-main-tab .tab-text{font-size:16px!important;line-height:1.02!important;letter-spacing:-.025em!important;font-weight:900!important;min-width:0!important;max-width:100%!important;margin:0!important;padding:0!important;white-space:normal!important;overflow-wrap:normal!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text > span,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text > span{display:block!important;white-space:nowrap!important;}
+html body #page-content nav.main-tabs .tab-icon{position:static!important;inset:auto!important;transform:none!important;flex:0 0 13px!important;width:13px!important;height:13px!important;margin:0!important;}
+html body #page-content nav.main-tabs .tab-icon svg{width:13px!important;height:13px!important;}
+.main-tabs .weekend-day-split{height:24px!important;min-height:24px!important;max-height:24px!important;}
+.main-tabs .weekend-day-split .weekend-day-choice{font-size:11px!important;line-height:1.1!important;font-weight:900!important;min-height:24px!important;height:24px!important;padding:2px 3px!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;}
+
+
+
+
+@media screen and (min-width:769px){
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{display:grid!important;grid-template-rows:52px 24px!important;
+height:76px!important;min-height:76px!important;max-height:76px!important;
+align-content:start!important;overflow:hidden!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit{grid-row:1!important;flex:none!important;
+height:52px!important;min-height:52px!important;max-height:52px!important;
+margin:0!important;display:flex!important;align-items:center!important;justify-content:center!important;}
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{grid-row:2!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+height:24px!important;min-height:24px!important;max-height:24px!important;
+margin:0!important;padding:0!important;overflow:hidden!important;}
+html body #page-content nav.main-tabs .weekend-day-choice,
+html body #page-content nav.main-tabs .deals-subtab-choice{height:24px!important;min-height:24px!important;max-height:24px!important;
+margin:0!important;padding:0 6px!important;box-sizing:border-box!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+html body #page-content nav.main-tabs > .tall-main-tab{height:76px!important;min-height:76px!important;max-height:76px!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+}
+
+
+
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{height:34px!important;
+min-height:34px!important;
+max-height:34px!important;
+flex:0 0 34px!important;
+padding:0 0 6px!important;
+box-sizing:border-box!important;
+align-items:stretch!important;}
+html body #page-content nav.main-tabs .weekend-day-split > .weekend-day-choice,
+html body #page-content nav.main-tabs .deals-subtab-split > .deals-subtab-choice{height:28px!important;
+min-height:28px!important;
+max-height:28px!important;
+padding:2px 4px 3px!important;
+box-sizing:border-box!important;
+display:flex!important;
+align-items:center!important;
+justify-content:center!important;}
+
+
+
+@media screen and (min-width: 768px){
+html body #page-content nav.main-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+align-items:stretch!important;gap:14px!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab{width:100%!important;min-width:0!important;height:96px!important;
+min-height:96px!important;max-height:96px!important;
+box-sizing:border-box!important;border-radius:22px!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{display:grid!important;grid-template-rows:62px 34px!important;
+align-content:start!important;overflow:hidden!important;}
+html body #page-content nav.main-tabs .weekend-combo-tab > label.weekend-main-hit,
+html body #page-content nav.main-tabs .deals-combo-tab > label.deals-main-hit{grid-row:1!important;height:62px!important;min-height:62px!important;
+max-height:62px!important;padding:8px 12px!important;margin:0!important;
+display:flex!important;align-items:center!important;justify-content:center!important;}
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{grid-row:2!important;display:grid!important;
+grid-template-columns:repeat(2,minmax(0,1fr))!important;
+height:34px!important;min-height:34px!important;max-height:34px!important;
+width:100%!important;margin:0!important;padding:0 8px 6px!important;
+box-sizing:border-box!important;overflow:visible!important;align-items:center!important;}
+html body #page-content nav.main-tabs .weekend-day-split > label.weekend-day-choice,
+html body #page-content nav.main-tabs .deals-subtab-split > label.deals-subtab-choice{display:flex!important;align-items:center!important;justify-content:center!important;
+position:static!important;transform:none!important;
+box-sizing:border-box!important;width:100%!important;
+height:27px!important;min-height:27px!important;max-height:27px!important;
+padding:0 5px 2px!important;margin:0!important;
+line-height:1.15!important;text-align:center!important;}
+html body #page-content nav.main-tabs .tab-text,
+html body #page-content nav.main-tabs .tab-text > span,
+html body #page-content nav.main-tabs .weekend-day-choice,
+html body #page-content nav.main-tabs .deals-subtab-choice{font-size:16px!important;font-weight:800!important;line-height:1.15!important;
+letter-spacing:0!important;text-align:center!important;}
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text{display:flex!important;flex-direction:column!important;align-items:center!important;
+justify-content:center!important;max-width:100%!important;padding:0!important;}
+html body #page-content nav.main-tabs > .tall-main-tab{display:flex!important;align-items:center!important;justify-content:center!important;
+padding:8px 12px!important;}
+}
+@media (min-width:768px){
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text > span,
+html body #page-content nav.main-tabs > .tall-main-tab .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text > span,
+html body #page-content nav.main-tabs .weekend-day-split > label.weekend-day-choice,
+html body #page-content nav.main-tabs .deals-subtab-split > label.deals-subtab-choice{font-family:var(--gf1),"Arial Rounded MT Bold","Avenir Next Rounded",Arial,sans-serif!important;
+font-size:16px!important;
+font-weight:900!important;
+font-style:normal!important;
+line-height:1.08!important;
+letter-spacing:-.025em!important;
+text-transform:none!important;
+text-align:center!important;}
+}
+
+@media (min-width:768px){
+html body #page-content nav.main-tabs .weekend-main-hit .tab-text,
+html body #page-content nav.main-tabs .deals-main-hit .tab-text{position:relative!important;top:5px!important;}
+html body #page-content nav.main-tabs .weekend-day-split > label.weekend-day-choice,
+html body #page-content nav.main-tabs .deals-subtab-split > label.deals-subtab-choice{position:relative!important;top:-4px!important;}
+}
+
+@media screen and (min-width:768px){
+html body #page-content nav.main-tabs{display:grid!important;
+grid-template-columns:repeat(3,minmax(0,1fr))!important;
+align-items:stretch!important;
+justify-items:stretch!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .tall-main-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{box-sizing:border-box!important;width:100%!important;min-width:0!important;
+height:76px!important;min-height:76px!important;max-height:76px!important;
+margin:0!important;transform:none!important;}
+html body #page-content nav.main-tabs > .weekend-combo-tab,
+html body #page-content nav.main-tabs > .deals-combo-tab{display:grid!important;grid-template-rows:42px 34px!important;
+align-content:start!important;}
+html body #page-content nav.main-tabs .weekend-main-hit,
+html body #page-content nav.main-tabs .deals-main-hit{height:42px!important;min-height:42px!important;max-height:42px!important;}
+html body #page-content nav.main-tabs .weekend-day-split,
+html body #page-content nav.main-tabs .deals-subtab-split{grid-row:2!important;height:34px!important;min-height:34px!important;max-height:34px!important;}
+}
+
+
+
+@media screen and (min-width:768px){
+html body #page-content .panels > .panel nav.main-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+width:100%!important;max-width:100%!important;min-width:0!important;
+gap:14px!important;align-items:stretch!important;justify-items:stretch!important;
+box-sizing:border-box!important;transform:none!important;}
+html body #page-content .panels > .panel nav.main-tabs > .weekend-combo-tab,
+html body #page-content .panels > .panel nav.main-tabs > .tall-main-tab,
+html body #page-content .panels > .panel nav.main-tabs > .deals-combo-tab{width:100%!important;min-width:0!important;max-width:none!important;
+height:76px!important;min-height:76px!important;max-height:76px!important;
+margin:0!important;transform:none!important;box-sizing:border-box!important;
+flex:none!important;align-self:stretch!important;}
+html body #page-content .panels > .panel nav.main-tabs > .weekend-combo-tab,
+html body #page-content .panels > .panel nav.main-tabs > .deals-combo-tab{display:grid!important;grid-template-rows:42px 34px!important;overflow:hidden!important;}
+html body #page-content .panels > .panel nav.main-tabs .weekend-main-hit,
+html body #page-content .panels > .panel nav.main-tabs .deals-main-hit{grid-row:1!important;height:42px!important;min-height:42px!important;max-height:42px!important;
+margin:0!important;transform:none!important;}
+html body #page-content .panels > .panel nav.main-tabs .weekend-day-split,
+html body #page-content .panels > .panel nav.main-tabs .deals-subtab-split{grid-row:2!important;height:34px!important;min-height:34px!important;max-height:34px!important;
+flex:none!important;margin:0!important;}
+html body #page-content .panels > .panel nav.main-tabs .tab-text,
+html body #page-content .panels > .panel nav.main-tabs .tab-text > span,
+html body #page-content .panels > .panel nav.main-tabs .weekend-day-choice,
+html body #page-content .panels > .panel nav.main-tabs .deals-subtab-choice{font-size:16px!important;font-weight:800!important;letter-spacing:0!important;}
+}
+@media screen and (min-width:1200px){
+html body #page-content .panels > .panel nav.main-tabs{width:50%!important;max-width:50%!important;min-width:0!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;}
+}
+@media screen and (min-width:1200px){
+html body #page-content .panels > .panel nav.main-tabs{margin-bottom:26px!important;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width:768px){
+.weekend-day-choice,
+.deals-subtab-choice{box-sizing:border-box!important;
+display:inline-flex!important;
+align-items:center!important;
+justify-content:center!important;
+min-height:44px!important;
+padding:10px 18px!important;
+line-height:24px!important;
+font-size:inherit!important;
+font-weight:700!important;
+border-width:2px!important;
+border-style:solid!important;
+transform:none!important;
+flex:1 1 0!important;
+min-width:0!important;
+margin-top:0!important;
+margin-bottom:0!important;}
+.weekend-day-choice:where(:hover,:active,:focus),
+.deals-subtab-choice:where(:hover,:active,:focus){transform:none!important;}
+label.weekend-day-choice,
+label.deals-subtab-choice{padding-top:12px!important;
+padding-bottom:12px!important;
+height:auto!important;
+min-height:48px!important;
+line-height:24px!important;}
+}
+html body #page-content .main-tabs .weekend-combo-tab .weekend-day-split,
+html body #page-content .main-tabs .weekend-combo-tab .weekend-day-choice,
+html body #page-content .main-tabs .weekend-combo-tab .weekend-day-choice.is-selected,
+html body #page-content .main-tabs .weekend-combo-tab .weekend-day-choice:hover,
+html body #page-content .main-tabs .weekend-combo-tab button.weekend-day-choice,
+html body #page-content .main-tabs .weekend-combo-tab button.weekend-day-choice.is-selected{background:transparent!important;
+background-image:none!important;
+box-shadow:none!important;
+filter:none!important;}
+html body #page-content .main-tabs .weekend-combo-tab .weekend-day-choice::before,
+html body #page-content .main-tabs .weekend-combo-tab .weekend-day-choice::after{background:transparent!important;
+box-shadow:none!important;}
+@media screen and (min-width:770px){
+html body #page-content .panels nav.main-tabs{display:grid!important;
+grid-template-columns:repeat(3,minmax(0,1fr))!important;
+align-items:stretch!important;
+gap:16px!important;}
+html body #page-content .panels nav.main-tabs > :is(.weekend-combo-tab,.deals-combo-tab,.tall-main-tab){box-sizing:border-box!important;
+width:100%!important;
+height:84px!important;
+min-height:84px!important;
+max-height:84px!important;
+margin:0!important;
+transform:none!important;
+overflow:hidden!important;
+align-self:stretch!important;}
+html body #page-content .panels nav.main-tabs > :is(.weekend-combo-tab,.deals-combo-tab){display:grid!important;
+grid-template-columns:minmax(0,1fr)!important;
+grid-template-rows:52px 32px!important;
+align-content:start!important;}
+html body #page-content .panels nav.main-tabs :is(.weekend-main-hit,.deals-main-hit){box-sizing:border-box!important;
+grid-row:1!important;
+height:52px!important;min-height:52px!important;max-height:52px!important;
+margin:0!important;padding:0 8px!important;
+display:flex!important;align-items:center!important;justify-content:center!important;
+font-size:16px!important;}
+html body #page-content .panels nav.main-tabs :is(.weekend-day-split,.deals-subtab-split){box-sizing:border-box!important;
+grid-row:2!important;
+display:grid!important;
+grid-template-columns:repeat(2,minmax(0,1fr))!important;
+height:32px!important;min-height:32px!important;max-height:32px!important;
+padding:0!important;margin:0!important;
+align-items:stretch!important;}
+html body #page-content .panels nav.main-tabs :is(.weekend-day-choice,.deals-subtab-choice){box-sizing:border-box!important;
+display:flex!important;align-items:center!important;justify-content:center!important;
+height:32px!important;min-height:32px!important;max-height:32px!important;
+padding:0 6px!important;margin:0!important;
+font-size:16px!important;line-height:20px!important;font-weight:800!important;
+border-top:0!important;border-bottom:0!important;
+transform:none!important;
+text-decoration:none!important;}
+html body #page-content .panels nav.main-tabs > .tall-main-tab{display:flex!important;align-items:center!important;justify-content:center!important;
+font-size:16px!important;}
+}
+html body #page-content .panels nav.main-tabs .weekend-day-choice.is-selected,
+html body #page-content .panels nav.main-tabs button.weekend-day-choice.is-selected,
+html body #page-content .panels nav.main-tabs label.weekend-day-choice.is-selected{text-decoration-line:underline!important;
+text-decoration-style:solid!important;
+text-decoration-thickness:2px!important;
+text-underline-offset:4px!important;
+background:transparent!important;
+background-image:none!important;
+box-shadow:none!important;}
+html body #page-content .panels nav.main-tabs .weekend-day-choice:not(.is-selected){text-decoration:none!important;}
+html body #page-content .panels nav.main-tabs .weekend-day-choice.is-selected,
+html body #page-content .panels nav.main-tabs .deals-subtab-choice.is-selected,
+html body #tab-weekend-sat:checked ~ .panels nav.main-tabs .weekend-day-choice[for="tab-weekend-sat"],
+html body #tab-weekend-sun:checked ~ .panels nav.main-tabs .weekend-day-choice[for="tab-weekend-sun"],
+html body #tab-deals-kids:checked ~ .panels nav.main-tabs .deals-subtab-choice[for="tab-deals-kids"],
+html body #tab-deals-family:checked ~ .panels nav.main-tabs .deals-subtab-choice[for="tab-deals-family"]{text-decoration-line:underline!important;
+text-decoration-style:solid!important;
+text-decoration-thickness:1px!important;
+text-underline-offset:4px!important;}
+
+
+
+
+
+
+html body #page-content .panels nav.main-tabs .weekend-day-split .weekend-day-choice,
+html body #page-content .panels nav.main-tabs .weekend-day-split .weekend-day-choice.is-selected,
+html body #tab-guides:checked ~ .panels nav.main-tabs .weekend-day-split .weekend-day-choice.is-selected,
+html body #tab-deals:checked ~ .panels nav.main-tabs .weekend-day-split .weekend-day-choice.is-selected{text-decoration-thickness:1px!important;
+text-underline-offset:4px!important;
+border-bottom:0!important;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html body #page-content .panels > .panel nav.main-tabs > .tall-main-tab,
+html body #page-content .panels > .panel nav.main-tabs .deals-combo-tab > .deals-main-hit{position:relative!important; isolation:isolate!important; overflow:hidden!important;}
+html body #page-content .panels > .panel nav.main-tabs > .tall-main-tab::before,
+html body #page-content .panels > .panel nav.main-tabs .deals-combo-tab > .deals-main-hit::before{content:""!important; display:block!important; position:absolute!important;
+pointer-events:none!important; z-index:0!important;
+top:1px!important; left:2px!important; right:2px!important; height:47%!important;
+border-radius:inherit!important;
+background:linear-gradient(180deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.52) 35%,rgba(255,255,255,.15) 78%,rgba(255,255,255,0) 100%)!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.95)!important;}
+html body #page-content .panels > .panel nav.main-tabs > .tall-main-tab > *,
+html body #page-content .panels > .panel nav.main-tabs .deals-combo-tab > .deals-main-hit > *{position:relative!important; z-index:1!important;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html body #page-content .panels nav.main-tabs .weekend-day-choice,
+html body #page-content .panels nav.main-tabs .deals-subtab-choice{text-decoration-thickness:1px!important;
+text-underline-offset:4px!important;}
+html body #tab-weekend-sat:checked ~ .panels nav.main-tabs .weekend-day-choice[for="tab-weekend-sat"],
+html body #tab-weekend-sun:checked ~ .panels nav.main-tabs .weekend-day-choice[for="tab-weekend-sun"],
+html body #tab-deals-kids:checked ~ .panels nav.main-tabs .deals-subtab-choice[for="tab-deals-kids"],
+html body #tab-deals-family:checked ~ .panels nav.main-tabs .deals-subtab-choice[for="tab-deals-family"]{text-decoration-line:underline!important;
+text-decoration-style:solid!important;
+text-decoration-thickness:1px!important;
+text-underline-offset:4px!important;}
+
+
+</style><style id="gugu-city-switcher-style">
+/* A distinct in-flow city row: no overlap with the header's language or pin controls. */
+#gugu-city-switcher-row{display:flex!important;justify-content:center!important;align-items:center!important;gap:8px!important;box-sizing:border-box!important;width:100%!important;min-height:45px!important;margin:0!important;padding:5px 9px!important;background:#dff3fc!important;}
+#gugu-city-switcher-row>.gugu-city-button{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;box-sizing:border-box!important;width:132px!important;max-width:calc(50% - 4px)!important;min-width:0!important;min-height:35px!important;margin:0!important;padding:5px 7px!important;background:linear-gradient(#fff,#f2fbff)!important;border:1px solid #9bd3e9!important;border-radius:18px!important;color:#083b59!important;font:800 14px/1.1 "Arial Rounded MT Bold","Avenir Next Rounded",-apple-system,BlinkMacSystemFont,Arial,sans-serif!important;text-decoration:none!important;box-shadow:0 2px 5px #083b5917!important;white-space:nowrap!important;}
+#gugu-city-switcher-row>.gugu-city-button[aria-current=page]{background:linear-gradient(#effcff,#cbeeff)!important;border:1.5px solid #087ac2!important;box-shadow:inset 0 1px 1px #ffffffc0,0 2px 5px #083b5924!important;}
+#gugu-city-switcher-row>.gugu-city-button:focus-visible{outline:2px solid #087bc1!important;outline-offset:2px!important;}
+#gugu-city-switcher-row .gugu-canton-flags{display:inline-flex!important;align-items:center!important;gap:3px!important;flex:none!important;}
+#gugu-city-switcher-row .gugu-canton-flag{display:block!important;box-sizing:border-box!important;width:19px!important;height:19px!important;min-width:19px!important;object-fit:contain!important;background:white!important;border:1px solid #c4d9e4!important;border-radius:4px!important;}
+@media(max-width:320px){#gugu-city-switcher-row>.gugu-city-button{gap:4px!important;font-size:13px!important;width:124px!important;padding:5px!important}#gugu-city-switcher-row .gugu-canton-flag{width:17px!important;height:17px!important;min-width:17px!important}}
+</style><style id="gugu-shared-offers-frame-css">
+#gugu-shared-offers-frame{display:block;width:100%;border:0;min-height:160px;background:transparent;overflow:hidden}
+#gugu-shared-offers-status{margin:10px 0;padding:12px;border-radius:12px;background:#fff;color:#083b59;text-align:center}
+#gugu-shared-offers-fallback{display:block;text-align:center;margin:12px 0;padding:10px;color:#07539b;font-weight:800}
+.shared-offer-detail{overflow-wrap:anywhere}
+</style></head>
 <body>
 <div class="app" id="page-content">
 <header class="site-header">
- <!-- Add the two custom city header images to /zurich/assets/ when they are ready. -->
+ <!-- Zürich headers live in the shared root /assets folder. -->
  <picture class="gugu-responsive-header" id="zurich-picture" hidden>
-  <source media="(max-width:767px)" srcset="assets/Header-mobile.PNG">
-  <img id="zurich-header-img" class="hero-art" src="assets/Header-desktop.PNG" alt="GUGU Zürich — All about family | Plan. Save. Explore" fetchpriority="high">
+  <source media="(max-width:767px)" srcset="/assets/Header-mobile_ZH.PNG">
+  <img id="zurich-header-img" class="hero-art" src="/assets/Header-desktop_ZH.PNG" alt="GUGU Zürich — All about family | Plan. Save. Explore" fetchpriority="high">
  </picture>
  <div class="hero-fallback" id="zurich-header-fallback"><div><div class="wordmark">Gugu<span style="color:#ef4165;font-size:.49em;vertical-align:top;letter-spacing:0;margin-left:2px">♥</span></div><div class="city">ZÜRICH</div><p class="tagline" data-en="All about family | Plan. Save. Explore" data-de="Alles rund um Familie | Planen. Sparen. Entdecken">All about family | Plan. Save. Explore</p></div></div>
  <div class="gugu-language-header" aria-label="Website language / Sprache">
@@ -114,26 +1064,12 @@ dialog::backdrop{background:#062e4c77}
  </div>
  <button type="button" id="saved-events-open" aria-haspopup="dialog" aria-controls="saved-events-dialog" aria-expanded="false" aria-label="Open pinned items" title="Pinned items">📌<span id="saved-events-count">0</span></button>
 </header>
-<div id="gugu-city-switcher-row" translate="no">
- <div id="gugu-city-switcher-shell">
-  <svg class="gugu-city-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
-  <select id="gugu-city-switcher" aria-label="GUGU city / GUGU Stadt"><option value="https://gugubasel.ch/">Basel</option><option value="https://gugubasel.ch/zurich/" selected>Zürich</option></select>
-  <svg class="gugu-city-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
- </div>
-</div>
-<nav class="main-tabs" aria-label="GUGU Zürich sections">
- <div class="nav-tile weekend-combo-tab is-active" id="nav-weekend">
-  <button class="nav-main" type="button" data-view="sat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span data-en="Weekend Plans" data-de="Wochenendpläne">Weekend Plans</span></button>
-  <div class="nav-split"><button data-view="sat" aria-pressed="true" data-en="Saturday" data-de="Samstag">Saturday</button><button data-view="sun" aria-pressed="false" data-en="Sunday" data-de="Sonntag">Sunday</button></div>
- </div>
- <div class="nav-tile guides-tile" id="nav-guides"><button class="nav-main" type="button" data-view="guides" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-3-6-3-9-2v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 2Zm0 0v15"/></svg><span data-en="Family Guides" data-de="Familienguides">Family Guides</span></button></div>
- <div class="nav-tile deals-combo-tab" id="nav-offers">
-  <button class="nav-main" type="button" data-view="kids"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 12 9-9h8l1 8-9 10L3 12Z"/><circle cx="16" cy="8" r="1"/></svg><span data-en="Family Offers" data-de="Familienangebote">Family Offers</span></button>
-  <div class="nav-split"><button data-view="kids" aria-pressed="false" data-en="Kids" data-de="Kinder">Kids</button><button data-view="family" aria-pressed="false" data-en="Family" data-de="Familie">Family</button></div>
- </div>
-</nav>
+<nav id="gugu-city-switcher-row" class="notranslate" aria-label="Choose city / Stadt wählen" translate="no">
+ <a class="gugu-city-button" href="https://gugubasel.ch/" aria-label="Basel – Basel-Stadt and Basel-Landschaft"><span class="gugu-canton-flags"><img class="gugu-canton-flag" src="https://upload.wikimedia.org/wikipedia/commons/3/30/CHE_Basel-Stadt_Flag.svg" alt="BS" width="20" height="20" decoding="async" draggable="false"><img class="gugu-canton-flag" src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Flag_of_Canton_of_Basel-Landschaft.svg" alt="BL" width="20" height="20" decoding="async" draggable="false"></span><span>Basel</span></a>
+ <a class="gugu-city-button" href="https://gugubasel.ch/zurich/" aria-current="page" aria-label="Zurich – Canton Zürich"><span class="gugu-canton-flags"><img class="gugu-canton-flag" src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Canton_of_Z%C3%BCrich.svg" alt="ZH" width="20" height="20" decoding="async" draggable="false"></span><span>Zurich</span></a>
+</nav><input class="radio gugu-main-radio" type="radio" name="main" id="tab-events" tabindex="-1" aria-hidden="true"><input class="radio gugu-main-radio" type="radio" name="main" id="tab-weekend-sat" checked tabindex="-1" aria-hidden="true"><input class="radio gugu-main-radio" type="radio" name="main" id="tab-weekend-sun" tabindex="-1" aria-hidden="true"><input class="radio gugu-main-radio" type="radio" name="main" id="tab-deals" tabindex="-1" aria-hidden="true"><input class="radio gugu-main-radio" type="radio" name="main" id="tab-deals-kids" tabindex="-1" aria-hidden="true"><input class="radio gugu-main-radio" type="radio" name="main" id="tab-deals-family" tabindex="-1" aria-hidden="true"><input class="radio gugu-main-radio" type="radio" name="main" id="tab-guides" tabindex="-1" aria-hidden="true">
 <div class="panels">
- <section class="panel" id="events-panel">
+ <section class="panel" id="events-panel"><nav aria-label="GUGU Zürich sections" class="main-tabs"><div class="weekend-combo-tab"><label class="weekend-main-hit" for="tab-events" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv0"></use></svg></span><span class="tab-text"><span data-en="Weekend" data-de="Wochenend-">Weekend</span><span data-en="Plans" data-de="pläne">Plans</span></span></label><div aria-label="Choose a weekend day" class="weekend-day-split" role="group"><label aria-label="Show Saturday weekend plans" class="weekend-day-choice" data-weekend-day="sat" for="tab-weekend-sat" role="button" tabindex="0" data-en="Saturday" data-de="Samstag">Saturday</label><label aria-label="Show Sunday weekend plans" class="weekend-day-choice" data-weekend-day="sun" for="tab-weekend-sun" role="button" tabindex="0" data-en="Sunday" data-de="Sonntag">Sunday</label></div></div><label class="tall-main-tab" for="tab-guides" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv1"></use></svg></span><span class="tab-text" data-en="Family Guides" data-de="Familienguides">Family Guides</span></label><div class="deals-combo-tab"><label class="deals-main-hit" for="tab-deals" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv2"></use></svg></span><span class="tab-text"><span data-en="Family" data-de="Familien-">Family</span><span data-en="Offers" data-de="angebote">Offers</span></span></label><div aria-label="Choose a deals category" class="deals-subtab-split" role="group"><label aria-label="Open Kids deals" class="deals-subtab-choice" for="tab-deals-kids" role="button" tabindex="0" data-en="Kids" data-de="Kinder">Kids</label><label aria-label="Open Family deals" class="deals-subtab-choice" for="tab-deals-family" role="button" tabindex="0" data-en="Family" data-de="Familie">Family</label></div></div></nav>
   <div id="sat-panel">
    <div class="gugu-filter-wrap" aria-label="Filter weekend activities">
     <div class="gugu-filter-row">
@@ -771,8 +1707,10 @@ dialog::backdrop{background:#062e4c77}
   </div>
   <div id="sun-panel" hidden><div class="empty-state"><h2 data-en="Sunday Plans" data-de="Sonntagspläne">Sunday Plans</h2><p data-en="Zürich Sunday activities will be added here." data-de="Aktivitäten für Sonntag in Zürich werden hier ergänzt.">Zürich Sunday activities will be added here.</p></div></div>
  </section>
- <section class="panel" id="guides-panel" hidden><div class="empty-state"><h2 data-en="Family Guides" data-de="Familienguides">Family Guides</h2><p data-en="Zürich family guides are coming soon." data-de="Familienguides für Zürich folgen in Kürze.">Zürich family guides are coming soon.</p></div></section>
- <section class="panel" id="deals-panel" hidden><div id="kids-offers" class="empty-state"><h2 data-en="Kids Offers" data-de="Angebote für Kinder">Kids Offers</h2><p data-en="Zürich kids offers will be added here." data-de="Angebote für Kinder in Zürich werden hier ergänzt.">Zürich kids offers will be added here.</p></div><div id="family-offers" class="empty-state" hidden><h2 data-en="Family Offers" data-de="Familienangebote">Family Offers</h2><p data-en="Zürich family offers will be added here." data-de="Familienangebote für Zürich werden hier ergänzt.">Zürich family offers will be added here.</p></div></section>
+ <section class="panel" id="guides-panel" hidden><nav aria-label="GUGU Zürich sections" class="main-tabs"><div class="weekend-combo-tab"><label class="weekend-main-hit" for="tab-events" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv0"></use></svg></span><span class="tab-text"><span data-en="Weekend" data-de="Wochenend-">Weekend</span><span data-en="Plans" data-de="pläne">Plans</span></span></label><div aria-label="Choose a weekend day" class="weekend-day-split" role="group"><label aria-label="Show Saturday weekend plans" class="weekend-day-choice" data-weekend-day="sat" for="tab-weekend-sat" role="button" tabindex="0" data-en="Saturday" data-de="Samstag">Saturday</label><label aria-label="Show Sunday weekend plans" class="weekend-day-choice" data-weekend-day="sun" for="tab-weekend-sun" role="button" tabindex="0" data-en="Sunday" data-de="Sonntag">Sunday</label></div></div><label class="tall-main-tab" for="tab-guides" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv1"></use></svg></span><span class="tab-text" data-en="Family Guides" data-de="Familienguides">Family Guides</span></label><div class="deals-combo-tab"><label class="deals-main-hit" for="tab-deals" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv2"></use></svg></span><span class="tab-text"><span data-en="Family" data-de="Familien-">Family</span><span data-en="Offers" data-de="angebote">Offers</span></span></label><div aria-label="Choose a deals category" class="deals-subtab-split" role="group"><label aria-label="Open Kids deals" class="deals-subtab-choice" for="tab-deals-kids" role="button" tabindex="0" data-en="Kids" data-de="Kinder">Kids</label><label aria-label="Open Family deals" class="deals-subtab-choice" for="tab-deals-family" role="button" tabindex="0" data-en="Family" data-de="Familie">Family</label></div></div></nav><div class="empty-state"><h2 data-en="Family Guides" data-de="Familienguides">Family Guides</h2><p data-en="Zürich family guides are coming soon." data-de="Familienguides für Zürich folgen in Kürze.">Zürich family guides are coming soon.</p></div></section>
+ <section class="panel" id="deals-panel" hidden><nav aria-label="GUGU Zürich sections" class="main-tabs"><div class="weekend-combo-tab"><label class="weekend-main-hit" for="tab-events" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv0"></use></svg></span><span class="tab-text"><span data-en="Weekend" data-de="Wochenend-">Weekend</span><span data-en="Plans" data-de="pläne">Plans</span></span></label><div aria-label="Choose a weekend day" class="weekend-day-split" role="group"><label aria-label="Show Saturday weekend plans" class="weekend-day-choice" data-weekend-day="sat" for="tab-weekend-sat" role="button" tabindex="0" data-en="Saturday" data-de="Samstag">Saturday</label><label aria-label="Show Sunday weekend plans" class="weekend-day-choice" data-weekend-day="sun" for="tab-weekend-sun" role="button" tabindex="0" data-en="Sunday" data-de="Sonntag">Sunday</label></div></div><label class="tall-main-tab" for="tab-guides" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv1"></use></svg></span><span class="tab-text" data-en="Family Guides" data-de="Familienguides">Family Guides</span></label><div class="deals-combo-tab"><label class="deals-main-hit" for="tab-deals" role="button" tabindex="0"><span aria-hidden="true" class="tab-icon"><svg viewBox="0 0 24 24"><use href="#gv2"></use></svg></span><span class="tab-text"><span data-en="Family" data-de="Familien-">Family</span><span data-en="Offers" data-de="angebote">Offers</span></span></label><div aria-label="Choose a deals category" class="deals-subtab-split" role="group"><label aria-label="Open Kids deals" class="deals-subtab-choice" for="tab-deals-kids" role="button" tabindex="0" data-en="Kids" data-de="Kinder">Kids</label><label aria-label="Open Family deals" class="deals-subtab-choice" for="tab-deals-family" role="button" tabindex="0" data-en="Family" data-de="Familie">Family</label></div></div></nav><div id="gugu-shared-offers-status" role="status" data-en="Loading shared offers…" data-de="Gemeinsame Angebote werden geladen…">Loading shared offers…</div>
+<iframe id="gugu-shared-offers-frame" title="Shared GUGU Family Offers" referrerpolicy="same-origin" scrolling="no" hidden></iframe>
+<a id="gugu-shared-offers-fallback" href="https://gugubasel.ch/" target="_blank" rel="noopener noreferrer" data-en="Open Family Offers on GUGU Basel ↗" data-de="Familienangebote auf GUGU Basel öffnen ↗" hidden>Open Family Offers on GUGU Basel ↗</a></section>
 </div>
 <footer class="footer">
  <p data-en="GUGU Zürich · Entire canton of Zürich" data-de="GUGU Zürich · Gesamter Kanton Zürich">GUGU Zürich · Entire canton of Zürich</p>
@@ -790,7 +1728,7 @@ const $=id=>document.getElementById(id);
 const data=JSON.parse($('gugu-zurich-events').textContent);
 const records=new Map(data.map(item=>[item.id,item]));
 let lang='en', view='sat', saved=[];
-const langKey='gugu-site-language', pinKey='gugu-zurich-saved-events-v1';
+const langKey='gugu-site-language', pinKey='gugu-zurich-saved-events-v1', sharedPinKey='gugu-saved-events-v1';
 try{lang=localStorage.getItem(langKey)==='de'?'de':'en';saved=JSON.parse(localStorage.getItem(pinKey)||'[]');if(!Array.isArray(saved))saved=[];saved=saved.filter(x=>x&&typeof x.id==='string'&&typeof x.title==='string'&&typeof x.urls?.[0]==='string'&&x.urls[0].startsWith('https://'));}catch(e){saved=[]}
 const tx=(en,de)=>lang==='de'?de:en;
 const image=$('zurich-header-img');
@@ -798,18 +1736,53 @@ const showHeader=()=>{if(image.naturalWidth>0){$('zurich-picture').hidden=false;
 image.addEventListener('load',showHeader);
 image.addEventListener('error',()=>{$('zurich-picture').hidden=true;$('zurich-header-fallback').hidden=false;});
 if(image.complete)showHeader();
-$('gugu-city-switcher').addEventListener('change',e=>{if(e.target.value==='https://gugubasel.ch/')location.assign(e.target.value)});
-window.addEventListener('pageshow',()=>{$('gugu-city-switcher').value='https://gugubasel.ch/zurich/'});
+const viewRadio={sat:'tab-weekend-sat',sun:'tab-weekend-sun',guides:'tab-guides',kids:'tab-deals-kids',family:'tab-deals-family'};
+const radioView={'tab-events':'sat','tab-weekend-sat':'sat','tab-weekend-sun':'sun','tab-guides':'guides','tab-deals':'kids','tab-deals-kids':'kids','tab-deals-family':'family'};
+const sharedFrame=$('gugu-shared-offers-frame'),sharedStatus=$('gugu-shared-offers-status'),sharedFallback=$('gugu-shared-offers-fallback');
+let sharedLoaded='',sharedTimer=null;
+function loadSharedOffers(){
+ if(!['kids','family'].includes(view))return;
+ const key=view+'|'+lang;
+ if(sharedLoaded===key)return;
+ sharedLoaded=key;
+ clearTimeout(sharedTimer);
+ sharedStatus.hidden=false;sharedFallback.hidden=true;sharedFrame.hidden=true;
+ const u=new URL('https://gugubasel.ch/');u.searchParams.set('guguEmbed','offers');u.searchParams.set('category',view);u.searchParams.set('lang',lang);
+ // Same-origin when deployed. A downloaded file cannot embed the shared root:
+ // expose the actual destination instead of showing an unrelated page.
+ sharedFallback.href=u.href;
+ if(location.origin!=='https://gugubasel.ch'&&location.origin!=='https://www.gugubasel.ch'&&location.protocol==='file:'){
+  sharedStatus.hidden=true;sharedFallback.hidden=false;return;
+ }
+ const path=location.protocol==='file:'?u.href:'/'+u.search;
+ sharedFrame.hidden=false;sharedFrame.style.visibility='hidden';sharedFrame.style.minHeight='0';sharedFrame.style.height='1px';sharedFrame.src=path;
+ sharedTimer=setTimeout(()=>{sharedStatus.hidden=true;sharedFrame.hidden=true;sharedFallback.hidden=false;},15000);
+}
+window.addEventListener('message',event=>{
+ if(event.source!==sharedFrame.contentWindow||event.origin!==location.origin||event.data?.type!=='gugu-offers-size'||event.data.category!==view||event.data.lang!==lang||!['kids','family'].includes(view))return;
+ const h=Number(event.data.height);if(!Number.isFinite(h)||h<140||h>200000)return;
+ clearTimeout(sharedTimer);sharedFrame.style.height=Math.ceil(h)+'px';sharedFrame.style.visibility='visible';sharedFrame.style.minHeight='160px';sharedFrame.hidden=false;sharedStatus.hidden=true;sharedFallback.hidden=true;
+});
+sharedFrame.addEventListener('load',()=>{
+ try{sharedFrame.contentWindow.postMessage({type:'gugu-offers-measure'},location.origin)}catch(e){}
+});
 function setView(next){
- view=next;
+ view=next;$(viewRadio[next]).checked=true;
  $('events-panel').hidden=!['sat','sun'].includes(next);
  $('sat-panel').hidden=next!=='sat';$('sun-panel').hidden=next!=='sun';
  $('guides-panel').hidden=next!=='guides';$('deals-panel').hidden=!['kids','family'].includes(next);
- $('kids-offers').hidden=next!=='kids';$('family-offers').hidden=next!=='family';
- document.querySelectorAll('[data-view][aria-pressed]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.view===view)));
- $('nav-weekend').classList.toggle('is-active',['sat','sun'].includes(next));$('nav-guides').classList.toggle('is-active',next==='guides');$('nav-offers').classList.toggle('is-active',['kids','family'].includes(next));
+ document.querySelectorAll('nav.main-tabs label[for]').forEach(el=>{
+  const id=el.htmlFor,selected=radioView[id]===view;
+  el.classList.toggle('is-selected',selected&&(el.classList.contains('weekend-day-choice')||el.classList.contains('deals-subtab-choice')));
+  el.setAttribute('aria-pressed',String(selected));
+ });
+ if(['kids','family'].includes(next))loadSharedOffers();
 }
-document.querySelectorAll('[data-view]').forEach(el=>el.addEventListener('click',()=>setView(el.dataset.view)));
+Object.keys(radioView).forEach(id=>$(id).addEventListener('change',()=>{if($(id).checked)setView(radioView[id])}));
+document.querySelectorAll('nav.main-tabs label[for]').forEach(label=>{
+ label.addEventListener('click',e=>{e.preventDefault();setView(radioView[label.htmlFor]);});
+ label.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setView(radioView[label.htmlFor]);}});
+});
 function setLanguage(next){
  lang=next;document.documentElement.lang=lang;
  try{localStorage.setItem(langKey,lang)}catch(e){}
@@ -817,7 +1790,7 @@ function setLanguage(next){
  document.querySelectorAll('[data-site-language]').forEach(el=>{let selected=el.dataset.siteLanguage===lang;el.classList.toggle('active',selected);el.setAttribute('aria-pressed',String(selected))});
  $('gugu-filter-type').setAttribute('aria-label',tx('Type','Art'));$('gugu-filter-location').setAttribute('aria-label',tx('Location','Ort'));$('gugu-filter-age').setAttribute('aria-label',tx('Age','Alter'));
  $('saved-events-open').setAttribute('aria-label',tx('Open pinned items','Merkzettel öffnen'));$('saved-events-close').setAttribute('aria-label',tx('Close pinned items','Merkzettel schliessen'));$('back-to-top').setAttribute('aria-label',tx('Back to top','Nach oben'));
- renderPins();
+ renderPins();if(['kids','family'].includes(view))loadSharedOffers();
 }
 document.querySelectorAll('[data-site-language]').forEach(el=>el.addEventListener('click',()=>setLanguage(el.dataset.siteLanguage)));
 const filters=['gugu-filter-type','gugu-filter-location','gugu-filter-age'];
@@ -842,10 +1815,12 @@ function filterEvents(){
 filters.forEach(id=>$(id).addEventListener('change',filterEvents));
 $('filter-reset').addEventListener('click',()=>{filters.forEach(id=>$(id).value='all');filterEvents()});
 function storePins(){try{localStorage.setItem(pinKey,JSON.stringify(saved))}catch(e){}}
+function sharedOfferPins(){try{const items=JSON.parse(localStorage.getItem(sharedPinKey)||'[]');return Array.isArray(items)?items.filter(x=>x&&(x.kind==='offer'||x.date==='Offers')&&typeof x.id==='string'&&typeof x.title==='string'):[]}catch(e){return []}}
 function renderPins(){
- $('saved-events-count').textContent=saved.length;
+ const offers=sharedOfferPins();
+ $('saved-events-count').textContent=saved.length+offers.length;
  document.querySelectorAll('[data-pin]').forEach(button=>{let pinned=saved.some(item=>item.id===button.dataset.pin);button.setAttribute('aria-pressed',String(pinned));button.setAttribute('aria-label',pinned?tx('Remove pin','Pinnadel entfernen'):tx('Pin event','Aktivität merken'));button.title=button.getAttribute('aria-label')});
- $('saved-events-empty').hidden=!!saved.length;
+ $('saved-events-empty').hidden=!!(saved.length+offers.length);
  const list=$('saved-events-list');list.replaceChildren();
  saved.forEach(item=>{
   const li=document.createElement('li');li.className='saved-item';
@@ -853,6 +1828,16 @@ function renderPins(){
   const meta=document.createElement('small');meta.textContent='09.01.2027 · '+(lang==='de'?(item.venue_de||item.venue):(item.venue||''))+' · '+(lang==='de'?(item.time_de||item.time):(item.time||''));
   content.append(link,meta);
   const remove=document.createElement('button');remove.type='button';remove.textContent=tx('Remove','Entfernen');remove.addEventListener('click',()=>{saved=saved.filter(s=>s.id!==item.id);storePins();renderPins()});
+  li.append(content,remove);list.append(li);
+ });
+ offers.forEach(item=>{
+  const li=document.createElement('li');li.className='saved-item';
+  const content=document.createElement('div'),link=document.createElement('a');
+  try{const u=new URL(item.url,location.origin);if(['http:','https:'].includes(u.protocol))link.href=u.href}catch(e){}
+  link.target='_blank';link.rel='noopener noreferrer';link.textContent=item.title+' ↗';
+  const details=document.createElement('small');details.className='shared-offer-detail';details.textContent=tx('Shared offer','Gemeinsames Angebot')+' · '+(item.details||'');
+  content.append(link,details);const remove=document.createElement('button');remove.textContent=tx('Remove','Entfernen');remove.type='button';
+  remove.addEventListener('click',()=>{try{const old=JSON.parse(localStorage.getItem(sharedPinKey)||'[]');if(Array.isArray(old))localStorage.setItem(sharedPinKey,JSON.stringify(old.filter(x=>x.id!==item.id)))}catch(e){}renderPins()});
   li.append(content,remove);list.append(li);
  });
 }
@@ -863,6 +1848,7 @@ document.addEventListener('click',event=>{
  else if(records.has(id))saved.push(records.get(id));
  storePins();renderPins();
 });
+window.addEventListener('storage',event=>{if(event.key===sharedPinKey)renderPins()});
 const dialog=$('saved-events-dialog'),launcher=$('saved-events-open');
 launcher.addEventListener('click',()=>{renderPins();dialog.showModal();launcher.setAttribute('aria-expanded','true')});
 $('saved-events-close').addEventListener('click',()=>dialog.close());
@@ -872,5 +1858,5 @@ $('back-to-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'s
 setLanguage(lang);setView('sat');filterEvents();
 })();
 </script>
-</body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden" xmlns="http://www.w3.org/2000/svg"><defs><g id="gv0"><rect height="16" rx="3" width="18" x="3" y="5"></rect><path d="M8 3v4M16 3v4M3 9.5h18"></path></g><g id="gv1"><path d="M4 5.5h6.5c1.5 0 2.5.6 3.5 1.6 1-1 2-1.6 3.5-1.6H20v13h-2.5c-1.5 0-2.5.5-3.5 1.5-1-1-2-1.5-3.5-1.5H4Z"></path><path d="M12 7v12"></path></g><g id="gv2"><path d="M20.5 11.5 12 20l-8-8 8.5-8.5h6.5v6.5Z"></path><circle cx="15.5" cy="8.5" fill="currentColor" r="1.2" stroke="none"></circle></g></defs></svg></body>
 </html>
