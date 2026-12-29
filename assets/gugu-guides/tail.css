@@ -1,0 +1,305 @@
+#deals-panel .deal-photo,#events-panel .event-photo-cell,#family-deals-panel .deal-photo,#guides-panel .autumn-photo-frame{min-width:0!important;overflow:hidden!important;align-items:center!important;justify-content:center!important}#deals-panel .deal-photo img,#events-panel .event-photo-cell img,#family-deals-panel .deal-photo img,#guides-panel .rainy-venue-photo,#guides-panel .venue-photo,#guides-panel#guides-panel#guides-panel img.autumn-photo{object-fit:contain!important;object-position:center!important;max-width:100%!important;max-height:100%!important;display:block!important}#guides-panel .guide-stack-thumb::after,#guides-panel .guide-stack-thumb::before,#guides-panel .guide-stack-thumb>i,#guides-panel .venue-thumb-stack .stack-face,#guides-panel .venue-thumb-stack::after,#guides-panel .venue-thumb-stack::before{background-size:100% 100%,contain!important;background-position:center!important;background-repeat:no-repeat!important}
+#guides-panel .family-guides .guide-accordion>#classes-activities{order:-3!important}#guides-panel .family-guides .guide-accordion>#rainy-day-ideas{order:-2!important}#guides-panel .family-guides #classes-activities>summary{height:auto!important;min-height:32px!important;max-height:none!important;padding:6px 11px!important}#guides-panel .family-guides #classes-activities>summary>.guide-chapter-title{white-space:normal!important;padding-right:110px!important;line-height:1.1!important}#classes-activities-label{white-space:normal!important}#evergreen-music-group-classes-basel>summary::marker,#music-group-classes-guide summary::marker{content:""}#guides-panel .family-guides #evergreen-music-group-classes-basel>summary{height:42px!important;min-height:42px!important;max-height:42px!important}#guides-panel .family-guides #evergreen-music-group-classes-basel>summary .cafe-title-wrap{padding-right:105px!important}#guides-panel .family-guides #classes-activities span:not(.guide-caret):not(.guide-shines)::before,#guides-panel .family-guides #classes-activities span:not(.guide-caret):not(.guide-shines)::after{content:none!important;display:none!important}#guides-panel .family-guides #music-group-classes-guide summary{height:auto!important;min-height:38px!important;max-height:none!important;padding:6px 9px!important;margin:0!important;list-style:none!important;grid-template-columns:22px minmax(0,1fr) 16px!important}#guides-panel .family-guides #music-group-classes-guide summary span{padding:0!important;white-space:normal!important}#music-group-classes-guide .music-guide-title{font-size:14px;line-height:1.25;margin:0 0 6px;color:#06456e}#guides-panel .family-guides #music-group-classes-guide{padding:5px!important;margin-top:3px!important;background:#f2faff!important}#guides-panel .family-guides #music-group-classes-guide .autumn-category{margin:4px 0!important}#guides-panel .family-guides #music-group-classes-guide .autumn-row{padding-bottom:0!important}#guides-panel .family-guides #music-group-classes-guide .autumn-name-cell{display:block!important;padding:5px 7px 1px!important}#guides-panel .family-guides #music-group-classes-guide .autumn-details-cell{padding:2px 7px 5px!important}#guides-panel .family-guides #music-group-classes-guide .autumn-detail-line{margin:0 0 2px!important;font-size:12px!important;line-height:1.25!important;font-weight:400!important}#guides-panel .family-guides #music-group-classes-guide .autumn-name-link{display:block!important}#guides-panel .family-guides #music-group-classes-guide a::before,#guides-panel .family-guides #music-group-classes-guide a::after{content:none!important;display:none!important}#music-group-classes-guide .autumn-photo-frame{position:relative;text-decoration:none;padding:0!important}#music-group-classes-guide .music-fallback{font-size:36px;color:#0d7ddb;margin:auto;padding:0!important}#music-group-classes-guide [hidden]{display:none!important}#evergreen-music-group-classes-basel>.music-return{border:1px solid #d8ebf4;border-radius:12px;background:#fff;color:#06456e;padding:8px;margin:5px 0;font:inherit;cursor:pointer}@media(max-width:390px){#guides-panel .family-guides #classes-activities>summary>.guide-chapter-title{font-size:15px!important}}
+#events-panel#events-panel .event-photo-link,#events-panel#events-panel .event-photo-stack,#guides-panel#guides-panel .autumn-photo-frame,#deals-panel#deals-panel .deal-photo,#family-deals-panel#family-deals-panel .deal-photo{min-width:0!important;overflow:hidden!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;background-color:#f1f9fd!important}#events-panel#events-panel .stack-front{background-size:100% 100%,contain!important;background-repeat:no-repeat!important;background-position:center!important;overflow:hidden!important}#events-panel#events-panel img.event-real-image,#guides-panel#guides-panel#guides-panel img.autumn-photo,#guides-panel#guides-panel img.rainy-venue-photo,#guides-panel#guides-panel img.venue-photo,#deals-panel#deals-panel .deal-photo img,#family-deals-panel#family-deals-panel .deal-photo img{width:100%!important;height:100%!important;min-height:0!important;min-width:0!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;display:block!important}#guides-panel#guides-panel#guides-panel .autumn-name-link{max-width:100%!important;min-width:0!important;box-sizing:border-box!important;overflow-wrap:anywhere!important;flex-wrap:wrap!important}#guides-panel#guides-panel#guides-panel .autumn-name-link>span{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important}#guides-panel#guides-panel#guides-panel #music-group-classes-guide .autumn-entry-index{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 23px!important;width:23px!important;min-width:23px!important;max-width:23px!important;height:23px!important;min-height:23px!important;max-height:23px!important;aspect-ratio:1!important;border-radius:50%!important;padding:0!important;font-size:12px!important;line-height:1!important;box-sizing:border-box!important}#guides-panel#guides-panel #music-group-classes-guide .autumn-name-cell{grid-column:2!important;grid-row:1!important;min-width:0!important}#guides-panel#guides-panel #music-group-classes-guide .autumn-details-cell{grid-column:2!important;grid-row:2!important;min-width:0!important}#guides-panel#guides-panel #music-group-classes-guide .autumn-photo-cell{grid-column:1!important;grid-row:1/span 2!important;min-width:0!important}#guides-panel#guides-panel #music-group-classes-guide .autumn-photo-frame{position:relative!important;width:100%!important;display:flex!important;height:100%!important;min-height:86px!important}#music-group-classes-guide [hidden],#guides-panel#guides-panel#guides-panel #music-group-classes-guide img[hidden]{display:none!important}
+#guides-panel#guides-panel #music-group-classes-guide .autumn-row{padding-bottom:32px!important}
+#page-scroll-track{position:fixed!important;right:0!important;top:0!important;bottom:0!important;width:22px!important;z-index:1000!important;background:linear-gradient(to right,transparent 0 3px,rgba(180,217,237,.48) 3px 100%)!important;touch-action:none!important;user-select:none!important}#page-scroll-thumb{position:absolute!important;left:4px!important;right:auto!important;width:14px!important;min-height:80px!important;border-radius:8px!important;background:#258aca!important;border:2px solid rgba(255,255,255,.82)!important;box-shadow:0 0 0 1px rgba(5,80,126,.24),0 2px 6px rgba(5,80,126,.17)!important;touch-action:none!important;cursor:grab!important}#page-scroll-track:active #page-scroll-thumb{background:#09699f!important;cursor:grabbing!important}.gugu-section-end-nav{display:flex;justify-content:center;padding:18px 8px 22px;clear:both}.gugu-section-top-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid #bbdeed;border-radius:999px;background:#fff;color:#0b5684;text-decoration:none;font:800 13px/1.2 'Avenir Next',Arial,sans-serif;padding:0;width:48px;height:48px;min-height:48px;font-size:27px;box-shadow:0 3px 10px rgba(8,59,89,.09)}.gugu-section-top-link:focus-visible{outline:3px solid #0d7ddb;outline-offset:3px}@media(max-width:430px){.gugu-section-end-nav{padding-right:15px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+#gugu-consent[hidden]{display:none!important}
+#gugu-consent{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));left:14px;right:14px;max-width:380px;margin:auto;z-index:2147483647;background:#fff;color:#083b59;border:1px solid #c7e6f5;border-radius:20px;padding:16px;box-shadow:0 12px 36px rgba(7,59,82,.18);font:14px/1.4 "Arial Rounded MT Bold","Avenir Next Rounded",system-ui,sans-serif;text-align:center}
+#gugu-consent .consent-message{margin:0 0 14px;font-weight:700}
+#gugu-consent .consent-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0}
+#gugu-consent button{font:inherit;font-weight:800;cursor:pointer;border-radius:12px;padding:11px 8px;min-height:43px}
+#gugu-consent-reject{border:1px solid #badfec;background:#eaf8ff;color:#083b59}
+#gugu-consent-accept{border:1px solid #086fc8;background:#0d7ddb;color:#fff}
+#gugu-consent button:focus-visible,.gugu-privacy-settings:focus-visible{outline:3px solid #ffcf36;outline-offset:3px}
+#gugu-consent-close{margin:10px auto 0;border:0!important;background:transparent!important;color:#587b91!important;padding:4px 10px!important;min-height:0!important;font-size:12px!important}
+#gugu-consent-close[hidden]{display:none!important}
+
+
+.gugu-header-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;background:linear-gradient(130deg,#d4f3ff,#e9faff 55%,#dff7f1);color:#0a4163;font-weight:900;text-align:center;pointer-events:none}
+.gugu-header-fallback strong{font-size:clamp(24px,4vw,54px);letter-spacing:.04em}.gugu-header-fallback span{font-size:clamp(12px,1.3vw,20px)}
+.gugu-event-image-fallback{display:flex!important;align-items:center;justify-content:center;width:100%;height:100%;min-height:90px;background:linear-gradient(145deg,#e1f5fc,#c2e7f7);font-size:38px}
+
+
+/* Match the Hands-on Fun category row blue on both days. */
+#sat-panel .gugu-day-weather,#sun-panel .gugu-day-weather{
+display:inline-flex!important;align-items:center!important;justify-content:center!important;
+gap:5px!important;background:linear-gradient(90deg,#d9f2fc,#b8e6f7)!important;color:#0a4163!important;
+border-radius:999px!important;padding:5px 9px!important;min-height:35px!important;
+max-width:100%!important;box-shadow:none!important;white-space:nowrap!important;
+}
+#sat-panel .gugu-day-weather .weather-chance,#sun-panel .gugu-day-weather .weather-chance{color:#0a679a!important;}
+@media(max-width:390px){#sat-panel .gugu-day-weather,#sun-panel .gugu-day-weather{padding:4px 6px!important;gap:3px!important;min-height:32px!important;}}
+
+
+/* Weekend section headers: deep blue glossy gradient on desktop and mobile. */
+html body #page-content #events-panel #sat-panel .event-category,
+html body #page-content #events-panel #sun-panel .event-category {
+background:linear-gradient(115deg,#064a98 0%,#0869c8 48%,#073e84 100%)!important;
+color:#fff!important;
+border-color:#0753a5!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 8px rgba(4,57,116,.15)!important;
+}
+html body #page-content #events-panel #sat-panel .event-category *,
+html body #page-content #events-panel #sun-panel .event-category * {color:#fff!important;}
+/* Weather data remains in place, but without a colored pill. */
+html body #page-content #sat-panel .gugu-day-weather,
+html body #page-content #sun-panel .gugu-day-weather {
+background:transparent!important;background-image:none!important;
+border:0!important;box-shadow:none!important;
+border-radius:0!important;
+}
+/* Consistent event-title blue at every viewport width. */
+html body #page-content #events-panel #sat-panel .event-name,
+html body #page-content #events-panel #sat-panel .event-name a,
+html body #page-content #events-panel #sun-panel .event-name,
+html body #page-content #events-panel #sun-panel .event-name a {
+color:#0754a6!important;
+}
+
+
+/* The same deep-blue gradient used by Weekend Plans category headings. */
+html body #page-content .family-category-head,
+html body #page-content .category-head,
+html body #page-content .gugu-kids-category-heading,
+html body #page-content .family-level2-title,
+html body #page-content .guide-list-category,
+html body #page-content .guide-library .guide-list-category,
+html body #page-content .rainy-category-label {
+background:linear-gradient(115deg,#064a98 0%,#0869c8 48%,#073e84 100%)!important;
+color:#fff!important;
+border-color:#0753a5!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 8px rgba(4,57,116,.15)!important;
+}
+html body #page-content .family-category-head *,
+html body #page-content .category-head *,
+html body #page-content .gugu-kids-category-heading *,
+html body #page-content .family-level2-title *,
+html body #page-content .guide-list-category *,
+html body #page-content .rainy-category-label * {color:#fff!important;}
+/* Offer dates and deal counts align with the content edges, without a date container. */
+html body #page-content #deals-panel .week-top,
+html body #page-content #family-deals-panel .week-top {
+display:flex!important;align-items:center!important;justify-content:space-between!important;
+width:100%!important;gap:12px!important;padding:0!important;margin:0!important;
+background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;
+}
+html body #page-content #deals-panel .week-top > div:first-child,
+html body #page-content #family-deals-panel .week-top > div:first-child {flex:1 1 auto!important;min-width:0!important;text-align:left!important;margin:0!important;}
+html body #page-content #deals-panel .week-date,
+html body #page-content #family-deals-panel .week-date {
+position:static!important;display:block!important;text-align:left!important;
+margin:0!important;padding:0!important;background:transparent!important;background-image:none!important;
+border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+html body #page-content #deals-panel .deal-count,
+html body #page-content #family-deals-panel .deal-count {
+position:static!important;inset:auto!important;flex:0 0 auto!important;
+margin:0 0 0 auto!important;align-self:center!important;
+}
+
+
+/* 21 Nov: consistent desktop gutters, three-column offers/guides, and guide hierarchy. */
+:root{--gugu-category-gradient:linear-gradient(115deg,#064a98 0%,#0869c8 48%,#073e84 100%)}
+/* Only the six top-level guide chapters carry the deep-blue gradient. */
+html body #page-content #guides-panel .guide-accordion > .guide-chapter > summary{
+background:var(--gugu-category-gradient)!important;background-image:var(--gugu-category-gradient)!important;
+color:#fff!important;border:1px solid #0753a5!important;border-radius:15px!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 8px rgba(4,57,116,.15)!important;
+}
+html body #page-content #guides-panel .guide-accordion > .guide-chapter > summary *{color:#fff!important;}
+/* Nested topics are plain, without colored background pills. */
+html body #page-content #guides-panel .family-level2-title,
+html body #page-content #guides-panel .rainy-category-label,
+html body #page-content #guides-panel .guide-subchapter > summary,
+html body #page-content #guides-panel .guide-subchapter-summary,
+html body #page-content #guides-panel .family-level2-summary,
+html body #page-content #guides-panel .guide-subitems-links > a,
+html body #page-content #guides-panel .guide-link-label{
+background:transparent!important;background-image:none!important;
+border-color:transparent!important;box-shadow:none!important;
+color:#083b59!important;
+}
+html body #page-content #guides-panel .guide-subchapter > summary *,
+html body #page-content #guides-panel .family-level2-summary *,
+html body #page-content #guides-panel .guide-subitems-links > a *{color:#083b59!important;background:transparent!important;background-image:none!important;}
+@media screen and (min-width:1200px){
+/* Three times the roughly 20px gutters shown at the marked X positions. */
+html body #page-content #events-panel,
+html body #page-content #guides-panel,
+html body #page-content #deals-panel{padding-left:60px!important;padding-right:60px!important;box-sizing:border-box!important;}
+html body #page-content > .site-footer{padding-left:60px!important;padding-right:60px!important;box-sizing:border-box!important;}
+/* Equal-width top-level guide categories, three per row. */
+html body #page-content #guides-panel .family-guides .guide-accordion{
+display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;align-items:start!important;
+}
+html body #page-content #guides-panel .guide-accordion > .guide-chapter{min-width:0!important;width:100%!important;max-width:none!important;}
+/* Exactly three product cards in each row for Kids and Family Offers. */
+html body #page-content #deals-panel #kids-deals-content .deal-list,
+html body #page-content #deals-panel #family-deals-content .deal-list{
+display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;
+}
+html body #page-content #deals-panel #kids-deals-content .deal-list > .deal-card,
+html body #page-content #deals-panel #family-deals-content .deal-list > .deal-card{
+width:100%!important;min-width:0!important;max-width:none!important;margin:0!important;
+}
+}
+
+
+/* Final: six guide chapter headings match the dark blue HANDS-ON FUN gradient. */
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary {
+background:linear-gradient(115deg,#064a98 0%,#0869c8 48%,#073e84 100%)!important;
+background-image:linear-gradient(115deg,#064a98 0%,#0869c8 48%,#073e84 100%)!important;
+color:#fff!important;border:1px solid #0753a5!important;border-radius:15px!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 8px rgba(4,57,116,.15)!important;
+}
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary .guide-chapter-title,
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary .guide-chapter-title * {color:white!important;}
+/* Nested topic counters must stay in the same white summary row, before the caret. */
+html body #page-content #guides-panel details.guide-subchapter > summary,
+html body #page-content #guides-panel details.autumn-category > summary {
+display:flex!important;align-items:center!important;gap:7px!important;
+position:relative!important;grid-template-columns:none!important;
+background:#fff!important;background-image:none!important;
+}
+html body #page-content #guides-panel details.guide-subchapter > summary > .plan-count-pill,
+html body #page-content #guides-panel details.autumn-category > summary > .plan-count-pill {
+position:static!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+transform:none!important;float:none!important;order:90!important;
+display:inline-flex!important;align-items:center!important;justify-content:center!important;
+flex:0 0 auto!important;margin:0 16px 0 auto!important;
+background:linear-gradient(180deg,#fff5a4 0%,#ffdf56 42%,#eab800 100%)!important;
+background-image:linear-gradient(180deg,#fff5a4 0%,#ffdf56 42%,#eab800 100%)!important;
+border-radius:999px!important;color:#664b00!important;
+box-shadow:0 2px 7px rgba(83,69,0,.17)!important;
+z-index:1!important;
+}
+html body #page-content #guides-panel details.guide-subchapter > summary > .plan-count-pill *,
+html body #page-content #guides-panel details.autumn-category > summary > .plan-count-pill * {color:#664b00!important;}
+/* Keep heading text and dropdown arrow on their existing sides. */
+html body #page-content #guides-panel details.guide-subchapter > summary > .brunch-title-wrap,
+html body #page-content #guides-panel details.guide-subchapter > summary > .guide-link-label,
+html body #page-content #guides-panel details.autumn-category > summary > .rainy-category-label {
+min-width:0!important;flex:1 1 auto!important;
+}
+@media(min-width:1200px){
+html body #page-content #guides-panel .family-guides .guide-accordion{
+display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+}
+}
+
+
+/* Match the header's vivid blue: main chapters only, never nested guide topics. */
+:root{--gugu-header-chapter-blue:linear-gradient(105deg,#0875c7 0%,#0a91e8 52%,#0875c7 100%)}
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary,
+html body #page-content #deals-panel #kids-deals-content .gugu-kids-category-heading,
+html body #page-content #deals-panel #kids-deals-content .category-head,
+html body #page-content #deals-panel #family-deals-content .family-category-head,
+html body #page-content #deals-panel #family-deals-content .category-head,
+html body #page-content #family-deals-panel .family-category-head,
+html body #page-content #family-deals-panel .category-head {
+background:var(--gugu-header-chapter-blue)!important;
+background-image:var(--gugu-header-chapter-blue)!important;
+color:#fff!important;
+border-color:#0875c7!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 8px rgba(4,87,153,.15)!important;
+}
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary *,
+html body #page-content #deals-panel #kids-deals-content .gugu-kids-category-heading *,
+html body #page-content #deals-panel #kids-deals-content .category-head *,
+html body #page-content #deals-panel #family-deals-content .family-category-head *,
+html body #page-content #deals-panel #family-deals-content .category-head *,
+html body #page-content #family-deals-panel .family-category-head *,
+html body #page-content #family-deals-panel .category-head * {color:#fff!important;}
+/* Subchapters and their accordion rows keep their existing neutral styling. */
+
+
+/* Brand-blue ribbon shared by top-level chapter headings across all sections. */
+:root { --gugu-unified-ribbon:linear-gradient(105deg,#0875C7 0%,#0A91E8 52%,#0875C7 100%); }
+html body #page-content #events-panel #sat-panel .event-group > .event-category,
+html body #page-content #events-panel #sun-panel .event-group > .event-category,
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary,
+html body #page-content #deals-panel #kids-deals-content > .category-head,
+html body #page-content #deals-panel #kids-deals-content > .gugu-kids-category-heading,
+html body #page-content #deals-panel #family-deals-content > .category-head,
+html body #page-content #deals-panel #family-deals-content > .family-category-head,
+html body #page-content #family-deals-panel > .category-head,
+html body #page-content #family-deals-panel > .family-category-head {
+background:var(--gugu-unified-ribbon)!important;
+background-image:var(--gugu-unified-ribbon)!important;
+color:#fff!important;
+border-color:#0875C7!important;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 3px 8px rgba(4,87,153,.15)!important;
+}
+html body #page-content #events-panel #sat-panel .event-group > .event-category *,
+html body #page-content #events-panel #sun-panel .event-group > .event-category *,
+html body #page-content #guides-panel .guide-accordion > details.guide-chapter > summary *,
+html body #page-content #deals-panel #kids-deals-content > .category-head *,
+html body #page-content #deals-panel #family-deals-content > .category-head *,
+html body #page-content #family-deals-panel > .category-head * {color:#fff!important;}
+/* Selected day and offer subsection: same thin underline in every top-level panel. */
+html body #page-content .panels nav.main-tabs .weekend-day-choice,
+html body #page-content .panels nav.main-tabs .deals-subtab-choice {
+text-decoration-thickness:1px!important;
+text-underline-offset:4px!important;
+}
+html body #tab-weekend-sat:checked ~ .panels nav.main-tabs .weekend-day-choice[for="tab-weekend-sat"],
+html body #tab-weekend-sun:checked ~ .panels nav.main-tabs .weekend-day-choice[for="tab-weekend-sun"],
+html body #tab-deals-kids:checked ~ .panels nav.main-tabs .deals-subtab-choice[for="tab-deals-kids"],
+html body #tab-deals-family:checked ~ .panels nav.main-tabs .deals-subtab-choice[for="tab-deals-family"] {
+text-decoration-line:underline!important;
+text-decoration-style:solid!important;
+text-decoration-thickness:1px!important;
+text-underline-offset:4px!important;
+}
+
+
+#events-panel [hidden],#guides-panel [hidden],#deals-panel [hidden]{display:none!important}
+html body #page-content #events-panel #sat-panel .event-row.gugu-filter-hidden,
+html body #page-content #events-panel #sun-panel .event-row.gugu-filter-hidden,
+html body #page-content #events-panel #sat-panel .event-group.gugu-filter-hidden,
+html body #page-content #events-panel #sun-panel .event-group.gugu-filter-hidden,
+html body #page-content #events-panel #sat-panel.gugu-filter-hidden,
+html body #page-content #events-panel #sun-panel.gugu-filter-hidden,
+html body #page-content #guides-panel .family-guides .autumn-row[hidden],
+html body #page-content #guides-panel .family-guides #herbstmesse-2026-guide .autumn-row[hidden],
+html body #page-content #guides-panel .family-guides .venue-card[hidden],
+html body #page-content #guides-panel .family-guides .guide-chapter[hidden],
+html body #page-content #guides-panel .family-guides details[hidden],
+html body #page-content #deals-panel #kids-deals-content .deal-card[hidden],
+html body #page-content #deals-panel #family-deals-content .deal-card[hidden],
+html body #page-content #deals-panel #kids-deals-content .deal-list[hidden],
+html body #page-content #deals-panel #family-deals-content .deal-list[hidden],
+html body #page-content #deals-panel #kids-deals-content [hidden],
+html body #page-content #deals-panel #family-deals-content [hidden]{display:none!important}
+
+
+/* Display labels consistently in Proper Case, never all caps. */
+#events-panel .gugu-filter-pill select,
+#guides-panel .gugu-filter-pill select,
+#deals-panel .gugu-filter-pill select,
+#events-panel .gugu-filter-pill select option,
+#guides-panel .gugu-filter-pill select option,
+#deals-panel .gugu-filter-pill select option {text-transform:none!important;font-variant:normal!important;}
+#deals-panel .gugu-offers-filters .gugu-filter-row{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important}
+@media(max-width:430px){
+#deals-panel .gugu-offers-filters .gugu-filter-icon{display:none!important}
+#deals-panel .gugu-offers-filters .gugu-filter-pill{min-width:0!important;padding:0 3px!important;gap:0!important}
+#deals-panel .gugu-offers-filters .gugu-filter-pill select{max-width:100%!important;font-size:12px!important}
+}
+@media(max-width:600px){
+#deals-panel .gugu-offers-filters .gugu-filter-row{display:flex!important;flex-wrap:nowrap!important;gap:4px!important;width:100%!important}
+#deals-panel .gugu-offers-filters .gugu-filter-pill{flex:1 1 0!important;min-width:0!important;overflow:hidden}
+}
+
+
+/* Shared offers is rendered from this canonical Basel document only. */
+html.gugu-offers-embed,html.gugu-offers-embed body{margin:0!important;padding:0!important;min-height:0!important;background:transparent!important;overflow:hidden!important}
+html.gugu-offers-embed body .app#page-content{width:100%!important;max-width:none!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+html.gugu-offers-embed #page-content>div:first-child,html.gugu-offers-embed #gugu-city-switcher-row,html.gugu-offers-embed #page-content>.site-footer,html.gugu-offers-embed #page-content>.panels>.panel:not(#deals-panel),html.gugu-offers-embed #deals-panel>nav.main-tabs,html.gugu-offers-embed #page-content #page-scroll-track,html.gugu-offers-embed #back-to-top,html.gugu-offers-embed #gugu-consent,html.gugu-offers-embed #saved-events-open,html.gugu-offers-embed #deals-panel>.family-offers-footer-art{display:none!important}
+html.gugu-offers-embed body #page-content .panels{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;padding:0!important;margin:0!important;background:none!important}
+html.gugu-offers-embed body #page-content .panels>#deals-panel{display:block!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0!important;background:none!important}
+html.gugu-offers-embed[data-gugu-offers=kids] #page-content .panels>#deals-panel>#kids-deals-content,html.gugu-offers-embed[data-gugu-offers=family] #page-content .panels>#deals-panel>#family-deals-content{display:block!important}
+html.gugu-offers-embed[data-gugu-offers=family] #page-content .panels>#deals-panel>#kids-deals-content,html.gugu-offers-embed[data-gugu-offers=kids] #page-content .panels>#deals-panel>#family-deals-content{display:none!important}
+
+#back-to-top{position:fixed;z-index:4;right:max(12px,calc((100vw - 1150px)/2 + 12px));bottom:max(14px,env(safe-area-inset-bottom));width:42px;height:42px;border:1px solid #c3e1ee;background:#fff;border-radius:50%;box-shadow:0 3px 12px #083b5926;font:900 21px Arial;color:var(--ink)}#back-to-top{z-index:1001;right:max(30px,env(safe-area-inset-right))}#back-to-top[hidden]{display:none!important}
