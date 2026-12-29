@@ -69,8 +69,11 @@ files[dir+n.slug+'/index.html']=page
 files['sitemap.xml']=oldMap.replace('</urlset>',nodes.map(n=>`  <url><loc>${base}${dir}${n.slug}/</loc></url>`).join('\n')+'\n</urlset>');
 return files
 }
-let html=fs.readFileSync('index.html','utf8');
-let map=fs.readFileSync('sitemap.xml','utf8').replace(/^\s*<url><loc>https:\/\/gugubasel\.ch\/family-guides\/[^<]*<\/loc><\/url>\s*$/gm,'').replace(/\n+<\/urlset>/,'\n</urlset>');
+let html=fs.readFileSync('index.html','utf8').replace(/<script id="guide-url-language">[\s\S]*?<\/script>/,'');
+let map=fs.readFileSync('sitemap.xml','utf8').replace(/^\s*<url><loc>https:\/\/gugubasel\.ch\/(?:family-guides|familienratgeber)\/[^<]*<\/loc><\/url>\s*$/gm,'').replace(/\n+<\/urlset>/,'\n</urlset>');
 html=html.replace(/<a class="gg-route" [^>]*>([^<]*)<\/a>/g,'$1').replace(/<style>\.gg-route\{[\s\S]*?<\/style>/,'').replace(/<script>function openGuguSection\(\)[\s\S]*?<\/script>/,'');
 const output=build(html,map);
 for(const [p,c] of Object.entries(output)){fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,c)}
+
+
+require('node:child_process').execFileSync('python3',['scripts/localize-guides.py'],{stdio:'inherit'});
