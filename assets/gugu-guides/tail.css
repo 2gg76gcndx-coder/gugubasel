@@ -303,3 +303,17 @@ html.gugu-offers-embed[data-gugu-offers=kids] #page-content .panels>#deals-panel
 html.gugu-offers-embed[data-gugu-offers=family] #page-content .panels>#deals-panel>#kids-deals-content,html.gugu-offers-embed[data-gugu-offers=kids] #page-content .panels>#deals-panel>#family-deals-content{display:none!important}
 
 #back-to-top{position:fixed;z-index:4;right:max(12px,calc((100vw - 1150px)/2 + 12px));bottom:max(14px,env(safe-area-inset-bottom));width:42px;height:42px;border:1px solid #c3e1ee;background:#fff;border-radius:50%;box-shadow:0 3px 12px #083b5926;font:900 21px Arial;color:var(--ink)}#back-to-top{z-index:1001;right:max(30px,env(safe-area-inset-right))}#back-to-top[hidden]{display:none!important}
+/* Guide route icons are not full-size menu rows. Keep the nested anchors inside their own icon/text cells. */
+html body #page-content #guides-panel .family-guides summary a.gg-route{
+display:inline-flex!important;align-items:center!important;justify-content:center!important;position:static!important;inset:auto!important;
+width:auto!important;min-width:0!important;max-width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+grid-template-columns:none!important;gap:0!important;flex:0 1 auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;
+background:none!important;background-image:none!important;box-shadow:none!important;transform:none!important;float:none!important;
+font:inherit!important;letter-spacing:inherit!important;color:inherit!important;text-decoration:none!important;line-height:inherit!important;vertical-align:middle!important;
+}
+html body #page-content #guides-panel .family-guides summary a.gg-route::before,
+html body #page-content #guides-panel .family-guides summary a.gg-route::after{content:none!important;display:none!important}
+html body #page-content #guides-panel .family-guides summary a.gg-route:focus-visible{outline:2px solid currentColor!important;outline-offset:2px!important}
+html body #page-content #guides-panel .family-guides summary :is(.guide-sub-emoji,.guide-chapter-emoji,.autumn-category-icon,.guide-detail-icon)>a.gg-route{
+width:auto!important;max-width:100%!important;white-space:nowrap!important;line-height:1!important
+}
