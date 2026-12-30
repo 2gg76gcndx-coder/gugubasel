@@ -2907,3 +2907,6 @@ html body #page-content #sun-panel .event-row:has(.event-extra-link) .event-phot
 #gugu-city-switcher-row .gugu-canton-flags{display:inline-flex!important;align-items:center!important;gap:3px!important;flex:none!important;}
 #gugu-city-switcher-row .gugu-canton-flag{display:block!important;box-sizing:border-box!important;width:19px!important;height:19px!important;min-width:19px!important;object-fit:contain!important;background:white!important;border:1px solid #c4d9e4!important;border-radius:4px!important;}
 @media(max-width:320px){#gugu-city-switcher-row>.gugu-city-button{gap:4px!important;font-size:13px!important;width:124px!important;padding:5px!important}#gugu-city-switcher-row .gugu-canton-flag{width:17px!important;height:17px!important;min-width:17px!important}}
+
+/* Remove the Family Guides slogan on all dedicated guide routes. */
+html body #page-content .family-guides .guides-heading.guides-heading-slogan{display:none!important}
