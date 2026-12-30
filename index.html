@@ -3683,74 +3683,160 @@ const guideRoot=byId('guides-panel'), offersRoot=byId('deals-panel');
 const gc=byId('gugu-guides-category'),gt=byId('gugu-guides-type'),gs=byId('gugu-guides-subtype'),ga=byId('gugu-guides-age');
 const oc=byId('gugu-offers-category'),op=byId('gugu-offers-price'),od=byId('gugu-offers-discount'),oa=byId('gugu-offers-age');
 const proper=s=>s.replace(/\s+(?:\(?\d+\)?|\[\d+\])\s*$/,'').replace(/^[^\p{L}\p{N}]+/u,'').trim().toLocaleLowerCase('en').replace(/(^|[\s/&–—-])([a-zà-ž])/g,(m,a,b)=>a+b.toLocaleUpperCase('en')).replace(/\bChf\b/g,'CHF');
-const guideTypeLabel=el=>{let t=(el?.textContent||'').replace(/\s+/g,' ').trim();t=t.replace(/(?:\s|\u00a0)*(?:\(\s*\d+\s*\)|\[\s*\d+\s*\]|\d+)(?:\s*(?:items?|places?|results?))?\s*$/i,'').replace(/^[^\p{L}\p{N}]+/u,'').trim();t=t.replace(/\bBasel\b/gi,'BS');t=proper(t);if([...t].length>18){t=t.replace(/\bAnd\b/g,'&').replace(/\bPhotographers\b/g,'Photos').replace(/\bActivities\b/g,'Acts').replace(/\bAttractions\b/g,'Attract.');if([...t].length>18){let out='';for(let word of t.split(' ')){if([...((out?out+' ':'')+word)].length>18)break;out+=(out?' ':'')+word}t=out||[...t].slice(0,18).join('')}}return t};
 const label=el=>proper((el?.textContent||'').replace(/\s+/g,' '));
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function options(select,values){let old=select.value;select.length=1;let seen=new Set();values.forEach(v=>{v=proper(v);if(!v||seen.has(norm(v)))return;seen.add(norm(v));select.add(new Option(v,norm(v)))});select.value=[...select.options].some(o=>o.value===old)?old:'all'}
+// Family Guide hierarchy is derived from actual heading elements, never badges,
+// icon text or translated/truncated labels. Every item belongs to its true branch.
 const guideChapters=[...guideRoot.querySelectorAll('.guide-accordion > .guide-chapter')];
-const chapterTitle=chapter=>label(chapter.querySelector(':scope > summary'));
-// Every guide entry inherits its actual chapter, second-level section, and (if
-// present) third-level heading. Rainy Day uses its category as the Type level.
-const guideItems=[...guideRoot.querySelectorAll('.autumn-row, .venue-card, .baking-recipe')].map(el=>{
+const guideGroupSelector='details.guide-subchapter, details.family-level2, details.autumn-category, .law-chapter';
+const cleanHeading=s=>(s||'').replace(/\s+/g,' ').trim();
+const translationAttrs=['de','hobbyDe','hairDe','sportsDe','xmasDe','level2De','classesDe'];
+const labelFrom=(node,englishOverride)=>{
+ if(!node)return null;
+ const en=cleanHeading(englishOverride||node.dataset.en||node.dataset.xmasEn||node.textContent);
+ if(!en)return null;
+ return {node,en,key:norm(en),de:translationAttrs.map(a=>node.dataset[a]).find(Boolean)};
+};
+function headingNode(group){
+ if(!group)return null;
+ const summary=group.querySelector(':scope > summary');
+ if(!summary)return null;
+ const preferred=summary.querySelector('[data-evergreen-option],.guide-chapter-title,.guide-link-label,.family-level2-title,.sports-branch-label,.cafe-title-wrap,.brunch-title-wrap');
+ if(preferred)return preferred;
+ return [...summary.children].reverse().find(el=>!el.matches('.plan-count-pill,.guide-shines,.guide-caret,[aria-hidden="true"]')&&/\p{L}/u.test(el.textContent))||summary;
+}
+const groupLabels=new Map();
+function groupLabel(group){if(!group)return null;if(!groupLabels.has(group))groupLabels.set(group,labelFrom(headingNode(group)));return groupLabels.get(group)}
+guideChapters.forEach(groupLabel);
+const lawLabels=new Map();
+guideRoot.querySelectorAll('.law-chapter').forEach(group=>{
+ const heading=group.querySelector('h2');
+ const node=heading?.querySelector('span:last-child')||heading;
+ const key=(heading?.id||'').replace(/-inline-(en|de)$/,'');
+ const lang=group.closest('[lang]')?.lang||'en';
+ if(!key||!node)return;
+ if(!lawLabels.has(key))lawLabels.set(key,{});
+ lawLabels.get(key)[lang]=node;
+});
+const lawLabelsByGroup=new Map();
+for(const pair of lawLabels.values()){
+ if(!pair.en)continue;
+ const desc=labelFrom(pair.en);
+ if(pair.de)desc.de=cleanHeading(pair.de.textContent);
+ for(const node of Object.values(pair))lawLabelsByGroup.set(node.closest('.law-chapter'),desc);
+}
+const guideItems=[...guideRoot.querySelectorAll('.autumn-row,.venue-card,.baking-recipe,.law-card,[data-guide-filter-item]')].map(el=>{
  const chapter=el.closest('.guide-chapter');
  const subchapter=el.closest('details.guide-subchapter, details.family-level2');
  const deepGroup=el.closest('details.autumn-category');
- const typeNode=subchapter||(chapter?.id==='rainy-day-ideas'?deepGroup:null);
+ const typeNode=subchapter||deepGroup;
  const subtypeNode=deepGroup!==typeNode?deepGroup:null;
- const title=node=>node?.querySelector(':scope > summary [data-evergreen-option]')?.dataset.en||legacyTitle(node);
- const legacyTitle=node=>node?.id==='evergreen-kids-hobbies'?label(node.querySelector('.family-level2-title > span')):node?label(node.querySelector(':scope > summary')):'';
- return {el,chapter,cat:chapter?chapterTitle(chapter):'',type:el.matches('.baking-recipe')?label(typeNode.querySelector('.family-level2-title')):title(typeNode),subtype:el.matches('.baking-recipe')?el.querySelector('h3 span').textContent.trim():title(subtypeNode),ageText:(()=>{
-  const details=[...el.querySelectorAll('.autumn-detail-line,.gugu-ball-detail,.venue-detail,.sports-detail')];
-  const labelled=details.filter(n=>n.dataset.detailKind==='age'||/\b(?:age|ages|alter|recommended age|published age rating)\s*:/i.test(n.textContent));
-  const contextual=labelled.length?labelled:details.filter(n=>/\b\d{1,2}\s*(?:[–-]\s*\d{1,2}|\+)\s*(?:years?|yrs?|months?|monate?n?|y\b)|\b(?:babies|baby|infants?|toddlers?|children|kids|teenagers?|preschoolers?)\b/i.test(n.textContent)&&!/(?:price|fee|chf|date)\s*:/i.test(n.textContent));
-  return contextual.map(n=>n.textContent.trim()).join(' | ')||el.querySelector('.autumn-name-link,.gugu-ball-title,.venue-title')?.textContent.trim()||'';
- })()};
-});
-// Keep the full heading as the option value even when the narrow pill shortens
-// its visible label. Otherwise different headings can collide after truncation.
+ const law=el.matches('.law-card');
+ const recipe=el.matches('.baking-recipe');
+ const recipeTitle=recipe?labelFrom(el.querySelector('h3 span:last-child')||el.querySelector('h3')):null;
+ const subtype=law?lawLabelsByGroup.get(el.closest('.law-chapter')):recipe?recipeTitle:groupLabel(subtypeNode);
+ const details=[...el.querySelectorAll('.autumn-detail-line,.gugu-ball-detail,.venue-detail,.sports-detail')];
+ const labelled=details.filter(n=>n.dataset.detailKind==='age'||/^[👶👧]/u.test(n.textContent.trim())||/\b(?:ages?|aged|alter|recommended age|published age rating)\s*(?::|\d)/i.test(n.textContent)&&!/(?:price|fee|chf|date|💰)/i.test(n.textContent));
+ const timedAge=details.filter(n=>!/^(?:💰|📅)/u.test(n.textContent.trim())&&/\b\d{1,2}(?:½)?\s*(?:[–—-]\s*\d{1,2}(?:½)?|\+)?\s*(?:years?|yrs?|months?|monate?n?|y\b)/i.test(n.textContent));
+ const contextual=labelled.length?labelled:timedAge.length?timedAge:details.filter(n=>/\b\d{1,2}\s*(?:[–-]\s*\d{1,2}|\+)\s*(?:years?|yrs?|months?|monate?n?|y\b)|\b(?:babies|baby|infants?|toddlers?|children|kids|teenagers?|preschoolers?)\b/i.test(n.textContent)&&!/(?:price|fee|chf|date)\s*:/i.test(n.textContent));
+ return {el,chapter,cat:groupLabel(chapter),type:groupLabel(typeNode),subtype,law,ageText:contextual.map(n=>n.textContent.trim()).join(' | ')||el.querySelector('.autumn-name-link,.gugu-ball-title,.venue-title')?.textContent.trim()||''};
+}).filter(x=>x.chapter&&x.cat);
+const filterMatches=(select,desc)=>select.value==='all'||desc?.key===select.value;
+function displayHeading(desc){
+ const german=document.documentElement.lang==='de';
+ const current=cleanHeading(desc.node?.textContent);
+ const raw=german?(desc.de||current||desc.en):desc.en;
+ // Preserve full names (especially brands and long subtypes) in the native menu.
+ return raw===raw.toUpperCase()?proper(raw):raw;
+}
 function guideOptions(select,items){
- const old=select.value,seen=new Set(); select.length=1;
- const recipes=new Set(guideItems.filter(x=>x.el.matches('.baking-recipe')).map(x=>x.subtype));
- items.forEach(item=>{const key=norm(item),display=guideTypeLabel({textContent:item});
-  if(!key||seen.has(key))return; seen.add(key);
-  const evergreen=Array.from(guideRoot.querySelectorAll('[data-evergreen-option]')).some(el=>el.dataset.en===item);
-  const fullTitle=evergreen||(select===gs&&recipes.has(item));
-  const option=new Option(fullTitle?item:display,key);
-  if(fullTitle)option.dataset.fullTitle='true';
-  option.title=item;select.add(option);
- });
+ const old=select.value,seen=new Set();select.length=1;
+ for(const item of items){
+  if(!item?.key||seen.has(item.key))continue;
+  seen.add(item.key);
+  const title=displayHeading(item);
+  const option=new Option(title,item.key);
+  option.title=title;
+  option.dataset.fullTitle='true';
+  if(document.documentElement.lang==='de'&&(item.de||cleanHeading(item.node?.textContent)!==item.en))option.dataset.guguTranslated='1';
+  select.add(option);
+ }
  select.value=seen.has(old)?old:'all';
 }
-options(gc,guideChapters.map(chapterTitle));
-function populateTypes(){guideOptions(gt,guideItems.filter(x=>gc.value==='all'||norm(x.cat)===gc.value).map(x=>x.type))}
-function populateSubtypes(){guideOptions(gs,guideItems.filter(x=>(gc.value==='all'||norm(x.cat)===gc.value)&&(gt.value==='all'||norm(x.type)===gt.value)).map(x=>x.subtype))}
-populateTypes();populateSubtypes();
-function ageMatch(raw,age){return window.guguAgeMatch(raw,age)}
+function populateCategories(){guideOptions(gc,guideChapters.map(groupLabel))}
+function populateTypes(){guideOptions(gt,guideItems.filter(x=>filterMatches(gc,x.cat)).map(x=>x.type))}
+function populateSubtypes(){guideOptions(gs,guideItems.filter(x=>filterMatches(gc,x.cat)&&filterMatches(gt,x.type)).map(x=>x.subtype))}
+populateCategories();populateTypes();populateSubtypes();
+const filterWrap=guideRoot.querySelector('.gugu-guides-filters');
+const empty=document.createElement('div');
+empty.className='gugu-guides-empty';
+empty.setAttribute('role','status');
+empty.hidden=true;
+const emptyText=document.createElement('span');
+const clearGuides=document.createElement('button');
+clearGuides.type='button';
+clearGuides.style.cssText='margin-left:8px;color:inherit;font:inherit;text-decoration:underline;background:none;border:0;cursor:pointer';
+empty.style.cssText='margin:8px 0;padding:10px;text-align:center;font-size:13px;color:#083b59';
+empty.append(emptyText,clearGuides);
+filterWrap.after(empty);
+function guideAgeMatch(raw,selected){
+ if(selected==='all')return true;
+ const t=(raw||'').toLowerCase().replace(/[–—−]/g,'-').replace(/½/g,'.5');
+ if(/\ball ages\b|\ball age groups\b/.test(t))return true;
+ const band=selected==='10+'?[10,17]:selected.split('-').map(Number);
+ const ranges=[];
+ const add=(a,b,months=false)=>{
+  a=Number(a);b=Number(b);
+  if(months){a/=12;b/=12}
+  if(a>=0&&a<=17&&b>=a&&b<=25)ranges.push([a,Math.min(b,17)]);
+ };
+ const scan=(re,fn)=>{let m;while((m=re.exec(t)))fn(m)};
+ const unit='(?:years?|yrs?|y\\b|jahre?n?|months?|monate?n?)';
+ const isMonth=u=>/month|monat/i.test(u||'');
+ scan(new RegExp('(\\d{1,2}(?:\\.5)?)\\s*-\\s*(\\d{1,2}(?:\\.5)?)\\s*('+unit+')','g'),m=>add(m[1],m[2],isMonth(m[3])));
+ scan(new RegExp('(\\d{1,2}(?:\\.5)?)\\s*\\+\\s*('+unit+')|('+unit+')\\s*\\+','g'),m=>{if(m[1]){const a=+m[1];add(a,isMonth(m[2])?204:17,isMonth(m[2]))}});
+ scan(new RegExp('(\\d{1,2}(?:\\.5)?)\\s*('+unit+')\\s*\\+','g'),m=>add(m[1],isMonth(m[2])?204:17,isMonth(m[2])));
+ scan(/\b(?:ages?|aged|alter)\s*:?\s*(?:approx\.?\s*)?(\d{1,2}(?:\.5)?)\s*-\s*(\d{1,2}(?:\.5)?)(?!\d)/g,m=>{if(!/months?|monate?n?/.test(t.slice(m.index+m[0].length,m.index+m[0].length+9)))add(m[1],m[2])});
+ scan(/\b(?:ages?|aged|alter)\s*:?\s*(?:approx\.?\s*)?(\d{1,2}(?:\.5)?)\s*\+/g,m=>add(m[1],17));
+ scan(/\b(?:ages?|alter)\s*:\s*(\d{1,2})(?![\d.\s+\-])/g,m=>add(m[1],m[1]));
+ // A range ending on a boundary includes children at that boundary.
+ // The displayed integer bands represent completed years (e.g., 0–2 < 3).
+ if(ranges.length)return ranges.some(([a,b])=>a<band[1]+1&&b>=band[0]);
+ return window.guguAgeMatch(raw,selected);
+}
 function updateGuides(){
  const active=[gc,gt,gs,ga].some(s=>s.value!=='all');
- guideRoot.querySelector('.gugu-guides-filters').classList.toggle('has-selection',active);
- guideItems.forEach(x=>{
-  x.el.hidden=!((gc.value==='all'||norm(x.cat)===gc.value)&&
-   (gt.value==='all'||norm(x.type)===gt.value)&&
-   (gs.value==='all'||norm(x.subtype)===gs.value)&&ageMatch(x.ageText,ga.value));
- });
- // Recalculate nested group visibility before the containing chapters.
- [...guideRoot.querySelectorAll('details.autumn-category, details.family-level2, details.guide-subchapter')]
-  .sort((a,b)=>{let depth=n=>{let d=0;while(n.parentElement){d++;n=n.parentElement}return d};return depth(b)-depth(a)})
-  .forEach(group=>{
-   const hasMatch=guideItems.some(x=>group.contains(x.el)&&!x.el.hidden);
-   group.hidden=active&&!hasMatch;
-   group.open=active?hasMatch:group.hasAttribute('data-evergreen-chapter');
-  });
- guideRoot.querySelectorAll('.guide-chapter').forEach(ch=>{
+ filterWrap.classList.toggle('has-selection',active);
+ for(const x of guideItems){
+  // Legal/family-benefit information is not a child-age activity listing.
+  const ageEligible=x.law||guideAgeMatch(x.ageText,ga.value);
+  x.el.hidden=!(filterMatches(gc,x.cat)&&filterMatches(gt,x.type)&&filterMatches(gs,x.subtype)&&ageEligible);
+ }
+ for(const group of guideRoot.querySelectorAll(guideGroupSelector)){
+  const hasMatch=guideItems.some(x=>group.contains(x.el)&&!x.el.hidden);
+  group.hidden=active&&!hasMatch;
+  if(group.tagName==='DETAILS')group.open=active?hasMatch:group.hasAttribute('data-evergreen-chapter');
+ }
+ for(const ch of guideChapters){
   const hasMatch=guideItems.some(x=>x.chapter===ch&&!x.el.hidden);
   ch.hidden=active&&!hasMatch;
   if(ch.tagName==='DETAILS')ch.open=!active||hasMatch;
- });
+ }
+ const german=document.documentElement.lang==='de';
+ emptyText.textContent=german?'Keine passenden Familientipps gefunden.':'No matching Family Guides found.';
+ clearGuides.textContent=german?'Filter zurücksetzen':'Reset filters';
+ empty.hidden=!active||guideItems.some(x=>!x.el.hidden);
 }
 gc.addEventListener('change',()=>{gt.value='all';gs.value='all';populateTypes();populateSubtypes();updateGuides()});
 gt.addEventListener('change',()=>{gs.value='all';populateSubtypes();updateGuides()});
 [gs,ga].forEach(el=>el.addEventListener('change',updateGuides));
+clearGuides.addEventListener('click',()=>resetGuides());
+// The native translation scripts run after the inline filter setup. Refresh
+// labels once they have applied without changing the underlying English keys.
+function refreshGuideLabels(){populateCategories();populateTypes();populateSubtypes();updateGuides()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(refreshGuideLabels,0),{once:true});
+else setTimeout(refreshGuideLabels,0);
 const kids=byId('kids-deals-content'),family=byId('family-deals-content');
 const offerItems=[...offersRoot.querySelectorAll('.deal-card')].map(el=>{
  const scope=el.closest('#kids-deals-content,#family-deals-content');
