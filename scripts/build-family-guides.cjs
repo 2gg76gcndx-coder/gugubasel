@@ -77,3 +77,6 @@ for(const [p,c] of Object.entries(output)){fs.mkdirSync(path.dirname(p),{recursi
 
 
 require('node:child_process').execFileSync('python3',['scripts/localize-guides.py'],{stdio:'inherit'});
+
+// Refresh both section-root landing pages after generating individual guides.
+require('node:child_process').execFileSync(process.execPath,['scripts/build-family-guide-hubs.cjs'],{stdio:'inherit'});
