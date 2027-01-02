@@ -14,3 +14,6 @@
 .gugu-zenvy-guide-route{white-space:normal!important;overflow-wrap:anywhere;min-width:0}
 .gugu-zenvy-chapter .guide-library{min-width:0}
 @media(max-width:360px){.gugu-zenvy-card{padding:10px}.gugu-zenvy-intro{grid-template-columns:1fr}.gugu-zenvy-intro .gugu-zenvy-pictogram{max-height:90px}}
+
+/* Override the existing Family Changes and Seasonal Picks ordering on all screen widths. */
+html body #page-content #guides-panel .family-guides .guide-accordion > details.gugu-zenvy-chapter{order:-102!important}
